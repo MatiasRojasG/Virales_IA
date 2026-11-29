@@ -1,0 +1,74 @@
+{
+ "fecha": "29 NOV 2026",
+ "hora_publicacion": "2026-11-29 12:00 America/Santiago (15:00 UTC); ventana de noticias desde 2026-11-28 15:00 UTC.",
+ "nota_imagenes": "Wikimedia Commons no respondió desde la sesión (timeout): las imágenes son ilustraciones dibujadas por código (dibujos.py), sin logos ni marcas.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/nube_p.jpg", "img/humanoide_p.jpg", "img/cohete4_p.jpg", "img/municipios_p.jpg"],
+  "focos": [[0.5, 0.5], [0.5, 0.5], [0.4, 0.5], [0.5, 0.5]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Hackers entraron a la nube de la Fuerza Aérea de EE. UU.",
+   "texto": "Hackers lograron entrar a Cloud One, la plataforma de computación en la nube de la Fuerza Aérea, según AP. El Consejo de Seguridad Nacional de la Casa Blanca investiga el caso. Una persona al tanto dijo que no afectó sistemas críticos ni clasificados.",
+   "importa": "La Fuerza Aérea no comentó el estado de sus redes y no se ha dicho quién fue. Que no hubo daño grave lo afirma una fuente anónima.",
+   "fuente": "AP · 28 nov 2026",
+   "publicada": "2026-11-28 17:42 UTC (AP, Josh Boak, en ABC News)",
+   "img": "img/nube.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Ilustración: stheq.ia"
+  },
+  {
+   "cat": "ROBÓTICA",
+   "titulo": "Samsung prepara su primer robot humanoide",
+   "texto": "Samsung mostró a su directorio el prototipo de su primer robot humanoide y planea presentarlo en enero, en la feria CES de Las Vegas, según Reuters y Yonhap. En una demostración en Seúl tomó y manipuló objetos.",
+   "importa": "Samsung no quiso comentar: el dato viene de fuentes anónimas. Se suma a la carrera de Tesla, Hyundai y empresas chinas por robots que trabajen como personas.",
+   "fuente": "Reuters y Yonhap · 29 nov 2026",
+   "publicada": "2026-11-29 03:31 UTC (Reuters, Hyunjoo Jin); Yonhap 2026-11-29 06:47 UTC",
+   "img": "img/humanoide.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Ilustración: stheq.ia"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Hackeo en Bélgica ya alcanzaría a más de 120 municipios",
+   "texto": "El robo de datos a un proveedor de software de los municipios de Flandes crece: la empresa de ciberseguridad Secutec estima que ya son más de 120 comunas afectadas. Se filtraron nombres, direcciones, números de identidad y cuentas bancarias.",
+   "importa": "El atacante entró por un servidor mal protegido del proveedor, no por los municipios. Primero se habló de 1,2 millones de personas; la cifra final aún no se conoce.",
+   "fuente": "The Brussels Times y Belga · 28 nov 2026",
+   "publicada": "2026-11-28 (The Brussels Times con Belga)",
+   "img": "img/municipios.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Ilustración: stheq.ia"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "China pone cuatro satélites en órbita con un solo cohete",
+   "texto": "Un cohete Larga Marcha 6C despegó desde Taiyuan, en el norte de China, y dejó en órbita cuatro satélites: dos para probar tecnología de computación en la nube en el espacio y los AIRSAT 12 y 13.",
+   "importa": "Fue la misión número 683 de la familia Larga Marcha. Poner varios satélites en un solo vuelo abarata cada lanzamiento.",
+   "fuente": "Xinhua (vía Global Times) · 29 nov 2026",
+   "publicada": "2026-11-29 03:53 UTC (despegue, 11:53 hora de Pekín; Xinhua)",
+   "img": "img/cohete4.jpg",
+   "foco": [0.4, 0.5],
+   "pie": "Ilustración: stheq.ia"
+  },
+  {
+   "cat": "TELECOMUNICACIONES",
+   "titulo": "Usuarios de Totalplay en México se quedan sin internet",
+   "texto": "Clientes de Totalplay reportaron caídas totales y servicios lentos desde el mediodía del sábado, con el máximo de reclamos cerca de las 14:45 según Downdetector. La empresa dijo en X que trabaja para encontrar y corregir la causa.",
+   "importa": "Totalplay no ha dicho qué la provocó ni a cuántos clientes afectó. Hasta la noche no había anunciado una solución ni compensaciones.",
+   "fuente": "Totalplay en X y Columna Digital · 28 nov 2026",
+   "publicada": "2026-11-28 22:13 UTC (Columna Digital, sobre Expansión)",
+   "img": "img/router.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Ilustración: stheq.ia"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
