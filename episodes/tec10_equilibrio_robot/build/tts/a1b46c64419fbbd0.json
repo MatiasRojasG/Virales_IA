@@ -1,0 +1,61 @@
+{
+ "text": "Si se inclina más, mueve el torso hacia el otro lado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "se",
+   "start": 0.27825,
+   "end": 0.376083
+  },
+  {
+   "text": "inclina",
+   "start": 0.397833,
+   "end": 0.734791
+  },
+  {
+   "text": "más",
+   "start": 0.756541,
+   "end": 1.028291
+  },
+  {
+   "text": "mueve",
+   "start": 1.267375,
+   "end": 1.5065
+  },
+  {
+   "text": "el",
+   "start": 1.52825,
+   "end": 1.615208
+  },
+  {
+   "text": "torso",
+   "start": 1.680416,
+   "end": 1.952166
+  },
+  {
+   "text": "hacia",
+   "start": 1.952166,
+   "end": 2.169541
+  },
+  {
+   "text": "el",
+   "start": 2.245666,
+   "end": 2.310874
+  },
+  {
+   "text": "otro",
+   "start": 2.32175,
+   "end": 2.55
+  },
+  {
+   "text": "lado",
+   "start": 2.57175,
+   "end": 2.832625
+  }
+ ]
+}

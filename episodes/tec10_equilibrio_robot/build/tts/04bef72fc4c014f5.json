@@ -1,0 +1,26 @@
+{
+ "text": "y no se cae.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "no",
+   "start": 0.191291,
+   "end": 0.332582
+  },
+  {
+   "text": "se",
+   "start": 0.354333,
+   "end": 0.452166
+  },
+  {
+   "text": "cae",
+   "start": 0.52825,
+   "end": 0.745625
+  }
+ ]
+}

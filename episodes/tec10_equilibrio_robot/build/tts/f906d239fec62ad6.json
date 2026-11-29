@@ -1,0 +1,41 @@
+{
+ "text": "tiene que quedar dentro de sus pies.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "tiene",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "que",
+   "start": 0.365208,
+   "end": 0.430416
+  },
+  {
+   "text": "quedar",
+   "start": 0.484791,
+   "end": 0.713041
+  },
+  {
+   "text": "dentro",
+   "start": 0.756541,
+   "end": 1.039166
+  },
+  {
+   "text": "de",
+   "start": 1.060875,
+   "end": 1.126083
+  },
+  {
+   "text": "sus",
+   "start": 1.136958,
+   "end": 1.289124
+  },
+  {
+   "text": "pies",
+   "start": 1.354333,
+   "end": 1.647791
+  }
+ ]
+}

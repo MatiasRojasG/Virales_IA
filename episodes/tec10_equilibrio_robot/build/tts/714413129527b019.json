@@ -1,0 +1,21 @@
+{
+ "text": "Con eso, corrige.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "eso",
+   "start": 0.234791,
+   "end": 0.517416
+  },
+  {
+   "text": "corrige",
+   "start": 0.789125,
+   "end": 1.169541
+  }
+ ]
+}

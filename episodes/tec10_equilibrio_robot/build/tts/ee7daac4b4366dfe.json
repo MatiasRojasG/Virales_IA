@@ -1,0 +1,56 @@
+{
+ "text": "Le das un empujón a un robot de dos piernas...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "das",
+   "start": 0.223916,
+   "end": 0.397832
+  },
+  {
+   "text": "un",
+   "start": 0.430416,
+   "end": 0.495624
+  },
+  {
+   "text": "empujón",
+   "start": 0.506541,
+   "end": 0.886957
+  },
+  {
+   "text": "a",
+   "start": 0.897833,
+   "end": 0.941291
+  },
+  {
+   "text": "un",
+   "start": 0.973916,
+   "end": 1.082624
+  },
+  {
+   "text": "robot",
+   "start": 1.082625,
+   "end": 1.376083
+  },
+  {
+   "text": "de",
+   "start": 1.419583,
+   "end": 1.473916
+  },
+  {
+   "text": "dos",
+   "start": 1.506541,
+   "end": 1.669582
+  },
+  {
+   "text": "piernas",
+   "start": 1.734791,
+   "end": 2.180457
+  }
+ ]
+}

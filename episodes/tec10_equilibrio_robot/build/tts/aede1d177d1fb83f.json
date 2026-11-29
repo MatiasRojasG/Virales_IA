@@ -1,0 +1,46 @@
+{
+ "text": "Ese punto se llama punto de momento cero,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ese",
+   "start": 0.097166,
+   "end": 0.309416
+  },
+  {
+   "text": "punto",
+   "start": 0.392,
+   "end": 0.651416
+  },
+  {
+   "text": "se",
+   "start": 0.675,
+   "end": 0.769333
+  },
+  {
+   "text": "llama",
+   "start": 0.8165,
+   "end": 1.02875
+  },
+  {
+   "text": "punto",
+   "start": 1.123125,
+   "end": 1.382541
+  },
+  {
+   "text": "de",
+   "start": 1.406125,
+   "end": 1.476875
+  },
+  {
+   "text": "momento",
+   "start": 1.500458,
+   "end": 1.889624
+  },
+  {
+   "text": "cero",
+   "start": 1.936791,
+   "end": 2.196207
+  }
+ ]
+}

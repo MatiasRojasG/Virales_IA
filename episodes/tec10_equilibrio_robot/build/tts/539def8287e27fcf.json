@@ -1,0 +1,46 @@
+{
+ "text": "y se apoya en una superficie muy chica.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "se",
+   "start": 0.191291,
+   "end": 0.267374
+  },
+  {
+   "text": "apoya",
+   "start": 0.267375,
+   "end": 0.626083
+  },
+  {
+   "text": "en",
+   "start": 0.669583,
+   "end": 0.713041
+  },
+  {
+   "text": "una",
+   "start": 0.734791,
+   "end": 0.886957
+  },
+  {
+   "text": "superficie",
+   "start": 0.897833,
+   "end": 1.419583
+  },
+  {
+   "text": "muy",
+   "start": 1.452166,
+   "end": 1.593457
+  },
+  {
+   "text": "chica",
+   "start": 1.658708,
+   "end": 1.963041
+  }
+ ]
+}

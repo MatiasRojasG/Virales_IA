@@ -1,0 +1,46 @@
+{
+ "text": "Así lo hacía ASIMO, el robot de Honda.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.343458
+  },
+  {
+   "text": "lo",
+   "start": 0.376083,
+   "end": 0.430416
+  },
+  {
+   "text": "hacía",
+   "start": 0.430416,
+   "end": 0.669541
+  },
+  {
+   "text": "ASIMO",
+   "start": 0.691291,
+   "end": 1.071707
+  },
+  {
+   "text": "el",
+   "start": 1.310875,
+   "end": 1.419583
+  },
+  {
+   "text": "robot",
+   "start": 1.430416,
+   "end": 1.723874
+  },
+  {
+   "text": "de",
+   "start": 1.767375,
+   "end": 1.832583
+  },
+  {
+   "text": "Honda",
+   "start": 1.876083,
+   "end": 2.136958
+  }
+ ]
+}

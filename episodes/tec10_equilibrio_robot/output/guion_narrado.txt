@@ -1,0 +1,26 @@
+[hook] (  0.1s –   4.8s)
+Le das un empujón a un robot de dos piernas... y no se cae. ¿Cómo lo hace?
+
+[problema] (  4.8s –  10.7s)
+Pararse en dos pies es difícil: casi todo el peso va arriba, y se apoya en una superficie muy chica.
+
+[regla] ( 10.7s –  18.0s)
+La regla es simple: el punto donde el peso empuja el suelo tiene que quedar dentro de sus pies. Si se sale... se cae.
+
+[sentir] ( 18.0s –  27.1s)
+Para saber si se está inclinando, lleva en el cuerpo un giroscopio y un acelerómetro, como tu oído interno. Y en los tobillos, sensores que miden la fuerza del suelo.
+
+[tobillo] ( 27.1s –  32.9s)
+Con eso, corrige. Primero, los tobillos: inclinan el pie y devuelven ese punto al centro.
+
+[torso] ( 32.9s –  36.1s)
+Si se inclina más, mueve el torso hacia el otro lado.
+
+[paso] ( 36.1s –  40.5s)
+Y si no alcanza... da un paso, justo donde iba a caer.
+
+[nombre] ( 40.5s –  48.1s)
+Así lo hacía ASIMO, el robot de Honda. Ese punto se llama punto de momento cero, una idea de 1968.
+
+[cierre] ( 48.1s –  53.0s)
+¿Cómo no se cae? Siente, corrige... y si hace falta, da un paso.

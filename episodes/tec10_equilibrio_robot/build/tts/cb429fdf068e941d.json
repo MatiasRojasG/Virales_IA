@@ -1,0 +1,26 @@
+{
+ "text": "¿Cómo no se cae?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "no",
+   "start": 0.332625,
+   "end": 0.430458
+  },
+  {
+   "text": "se",
+   "start": 0.452166,
+   "end": 0.549999
+  },
+  {
+   "text": "cae",
+   "start": 0.615208,
+   "end": 0.832583
+  }
+ ]
+}

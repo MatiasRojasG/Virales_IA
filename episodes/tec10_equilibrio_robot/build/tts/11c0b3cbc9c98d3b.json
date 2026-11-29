@@ -1,0 +1,51 @@
+{
+ "text": "inclinan el pie y devuelven ese punto al centro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "inclinan",
+   "start": 0.093458,
+   "end": 0.549999
+  },
+  {
+   "text": "el",
+   "start": 0.560875,
+   "end": 0.669583
+  },
+  {
+   "text": "pie",
+   "start": 0.745666,
+   "end": 0.865249
+  },
+  {
+   "text": "y",
+   "start": 0.908708,
+   "end": 0.919583
+  },
+  {
+   "text": "devuelven",
+   "start": 0.952166,
+   "end": 1.354332
+  },
+  {
+   "text": "ese",
+   "start": 1.365208,
+   "end": 1.528249
+  },
+  {
+   "text": "punto",
+   "start": 1.615208,
+   "end": 1.843458
+  },
+  {
+   "text": "al",
+   "start": 1.843458,
+   "end": 1.941291
+  },
+  {
+   "text": "centro",
+   "start": 1.963041,
+   "end": 2.299999
+  }
+ ]
+}

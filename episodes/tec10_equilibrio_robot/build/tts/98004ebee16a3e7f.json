@@ -1,0 +1,36 @@
+{
+ "text": "Para saber si se está inclinando,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "saber",
+   "start": 0.27825,
+   "end": 0.539125
+  },
+  {
+   "text": "si",
+   "start": 0.560875,
+   "end": 0.658708
+  },
+  {
+   "text": "se",
+   "start": 0.691291,
+   "end": 0.767374
+  },
+  {
+   "text": "está",
+   "start": 0.767375,
+   "end": 0.941291
+  },
+  {
+   "text": "inclinando",
+   "start": 0.984791,
+   "end": 1.473916
+  }
+ ]
+}

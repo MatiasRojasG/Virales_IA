@@ -1,0 +1,46 @@
+{
+ "text": "da un paso, justo donde iba a caer.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "da",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "un",
+   "start": 0.256541,
+   "end": 0.408707
+  },
+  {
+   "text": "paso",
+   "start": 0.430416,
+   "end": 0.734749
+  },
+  {
+   "text": "justo",
+   "start": 0.984791,
+   "end": 1.310874
+  },
+  {
+   "text": "donde",
+   "start": 1.332625,
+   "end": 1.55
+  },
+  {
+   "text": "iba",
+   "start": 1.604333,
+   "end": 1.778249
+  },
+  {
+   "text": "a",
+   "start": 1.810875,
+   "end": 1.82175
+  },
+  {
+   "text": "caer",
+   "start": 1.897833,
+   "end": 2.202166
+  }
+ ]
+}

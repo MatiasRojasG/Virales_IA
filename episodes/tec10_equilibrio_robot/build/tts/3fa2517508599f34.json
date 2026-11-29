@@ -1,0 +1,41 @@
+{
+ "text": "y si hace falta, da un paso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "si",
+   "start": 0.191291,
+   "end": 0.299999
+  },
+  {
+   "text": "hace",
+   "start": 0.32175,
+   "end": 0.517416
+  },
+  {
+   "text": "falta",
+   "start": 0.539125,
+   "end": 0.897833
+  },
+  {
+   "text": "da",
+   "start": 1.180416,
+   "end": 1.245624
+  },
+  {
+   "text": "un",
+   "start": 1.27825,
+   "end": 1.430416
+  },
+  {
+   "text": "paso",
+   "start": 1.441291,
+   "end": 1.713041
+  }
+ ]
+}

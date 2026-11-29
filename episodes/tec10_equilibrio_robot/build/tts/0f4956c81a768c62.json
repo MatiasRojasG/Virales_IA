@@ -1,0 +1,46 @@
+{
+ "text": "el punto donde el peso empuja el suelo",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "punto",
+   "start": 0.267375,
+   "end": 0.5065
+  },
+  {
+   "text": "donde",
+   "start": 0.52825,
+   "end": 0.734791
+  },
+  {
+   "text": "el",
+   "start": 0.745666,
+   "end": 0.799999
+  },
+  {
+   "text": "peso",
+   "start": 0.865208,
+   "end": 1.039124
+  },
+  {
+   "text": "empuja",
+   "start": 1.060875,
+   "end": 1.376083
+  },
+  {
+   "text": "el",
+   "start": 1.408708,
+   "end": 1.473916
+  },
+  {
+   "text": "suelo",
+   "start": 1.506541,
+   "end": 1.799999
+  }
+ ]
+}

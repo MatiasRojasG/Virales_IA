@@ -1,0 +1,36 @@
+{
+ "text": "Pararse en dos pies es difícil:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pararse",
+   "start": 0.093458,
+   "end": 0.484749
+  },
+  {
+   "text": "en",
+   "start": 0.495666,
+   "end": 0.549999
+  },
+  {
+   "text": "dos",
+   "start": 0.604333,
+   "end": 0.745624
+  },
+  {
+   "text": "pies",
+   "start": 0.810875,
+   "end": 1.006541
+  },
+  {
+   "text": "es",
+   "start": 1.006541,
+   "end": 1.082624
+  },
+  {
+   "text": "difícil",
+   "start": 1.093458,
+   "end": 1.506499
+  }
+ ]
+}

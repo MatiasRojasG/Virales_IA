@@ -1,0 +1,16 @@
+{
+ "text": "Siente, corrige...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Siente",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "corrige",
+   "start": 0.767375,
+   "end": 1.169541
+  }
+ ]
+}
