@@ -1,0 +1,46 @@
+{
+ "text": "Arriba de la pantalla, una luz infrarroja, invisible,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Arriba",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "de",
+   "start": 0.463041,
+   "end": 0.539124
+  },
+  {
+   "text": "la",
+   "start": 0.560875,
+   "end": 0.626083
+  },
+  {
+   "text": "pantalla",
+   "start": 0.691291,
+   "end": 1.136957
+  },
+  {
+   "text": "una",
+   "start": 1.386958,
+   "end": 1.539124
+  },
+  {
+   "text": "luz",
+   "start": 1.560875,
+   "end": 1.723916
+  },
+  {
+   "text": "infrarroja",
+   "start": 1.745666,
+   "end": 2.321749
+  },
+  {
+   "text": "invisible",
+   "start": 2.52825,
+   "end": 3.060875
+  }
+ ]
+}

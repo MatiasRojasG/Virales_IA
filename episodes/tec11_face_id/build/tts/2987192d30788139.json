@@ -1,0 +1,46 @@
+{
+ "text": "es menos probable que uno en un millón.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "es",
+   "start": 0.097166,
+   "end": 0.250457
+  },
+  {
+   "text": "menos",
+   "start": 0.274041,
+   "end": 0.521666
+  },
+  {
+   "text": "probable",
+   "start": 0.592458,
+   "end": 0.946249
+  },
+  {
+   "text": "que",
+   "start": 1.028791,
+   "end": 1.111332
+  },
+  {
+   "text": "uno",
+   "start": 1.1585,
+   "end": 1.358958
+  },
+  {
+   "text": "en",
+   "start": 1.394333,
+   "end": 1.465083
+  },
+  {
+   "text": "un",
+   "start": 1.488666,
+   "end": 1.606582
+  },
+  {
+   "text": "millón",
+   "start": 1.642,
+   "end": 2.007583
+  }
+ ]
+}

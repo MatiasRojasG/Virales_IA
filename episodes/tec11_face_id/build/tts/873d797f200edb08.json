@@ -1,0 +1,41 @@
+{
+ "text": "es menor a una en un millón.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "es",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "menor",
+   "start": 0.26225,
+   "end": 0.533458
+  },
+  {
+   "text": "a",
+   "start": 0.5335,
+   "end": 0.60425
+  },
+  {
+   "text": "una",
+   "start": 0.651416,
+   "end": 0.840082
+  },
+  {
+   "text": "en",
+   "start": 0.922625,
+   "end": 0.981583
+  },
+  {
+   "text": "un",
+   "start": 1.005208,
+   "end": 1.123124
+  },
+  {
+   "text": "millón",
+   "start": 1.1585,
+   "end": 1.512291
+  }
+ ]
+}

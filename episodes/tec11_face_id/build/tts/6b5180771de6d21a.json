@@ -1,0 +1,26 @@
+{
+ "text": "Funciona hasta a oscuras,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Funciona",
+   "start": 0.093458,
+   "end": 0.593458
+  },
+  {
+   "text": "hasta",
+   "start": 0.604333,
+   "end": 0.789124
+  },
+  {
+   "text": "a",
+   "start": 0.8,
+   "end": 0.810875
+  },
+  {
+   "text": "oscuras",
+   "start": 0.843458,
+   "end": 1.310833
+  }
+ ]
+}

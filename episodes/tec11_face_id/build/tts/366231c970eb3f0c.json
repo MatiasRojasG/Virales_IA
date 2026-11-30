@@ -1,0 +1,36 @@
+{
+ "text": "La técnica se llama luz estructurada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "técnica",
+   "start": 0.32175,
+   "end": 0.669583
+  },
+  {
+   "text": "se",
+   "start": 0.691291,
+   "end": 0.789124
+  },
+  {
+   "text": "llama",
+   "start": 0.843458,
+   "end": 1.049999
+  },
+  {
+   "text": "luz",
+   "start": 1.07175,
+   "end": 1.234791
+  },
+  {
+   "text": "estructurada",
+   "start": 1.234791,
+   "end": 1.843499
+  }
+ ]
+}

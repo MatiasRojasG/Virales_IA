@@ -1,0 +1,41 @@
+{
+ "text": "y revisa que tengas los ojos abiertos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "revisa",
+   "start": 0.180416,
+   "end": 0.506499
+  },
+  {
+   "text": "que",
+   "start": 0.57175,
+   "end": 0.636958
+  },
+  {
+   "text": "tengas",
+   "start": 0.713041,
+   "end": 0.973916
+  },
+  {
+   "text": "los",
+   "start": 0.984791,
+   "end": 1.158707
+  },
+  {
+   "text": "ojos",
+   "start": 1.158708,
+   "end": 1.419583
+  },
+  {
+   "text": "abiertos",
+   "start": 1.419583,
+   "end": 1.952208
+  }
+ ]
+}

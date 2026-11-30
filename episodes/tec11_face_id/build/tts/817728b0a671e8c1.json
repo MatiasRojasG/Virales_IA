@@ -1,0 +1,41 @@
+{
+ "text": "Tu cara tiene forma... la foto, no.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "cara",
+   "start": 0.223916,
+   "end": 0.408707
+  },
+  {
+   "text": "tiene",
+   "start": 0.484791,
+   "end": 0.669582
+  },
+  {
+   "text": "forma",
+   "start": 0.691291,
+   "end": 1.049999
+  },
+  {
+   "text": "la",
+   "start": 1.223916,
+   "end": 1.343499
+  },
+  {
+   "text": "foto",
+   "start": 1.365208,
+   "end": 1.680416
+  },
+  {
+   "text": "no.",
+   "start": 1.865208,
+   "end": 2.060874
+  }
+ ]
+}

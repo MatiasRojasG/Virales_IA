@@ -1,0 +1,41 @@
+{
+ "text": "una luz infrarroja, invisible para tus ojos,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "una",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "luz",
+   "start": 0.27825,
+   "end": 0.419541
+  },
+  {
+   "text": "infrarroja",
+   "start": 0.441291,
+   "end": 0.973916
+  },
+  {
+   "text": "invisible",
+   "start": 1.202166,
+   "end": 1.658707
+  },
+  {
+   "text": "para",
+   "start": 1.734791,
+   "end": 1.876082
+  },
+  {
+   "text": "tus",
+   "start": 1.941291,
+   "end": 2.093457
+  },
+  {
+   "text": "ojos",
+   "start": 2.093458,
+   "end": 2.473874
+  }
+ ]
+}

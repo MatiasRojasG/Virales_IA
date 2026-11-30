@@ -1,0 +1,26 @@
+{
+ "text": "el punto se corre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "punto",
+   "start": 0.289125,
+   "end": 0.517375
+  },
+  {
+   "text": "se",
+   "start": 0.539125,
+   "end": 0.626083
+  },
+  {
+   "text": "corre",
+   "start": 0.691291,
+   "end": 0.941291
+  }
+ ]
+}

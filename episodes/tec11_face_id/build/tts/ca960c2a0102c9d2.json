@@ -1,0 +1,56 @@
+{
+ "text": "Y según cuánto se corre, sabe a qué distancia está.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "según",
+   "start": 0.180416,
+   "end": 0.539124
+  },
+  {
+   "text": "cuánto",
+   "start": 0.55,
+   "end": 0.767375
+  },
+  {
+   "text": "se",
+   "start": 0.789125,
+   "end": 0.876083
+  },
+  {
+   "text": "corre",
+   "start": 0.941291,
+   "end": 1.213041
+  },
+  {
+   "text": "sabe",
+   "start": 1.441291,
+   "end": 1.702166
+  },
+  {
+   "text": "a",
+   "start": 1.702166,
+   "end": 1.745624
+  },
+  {
+   "text": "qué",
+   "start": 1.810875,
+   "end": 1.876083
+  },
+  {
+   "text": "distancia",
+   "start": 1.897833,
+   "end": 2.321749
+  },
+  {
+   "text": "está",
+   "start": 2.354333,
+   "end": 2.593458
+  }
+ ]
+}

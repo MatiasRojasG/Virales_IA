@@ -1,0 +1,41 @@
+{
+ "text": "Según Apple, que un desconocido lo desbloquee",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Según",
+   "start": 0.097166,
+   "end": 0.462749
+  },
+  {
+   "text": "Apple",
+   "start": 0.474541,
+   "end": 0.804749
+  },
+  {
+   "text": "que",
+   "start": 1.08775,
+   "end": 1.170291
+  },
+  {
+   "text": "un",
+   "start": 1.205666,
+   "end": 1.311791
+  },
+  {
+   "text": "desconocido",
+   "start": 1.347166,
+   "end": 1.960374
+  },
+  {
+   "text": "lo",
+   "start": 1.983958,
+   "end": 2.066499
+  },
+  {
+   "text": "desbloquee",
+   "start": 2.090083,
+   "end": 2.632541
+  }
+ ]
+}
