@@ -1,0 +1,46 @@
+{
+ "text": "Una cámara infrarroja mira dónde cae cada punto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "cámara",
+   "start": 0.310875,
+   "end": 0.539125
+  },
+  {
+   "text": "infrarroja",
+   "start": 0.582625,
+   "end": 1.028291
+  },
+  {
+   "text": "mira",
+   "start": 1.05,
+   "end": 1.27825
+  },
+  {
+   "text": "dónde",
+   "start": 1.3,
+   "end": 1.506541
+  },
+  {
+   "text": "cae",
+   "start": 1.593458,
+   "end": 1.767374
+  },
+  {
+   "text": "cada",
+   "start": 1.843458,
+   "end": 2.017374
+  },
+  {
+   "text": "punto",
+   "start": 2.093458,
+   "end": 2.386916
+  }
+ ]
+}

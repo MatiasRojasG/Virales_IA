@@ -1,0 +1,36 @@
+{
+ "text": "y que estés mirando la pantalla.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "que",
+   "start": 0.234791,
+   "end": 0.289124
+  },
+  {
+   "text": "estés",
+   "start": 0.3,
+   "end": 0.57175
+  },
+  {
+   "text": "mirando",
+   "start": 0.604333,
+   "end": 0.941291
+  },
+  {
+   "text": "la",
+   "start": 0.963041,
+   "end": 1.028249
+  },
+  {
+   "text": "pantalla",
+   "start": 1.082625,
+   "end": 1.506541
+  }
+ ]
+}

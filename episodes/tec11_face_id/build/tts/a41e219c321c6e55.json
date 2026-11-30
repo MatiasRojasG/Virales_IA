@@ -1,0 +1,21 @@
+{
+ "text": "¿Y la foto?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "la",
+   "start": 0.180416,
+   "end": 0.278249
+  },
+  {
+   "text": "foto",
+   "start": 0.3,
+   "end": 0.615208
+  }
+ ]
+}

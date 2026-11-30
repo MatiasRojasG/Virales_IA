@@ -1,0 +1,21 @@
+{
+ "text": "No se desbloquea.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.09675,
+   "end": 0.270666
+  },
+  {
+   "text": "se",
+   "start": 0.30325,
+   "end": 0.401083
+  },
+  {
+   "text": "desbloquea",
+   "start": 0.422833,
+   "end": 0.933708
+  }
+ ]
+}

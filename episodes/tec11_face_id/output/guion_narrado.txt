@@ -1,0 +1,29 @@
+[hook] (  0.1s –   7.2s)
+Le muestras a tu iPhone una foto de tu cara... y no se desbloquea. Pero a ti te reconoce al tiro. ¿Qué tienes tú que la foto no?
+
+[problema] (  7.2s –  13.9s)
+Para una cámara normal, se ven casi iguales. La diferencia no está en cómo te ves... está en tu forma.
+
+[puntos] ( 13.9s –  19.5s)
+Arriba de la pantalla, una luz infrarroja, invisible, lanza miles de puntos sobre tu cara.
+
+[corre] ( 19.5s –  27.5s)
+Donde la cara sale hacia adelante, como la nariz, el punto se corre. Una cámara infrarroja mide cuánto, y así sabe a qué distancia está.
+
+[mapa] ( 27.5s –  31.3s)
+Punto por punto, arma un mapa de tu cara... en 3D.
+
+[foto] ( 31.3s –  37.2s)
+¿Y la foto? Todos los puntos caen en un plano. Profundidad: cero. No se desbloquea.
+
+[extra] ( 37.2s –  41.2s)
+Funciona hasta a oscuras, y revisa que tengas los ojos abiertos.
+
+[cifra] ( 41.2s –  49.6s)
+Según Apple, que un desconocido lo desbloquee es menos probable que uno en un millón. Con gemelos o hermanos parecidos, es más probable.
+
+[nombre] ( 49.6s –  51.9s)
+La técnica se llama luz estructurada.
+
+[cierre] ( 51.9s –  54.6s)
+¿Qué tienes tú que la foto no? Relieve.

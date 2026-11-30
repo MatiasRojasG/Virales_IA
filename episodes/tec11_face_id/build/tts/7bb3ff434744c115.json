@@ -1,0 +1,26 @@
+{
+ "text": "está en tu forma.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "está",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "en",
+   "start": 0.343458,
+   "end": 0.452166
+  },
+  {
+   "text": "tu",
+   "start": 0.452166,
+   "end": 0.506499
+  },
+  {
+   "text": "forma",
+   "start": 0.52825,
+   "end": 0.865208
+  }
+ ]
+}

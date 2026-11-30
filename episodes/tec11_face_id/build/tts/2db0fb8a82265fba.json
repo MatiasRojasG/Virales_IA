@@ -1,0 +1,41 @@
+{
+ "text": "lanza miles de puntos sobre tu cara.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "lanza",
+   "start": 0.097166,
+   "end": 0.439166
+  },
+  {
+   "text": "miles",
+   "start": 0.474541,
+   "end": 0.769332
+  },
+  {
+   "text": "de",
+   "start": 0.781125,
+   "end": 0.840083
+  },
+  {
+   "text": "puntos",
+   "start": 0.934416,
+   "end": 1.229207
+  },
+  {
+   "text": "sobre",
+   "start": 1.22925,
+   "end": 1.465083
+  },
+  {
+   "text": "tu",
+   "start": 1.535833,
+   "end": 1.594791
+  },
+  {
+   "text": "cara",
+   "start": 1.653791,
+   "end": 1.913207
+  }
+ ]
+}

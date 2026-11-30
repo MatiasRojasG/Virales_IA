@@ -1,0 +1,56 @@
+{
+ "text": "Le muestras a tu iPhone una foto de tu cara...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "muestras",
+   "start": 0.223916,
+   "end": 0.604332
+  },
+  {
+   "text": "a",
+   "start": 0.604333,
+   "end": 0.636958
+  },
+  {
+   "text": "tu",
+   "start": 0.702166,
+   "end": 0.756499
+  },
+  {
+   "text": "iPhone",
+   "start": 0.767375,
+   "end": 1.02825
+  },
+  {
+   "text": "una",
+   "start": 1.039125,
+   "end": 1.202166
+  },
+  {
+   "text": "foto",
+   "start": 1.223916,
+   "end": 1.484791
+  },
+  {
+   "text": "de",
+   "start": 1.506541,
+   "end": 1.571749
+  },
+  {
+   "text": "tu",
+   "start": 1.636958,
+   "end": 1.691291
+  },
+  {
+   "text": "cara",
+   "start": 1.745666,
+   "end": 1.984791
+  }
+ ]
+}

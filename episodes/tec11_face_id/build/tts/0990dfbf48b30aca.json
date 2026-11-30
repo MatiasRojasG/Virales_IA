@@ -1,0 +1,41 @@
+{
+ "text": "Pero a ti te reconoce al tiro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "a",
+   "start": 0.256541,
+   "end": 0.299999
+  },
+  {
+   "text": "ti",
+   "start": 0.376083,
+   "end": 0.430416
+  },
+  {
+   "text": "te",
+   "start": 0.495666,
+   "end": 0.560874
+  },
+  {
+   "text": "reconoce",
+   "start": 0.582625,
+   "end": 1.006541
+  },
+  {
+   "text": "al",
+   "start": 1.006541,
+   "end": 1.115249
+  },
+  {
+   "text": "tiro",
+   "start": 1.158708,
+   "end": 1.376083
+  }
+ ]
+}

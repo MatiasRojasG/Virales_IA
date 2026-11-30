@@ -1,0 +1,41 @@
+{
+ "text": "y así sabe a qué distancia está.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "así",
+   "start": 0.180416,
+   "end": 0.386957
+  },
+  {
+   "text": "sabe",
+   "start": 0.430416,
+   "end": 0.658666
+  },
+  {
+   "text": "a",
+   "start": 0.658708,
+   "end": 0.702166
+  },
+  {
+   "text": "qué",
+   "start": 0.767375,
+   "end": 0.832583
+  },
+  {
+   "text": "distancia",
+   "start": 0.854333,
+   "end": 1.267374
+  },
+  {
+   "text": "está",
+   "start": 1.289125,
+   "end": 1.539125
+  }
+ ]
+}

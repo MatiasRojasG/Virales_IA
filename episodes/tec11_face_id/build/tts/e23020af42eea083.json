@@ -1,0 +1,46 @@
+{
+ "text": "La diferencia no está en cómo te ves...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "diferencia",
+   "start": 0.234791,
+   "end": 0.713041
+  },
+  {
+   "text": "no",
+   "start": 0.745666,
+   "end": 0.854374
+  },
+  {
+   "text": "está",
+   "start": 0.865208,
+   "end": 1.093458
+  },
+  {
+   "text": "en",
+   "start": 1.104333,
+   "end": 1.223916
+  },
+  {
+   "text": "cómo",
+   "start": 1.223916,
+   "end": 1.386957
+  },
+  {
+   "text": "te",
+   "start": 1.452166,
+   "end": 1.517374
+  },
+  {
+   "text": "ves",
+   "start": 1.539125,
+   "end": 1.82175
+  }
+ ]
+}

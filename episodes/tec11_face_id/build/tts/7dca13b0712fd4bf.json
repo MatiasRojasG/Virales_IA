@@ -1,0 +1,41 @@
+{
+ "text": "Para una cámara normal, son casi iguales:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "una",
+   "start": 0.289125,
+   "end": 0.430416
+  },
+  {
+   "text": "cámara",
+   "start": 0.495666,
+   "end": 0.767416
+  },
+  {
+   "text": "normal",
+   "start": 0.8,
+   "end": 1.213041
+  },
+  {
+   "text": "son",
+   "start": 1.441291,
+   "end": 1.702166
+  },
+  {
+   "text": "casi",
+   "start": 1.723916,
+   "end": 1.930457
+  },
+  {
+   "text": "iguales",
+   "start": 1.963041,
+   "end": 2.441291
+  }
+ ]
+}

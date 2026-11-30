@@ -1,0 +1,31 @@
+{
+ "text": "Sin profundidad, no se desbloquea.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sin",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "profundidad",
+   "start": 0.332625,
+   "end": 0.886958
+  },
+  {
+   "text": "no",
+   "start": 1.147833,
+   "end": 1.310874
+  },
+  {
+   "text": "se",
+   "start": 1.332625,
+   "end": 1.430458
+  },
+  {
+   "text": "desbloquea",
+   "start": 1.452166,
+   "end": 1.963041
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "text": "en tres dimensiones.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "en",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "tres",
+   "start": 0.289125,
+   "end": 0.452166
+  },
+  {
+   "text": "dimensiones",
+   "start": 0.463041,
+   "end": 1.104332
+  }
+ ]
+}

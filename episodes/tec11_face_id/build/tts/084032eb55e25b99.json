@@ -1,0 +1,41 @@
+{
+ "text": "Todos los puntos caen en un plano.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Todos",
+   "start": 0.093458,
+   "end": 0.343458
+  },
+  {
+   "text": "los",
+   "start": 0.354333,
+   "end": 0.463041
+  },
+  {
+   "text": "puntos",
+   "start": 0.539125,
+   "end": 0.832583
+  },
+  {
+   "text": "caen",
+   "start": 0.876083,
+   "end": 1.093458
+  },
+  {
+   "text": "en",
+   "start": 1.104333,
+   "end": 1.202166
+  },
+  {
+   "text": "un",
+   "start": 1.223916,
+   "end": 1.376082
+  },
+  {
+   "text": "plano",
+   "start": 1.386958,
+   "end": 1.658708
+  }
+ ]
+}

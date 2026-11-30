@@ -1,0 +1,46 @@
+{
+ "text": "Con gemelos o hermanos parecidos, es más probable.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "gemelos",
+   "start": 0.267375,
+   "end": 0.713041
+  },
+  {
+   "text": "o",
+   "start": 0.713041,
+   "end": 0.745666
+  },
+  {
+   "text": "hermanos",
+   "start": 0.767375,
+   "end": 1.115208
+  },
+  {
+   "text": "parecidos",
+   "start": 1.169583,
+   "end": 1.691333
+  },
+  {
+   "text": "es",
+   "start": 1.897833,
+   "end": 2.049999
+  },
+  {
+   "text": "más",
+   "start": 2.082625,
+   "end": 2.267416
+  },
+  {
+   "text": "probable",
+   "start": 2.32175,
+   "end": 2.691333
+  }
+ ]
+}

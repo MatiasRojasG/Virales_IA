@@ -1,0 +1,56 @@
+{
+ "text": "Según Apple, la probabilidad de que un desconocido lo desbloquee",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Según",
+   "start": 0.097166,
+   "end": 0.462749
+  },
+  {
+   "text": "Apple",
+   "start": 0.474541,
+   "end": 0.792957
+  },
+  {
+   "text": "la",
+   "start": 1.052375,
+   "end": 1.146708
+  },
+  {
+   "text": "probabilidad",
+   "start": 1.217458,
+   "end": 1.818874
+  },
+  {
+   "text": "de",
+   "start": 1.842458,
+   "end": 1.901416
+  },
+  {
+   "text": "que",
+   "start": 1.983958,
+   "end": 2.054708
+  },
+  {
+   "text": "un",
+   "start": 2.090083,
+   "end": 2.196208
+  },
+  {
+   "text": "desconocido",
+   "start": 2.243416,
+   "end": 2.868416
+  },
+  {
+   "text": "lo",
+   "start": 2.892,
+   "end": 2.974541
+  },
+  {
+   "text": "desbloquee",
+   "start": 2.998125,
+   "end": 3.540583
+  }
+ ]
+}
