@@ -1,0 +1,36 @@
+{
+ "text": "y la dejas caer de noche.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "la",
+   "start": 0.169583,
+   "end": 0.278291
+  },
+  {
+   "text": "dejas",
+   "start": 0.3,
+   "end": 0.582625
+  },
+  {
+   "text": "caer",
+   "start": 0.626083,
+   "end": 0.843458
+  },
+  {
+   "text": "de",
+   "start": 0.876083,
+   "end": 0.952166
+  },
+  {
+   "text": "noche",
+   "start": 0.984791,
+   "end": 1.278249
+  }
+ ]
+}

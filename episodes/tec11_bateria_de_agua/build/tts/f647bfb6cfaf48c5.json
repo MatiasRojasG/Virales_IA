@@ -1,0 +1,66 @@
+{
+ "text": "A mediodía, los paneles solares dan más electricidad de la que usamos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "mediodía",
+   "start": 0.180416,
+   "end": 0.658666
+  },
+  {
+   "text": "los",
+   "start": 0.919583,
+   "end": 1.049999
+  },
+  {
+   "text": "paneles",
+   "start": 1.104333,
+   "end": 1.408666
+  },
+  {
+   "text": "solares",
+   "start": 1.408708,
+   "end": 1.789124
+  },
+  {
+   "text": "dan",
+   "start": 1.810875,
+   "end": 1.941291
+  },
+  {
+   "text": "más",
+   "start": 1.963041,
+   "end": 2.169582
+  },
+  {
+   "text": "electricidad",
+   "start": 2.180416,
+   "end": 2.767374
+  },
+  {
+   "text": "de",
+   "start": 2.77825,
+   "end": 2.832583
+  },
+  {
+   "text": "la",
+   "start": 2.854333,
+   "end": 2.930416
+  },
+  {
+   "text": "que",
+   "start": 2.995666,
+   "end": 3.039124
+  },
+  {
+   "text": "usamos",
+   "start": 3.082625,
+   "end": 3.55
+  }
+ ]
+}

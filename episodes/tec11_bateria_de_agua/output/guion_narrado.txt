@@ -1,0 +1,26 @@
+[hook] (  0.1s –   8.3s)
+A mediodía, los paneles solares dan más electricidad de la que usamos. Y en la noche... nada. ¿Cómo se guarda el sol para la noche?
+
+[problema] (  8.3s –  15.2s)
+Una batería sirve para tu casa. Pero para una ciudad entera, durante horas, haría falta una batería gigante.
+
+[idea] ( 15.2s –  19.2s)
+Una de las mejores respuestas... es un cerro con dos lagos.
+
+[cargar] ( 19.2s –  23.0s)
+Cuando sobra energía, una bomba sube el agua al lago de arriba.
+
+[guardar] ( 23.0s –  27.6s)
+Ahí queda, quieta, esperando. Es energía guardada en la altura.
+
+[bajar] ( 27.6s –  33.9s)
+En la noche, se abre el paso. El agua baja, mueve una turbina... y vuelve a ser electricidad.
+
+[dato] ( 33.9s –  38.3s)
+No es perfecta: de cada 10 que guardas, vuelven unas 8.
+
+[nombre] ( 38.3s –  44.8s)
+Se llama central de bombeo, y reúne más del 90% de la capacidad del mundo para guardar electricidad.
+
+[cierre] ( 44.8s –  49.5s)
+¿Cómo se guarda el sol? Subes agua de día... y la dejas caer de noche.

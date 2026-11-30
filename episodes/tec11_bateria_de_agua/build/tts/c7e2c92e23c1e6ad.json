@@ -1,0 +1,36 @@
+{
+ "text": "es un cerro con dos lagos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "es",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "un",
+   "start": 0.223916,
+   "end": 0.310874
+  },
+  {
+   "text": "cerro",
+   "start": 0.343458,
+   "end": 0.549999
+  },
+  {
+   "text": "con",
+   "start": 0.604333,
+   "end": 0.702166
+  },
+  {
+   "text": "dos",
+   "start": 0.756541,
+   "end": 0.897832
+  },
+  {
+   "text": "lagos",
+   "start": 0.919583,
+   "end": 1.321749
+  }
+ ]
+}

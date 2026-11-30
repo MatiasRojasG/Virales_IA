@@ -1,0 +1,21 @@
+{
+ "text": "No es perfecta:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.095125,
+   "end": 0.269041
+  },
+  {
+   "text": "es",
+   "start": 0.3125,
+   "end": 0.410333
+  },
+  {
+   "text": "perfecta",
+   "start": 0.475541,
+   "end": 0.942916
+  }
+ ]
+}

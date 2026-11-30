@@ -1,0 +1,31 @@
+{
+ "text": "Una de las mejores respuestas...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.095125,
+   "end": 0.269041
+  },
+  {
+   "text": "de",
+   "start": 0.279875,
+   "end": 0.355958
+  },
+  {
+   "text": "las",
+   "start": 0.377708,
+   "end": 0.508124
+  },
+  {
+   "text": "mejores",
+   "start": 0.529875,
+   "end": 0.866833
+  },
+  {
+   "text": "respuestas",
+   "start": 0.877708,
+   "end": 1.464666
+  }
+ ]
+}

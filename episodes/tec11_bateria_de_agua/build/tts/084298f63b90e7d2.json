@@ -1,0 +1,41 @@
+{
+ "text": "Pero para una ciudad entera, durante horas,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "para",
+   "start": 0.3,
+   "end": 0.441291
+  },
+  {
+   "text": "una",
+   "start": 0.473916,
+   "end": 0.626082
+  },
+  {
+   "text": "ciudad",
+   "start": 0.647833,
+   "end": 0.941291
+  },
+  {
+   "text": "entera",
+   "start": 0.952166,
+   "end": 1.354332
+  },
+  {
+   "text": "durante",
+   "start": 1.604333,
+   "end": 1.930416
+  },
+  {
+   "text": "horas",
+   "start": 1.963041,
+   "end": 2.321749
+  }
+ ]
+}

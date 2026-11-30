@@ -1,0 +1,36 @@
+{
+ "text": "El agua baja, mueve una turbina...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "agua",
+   "start": 0.234791,
+   "end": 0.441332
+  },
+  {
+   "text": "baja",
+   "start": 0.463041,
+   "end": 0.778249
+  },
+  {
+   "text": "mueve",
+   "start": 1.006541,
+   "end": 1.256541
+  },
+  {
+   "text": "una",
+   "start": 1.289125,
+   "end": 1.452166
+  },
+  {
+   "text": "turbina",
+   "start": 1.517375,
+   "end": 1.908666
+  }
+ ]
+}

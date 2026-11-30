@@ -1,0 +1,71 @@
+{
+ "text": "y reúne más del 90% de la capacidad del mundo para guardar electricidad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "reúne",
+   "start": 0.203291,
+   "end": 0.521707
+  },
+  {
+   "text": "más",
+   "start": 0.557083,
+   "end": 0.745749
+  },
+  {
+   "text": "del",
+   "start": 0.757541,
+   "end": 0.863666
+  },
+  {
+   "text": "90%",
+   "start": 0.88725,
+   "end": 1.724541
+  },
+  {
+   "text": "de",
+   "start": 1.748125,
+   "end": 1.818875
+  },
+  {
+   "text": "la",
+   "start": 1.842458,
+   "end": 1.901416
+  },
+  {
+   "text": "capacidad",
+   "start": 1.960375,
+   "end": 2.47925
+  },
+  {
+   "text": "del",
+   "start": 2.491041,
+   "end": 2.597166
+  },
+  {
+   "text": "mundo",
+   "start": 2.632541,
+   "end": 2.891957
+  },
+  {
+   "text": "para",
+   "start": 2.96275,
+   "end": 3.116041
+  },
+  {
+   "text": "guardar",
+   "start": 3.151416,
+   "end": 3.493416
+  },
+  {
+   "text": "electricidad",
+   "start": 3.517,
+   "end": 4.224541
+  }
+ ]
+}

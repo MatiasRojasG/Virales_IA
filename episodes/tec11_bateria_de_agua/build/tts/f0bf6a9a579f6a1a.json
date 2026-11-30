@@ -1,0 +1,31 @@
+{
+ "text": "Se llama central de bombeo,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "llama",
+   "start": 0.27825,
+   "end": 0.484791
+  },
+  {
+   "text": "central",
+   "start": 0.506541,
+   "end": 0.876124
+  },
+  {
+   "text": "de",
+   "start": 0.908708,
+   "end": 0.952166
+  },
+  {
+   "text": "bombeo",
+   "start": 0.973916,
+   "end": 1.332624
+  }
+ ]
+}

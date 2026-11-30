@@ -1,0 +1,26 @@
+{
+ "text": "Subes agua de día...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Subes",
+   "start": 0.093458,
+   "end": 0.473874
+  },
+  {
+   "text": "agua",
+   "start": 0.473916,
+   "end": 0.669582
+  },
+  {
+   "text": "de",
+   "start": 0.691291,
+   "end": 0.767374
+  },
+  {
+   "text": "día",
+   "start": 0.8,
+   "end": 1.039125
+  }
+ ]
+}

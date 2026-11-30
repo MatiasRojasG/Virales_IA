@@ -1,0 +1,41 @@
+{
+ "text": "En la noche, se abre el paso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "la",
+   "start": 0.223916,
+   "end": 0.310874
+  },
+  {
+   "text": "noche",
+   "start": 0.332625,
+   "end": 0.647833
+  },
+  {
+   "text": "se",
+   "start": 0.865208,
+   "end": 1.006499
+  },
+  {
+   "text": "abre",
+   "start": 1.02825,
+   "end": 1.202166
+  },
+  {
+   "text": "el",
+   "start": 1.223916,
+   "end": 1.278249
+  },
+  {
+   "text": "paso",
+   "start": 1.343458,
+   "end": 1.604333
+  }
+ ]
+}

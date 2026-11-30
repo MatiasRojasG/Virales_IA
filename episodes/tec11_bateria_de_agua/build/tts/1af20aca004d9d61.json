@@ -1,0 +1,31 @@
+{
+ "text": "y vuelve a ser electricidad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "vuelve",
+   "start": 0.202166,
+   "end": 0.484791
+  },
+  {
+   "text": "a",
+   "start": 0.495666,
+   "end": 0.560874
+  },
+  {
+   "text": "ser",
+   "start": 0.582625,
+   "end": 0.734791
+  },
+  {
+   "text": "electricidad",
+   "start": 0.734791,
+   "end": 1.419582
+  }
+ ]
+}
