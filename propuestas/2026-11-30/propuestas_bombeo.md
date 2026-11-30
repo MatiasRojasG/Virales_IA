@@ -29,3 +29,7 @@ robot cirujano, anuncios-estafa, resonancia, cohete que aterriza, láser a salmo
 
 **Elección:** A (46): categoría distinta a la de ayer, tema muy buscado (energía solar), mecanismo ideal para animar
 (agua que sube y baja) y fuentes oficiales (DOE, EIA, IHA).
+
+**Ejecución paralela:** otra ejecución del mismo día eligió Face ID (`propuestas.md`). Este reel (tec11_bateria_de_agua)
+quedó listo primero y se programó en Metricool: Instagram 10:00 (id 447610089) y YouTube 16:00 (id 447610239).
+Si se produce tec11_face_id, queda como reserva para otro día (no publicar dos reels el mismo día).
