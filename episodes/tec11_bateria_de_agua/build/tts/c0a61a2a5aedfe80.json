@@ -1,0 +1,26 @@
+{
+ "text": "Ahí queda, quieta, esperando.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahí",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "queda",
+   "start": 0.365208,
+   "end": 0.658666
+  },
+  {
+   "text": "quieta",
+   "start": 0.908708,
+   "end": 1.267416
+  },
+  {
+   "text": "esperando",
+   "start": 1.441291,
+   "end": 1.963041
+  }
+ ]
+}

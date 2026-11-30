@@ -1,0 +1,31 @@
+{
+ "text": "¿Cómo se guarda el sol?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "se",
+   "start": 0.332625,
+   "end": 0.430458
+  },
+  {
+   "text": "guarda",
+   "start": 0.463041,
+   "end": 0.723916
+  },
+  {
+   "text": "el",
+   "start": 0.756541,
+   "end": 0.832624
+  },
+  {
+   "text": "sol",
+   "start": 0.876083,
+   "end": 1.082624
+  }
+ ]
+}

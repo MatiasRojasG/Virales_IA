@@ -1,0 +1,41 @@
+{
+ "text": "de cada 10 que guardas, vuelven unas 8.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "de",
+   "start": 0.097875,
+   "end": 0.215791
+  },
+  {
+   "text": "cada",
+   "start": 0.298333,
+   "end": 0.498791
+  },
+  {
+   "text": "10",
+   "start": 0.534208,
+   "end": 0.758249
+  },
+  {
+   "text": "que",
+   "start": 0.805416,
+   "end": 0.876166
+  },
+  {
+   "text": "guardas",
+   "start": 0.911541,
+   "end": 1.371457
+  },
+  {
+   "text": "vuelven",
+   "start": 1.689875,
+   "end": 1.984666
+  },
+  {
+   "text": "unas 8",
+   "start": 2.00825,
+   "end": 2.562499
+  }
+ ]
+}

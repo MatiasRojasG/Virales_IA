@@ -1,0 +1,21 @@
+{
+ "text": "Cuando sobra energía,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cuando",
+   "start": 0.093458,
+   "end": 0.354333
+  },
+  {
+   "text": "sobra",
+   "start": 0.376083,
+   "end": 0.582624
+  },
+  {
+   "text": "energía",
+   "start": 0.647833,
+   "end": 1.104374
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Es energía guardada en la altura.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "energía",
+   "start": 0.245666,
+   "end": 0.658707
+  },
+  {
+   "text": "guardada",
+   "start": 0.691291,
+   "end": 1.093457
+  },
+  {
+   "text": "en",
+   "start": 1.126083,
+   "end": 1.147833
+  },
+  {
+   "text": "la",
+   "start": 1.169583,
+   "end": 1.223916
+  },
+  {
+   "text": "altura",
+   "start": 1.234791,
+   "end": 1.604374
+  }
+ ]
+}

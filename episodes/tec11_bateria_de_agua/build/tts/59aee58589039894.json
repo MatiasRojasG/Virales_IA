@@ -1,0 +1,36 @@
+{
+ "text": "Una batería sirve para tu casa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "batería",
+   "start": 0.27825,
+   "end": 0.669541
+  },
+  {
+   "text": "sirve",
+   "start": 0.691291,
+   "end": 0.973916
+  },
+  {
+   "text": "para",
+   "start": 1.05,
+   "end": 1.180416
+  },
+  {
+   "text": "tu",
+   "start": 1.245666,
+   "end": 1.299999
+  },
+  {
+   "text": "casa",
+   "start": 1.354333,
+   "end": 1.636958
+  }
+ ]
+}

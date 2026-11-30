@@ -1,0 +1,51 @@
+{
+ "text": "una bomba sube el agua al lago de arriba.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "una",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "bomba",
+   "start": 0.289125,
+   "end": 0.52825
+  },
+  {
+   "text": "sube",
+   "start": 0.55,
+   "end": 0.77825
+  },
+  {
+   "text": "el",
+   "start": 0.854333,
+   "end": 0.930416
+  },
+  {
+   "text": "agua",
+   "start": 0.930416,
+   "end": 1.169541
+  },
+  {
+   "text": "al",
+   "start": 1.223916,
+   "end": 1.278249
+  },
+  {
+   "text": "lago",
+   "start": 1.27825,
+   "end": 1.52825
+  },
+  {
+   "text": "de",
+   "start": 1.560875,
+   "end": 1.604333
+  },
+  {
+   "text": "arriba",
+   "start": 1.615208,
+   "end": 1.973916
+  }
+ ]
+}

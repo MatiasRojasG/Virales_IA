@@ -1,0 +1,31 @@
+{
+ "text": "haría falta una batería gigante.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "haría",
+   "start": 0.093458,
+   "end": 0.386916
+  },
+  {
+   "text": "falta",
+   "start": 0.408708,
+   "end": 0.713041
+  },
+  {
+   "text": "una",
+   "start": 0.756541,
+   "end": 0.919582
+  },
+  {
+   "text": "batería",
+   "start": 0.941291,
+   "end": 1.332582
+  },
+  {
+   "text": "gigante",
+   "start": 1.354333,
+   "end": 1.789124
+  }
+ ]
+}

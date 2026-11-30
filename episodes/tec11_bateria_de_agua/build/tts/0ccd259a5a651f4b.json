@@ -1,0 +1,46 @@
+{
+ "text": "¿Cómo se guarda el sol para la noche?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "se",
+   "start": 0.3,
+   "end": 0.397833
+  },
+  {
+   "text": "guarda",
+   "start": 0.430416,
+   "end": 0.680416
+  },
+  {
+   "text": "el",
+   "start": 0.713041,
+   "end": 0.789124
+  },
+  {
+   "text": "sol",
+   "start": 0.82175,
+   "end": 0.995666
+  },
+  {
+   "text": "para",
+   "start": 1.060875,
+   "end": 1.202166
+  },
+  {
+   "text": "la",
+   "start": 1.213041,
+   "end": 1.289124
+  },
+  {
+   "text": "noche",
+   "start": 1.310875,
+   "end": 1.5935
+  }
+ ]
+}
