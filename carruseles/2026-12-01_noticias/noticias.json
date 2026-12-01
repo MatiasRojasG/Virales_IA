@@ -1,0 +1,122 @@
+{
+ "fecha": "1 DIC 2026",
+ "hora_publicacion": "2026-12-01 18:00 America/Santiago (21:00 UTC); ventana de noticias desde 2026-11-30 21:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/canada.jpg",
+   "img/unitree.jpg",
+   "img/cohete3.jpg",
+   "img/antena.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Canadá detecta un ciberataque hecho con ayuda de IA",
+   "texto": "El gobierno de Canadá informó que durante varias semanas hubo actividad no autorizada en sus redes y cree que los atacantes usaron herramientas de inteligencia artificial. Algunos sitios y servicios públicos podrían salir de línea por precaución mientras instala parches.",
+   "importa": "No dijo quién está detrás ni si se robaron datos, y avisará a los afectados. Según el gobierno, otras organizaciones en Canadá y el mundo han detectado ataques parecidos.",
+   "fuente": "Gobierno de Canadá, CBC y NPR · 30 nov–1 dic 2026",
+   "publicada": "2026-11-30 (declaración de la Oficina del Director de Información, Canada.ca); cobertura CBC, NPR, Euronews y Al Jazeera 2026-12-01",
+   "img": "img/canada.jpg",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "pie": "Parlamento de Canadá, Ottawa"
+  },
+  {
+   "cat": "ROBÓTICA",
+   "titulo": "China limitará la exportación de robots humanoides grandes",
+   "texto": "Desde el 29 de diciembre, exportar humanoides con piernas o ruedas de 80 kg o más (con batería) necesitará una licencia del Ministerio de Comercio. También se controlan articulaciones muy potentes y el software diseñado para esos robots.",
+   "importa": "China dice que pueden usarse en reconocimiento y desactivación de bombas. No es una prohibición, sino un permiso obligatorio. Las acciones de Unitree cayeron más de 8 %.",
+   "fuente": "Ministerio de Comercio de China, vía CNBC · 1 dic 2026",
+   "publicada": "2026-12-01 (CNBC; Interesting Engineering)",
+   "img": "img/unitree.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Sede de Unitree en Hangzhou"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Amazon presenta una IA que caza errores con matemáticas",
+   "texto": "AWS mostró Project C2, que combina modelos de lenguaje con razonamiento automático: lee el código y su documentación, deduce qué debería hacer y busca dónde falla. Según Amazon, encontró más de 800 errores en 22 proyectos de código abierto.",
+   "importa": "Busca fallas raras, como errores que aparecen una vez en un millón. Por ahora llega solo a algunos clientes, y las cifras son de la propia empresa.",
+   "fuente": "AWS re:Invent, vía eWeek e iTWire · 30 nov–1 dic 2026",
+   "publicada": "2026-12-01 (keynote de desarrolladores de re:Invent, tarde del lunes 30-nov en Las Vegas; eWeek, iTWire)",
+   "img": "img/codigo.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Código en una pantalla (imagen de referencia)"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Un cohete chino despega por primera vez desde el mar",
+   "texto": "La empresa CAS Space lanzó su cohete Kinetica-1 desde una plataforma en el mar de China Meridional, frente a Guangdong. Puso en órbita tres satélites Tiangang, a más de 1.100 km de altura, para probar navegación de alta precisión.",
+   "importa": "Lanzar desde el mar permite elegir dónde despegar según la órbita que pide cada cliente. CAS Space combinará lanzamientos mensuales en tierra con misiones en el mar.",
+   "fuente": "CGTN y CAS Space · 1 dic 2026",
+   "publicada": "2026-12-01 01:49 UTC (despegue, 09:49 hora de Pekín; CGTN, Report.az)",
+   "img": "img/cohete3.jpg",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "pie": "Un vuelo anterior del Kinetica-1 (misión Y3)",
+   "zoom": 1.0
+  },
+  {
+   "cat": "TELECOMUNICACIONES",
+   "titulo": "Corea activa el 5G que ya no depende del 4G",
+   "texto": "SK Telecom activó el 5G autónomo (SA), que ya no depende de la red 4G, un día después de LG Uplus. Parte con modelos recientes de celulares y suma llamadas sobre 5G y una prueba de servicios a la medida.",
+   "importa": "El 5G autónomo responde más rápido y permite separar la red para usos distintos. Muchas redes 5G aún se apoyan en el núcleo de la red 4G.",
+   "fuente": "SK Telecom, vía Telecompaper y Digital Today · 1 dic 2026",
+   "publicada": "2026-12-01 (lanzamiento de SK Telecom; Telecompaper, Digital Today)",
+   "img": "img/antena.jpg",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "pie": "Antena móvil 5G de SK Telecom en Seúl"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
