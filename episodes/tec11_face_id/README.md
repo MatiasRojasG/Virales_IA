@@ -1,6 +1,6 @@
 # tec11 · ¿Por qué una foto tuya no desbloquea tu iPhone?
 
-Reel de stheq.ia (motion graphics dibujados por código), 55,2 s, 1080×1920, 60 fps. Categoría: día a día.
+Reel de stheq.ia (motion graphics dibujados por código), 55,2 s, publicado el 1-dic-2026 (re-render con la fecha del día), 1080×1920, 60 fps. Categoría: día a día.
 
 ## Fuentes
 - Apple Support, «About Face ID advanced technology» — https://support.apple.com/102381 · proyecta y analiza miles de puntos invisibles para crear un mapa de profundidad de la cara y capta una imagen infrarroja; «Face ID always requires depth information, which isn't found in print or 2D digital photographs»; funciona en interiores, exteriores e incluso a oscuras total; «attention-aware», reconoce si los ojos están abiertos; probabilidad de que una persona al azar lo desbloquee: menos de 1 en 1 000 000 (con una apariencia registrada); más alta con gemelos y hermanos parecidos y con menores de 13 años.

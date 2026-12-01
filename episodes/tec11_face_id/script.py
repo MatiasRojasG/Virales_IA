@@ -21,7 +21,7 @@ from reelforge.timeline import Beat, Ph
 from reelforge import marca as M
 
 EPISODE = {"num": 11, "slug": "tec11_face_id", "title": "¿Por qué una foto tuya no desbloquea tu iPhone?",
-           "tag": "", "fecha": "30 NOV 2026"}
+           "tag": "", "fecha": "1 DIC 2026"}
 VOICE, RATE, PITCH = M.VOICE, M.RATE, M.PITCH
 Q = M.Q; WOW = M.WOW; SLOW = M.SLOW
 
