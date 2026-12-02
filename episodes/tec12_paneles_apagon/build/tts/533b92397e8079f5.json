@@ -1,0 +1,31 @@
+{
+ "text": "y podría electrocutar al técnico.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "podría",
+   "start": 0.223916,
+   "end": 0.517374
+  },
+  {
+   "text": "electrocutar",
+   "start": 0.57175,
+   "end": 1.158708
+  },
+  {
+   "text": "al",
+   "start": 1.158708,
+   "end": 1.278291
+  },
+  {
+   "text": "técnico",
+   "start": 1.332625,
+   "end": 1.734791
+  }
+ ]
+}

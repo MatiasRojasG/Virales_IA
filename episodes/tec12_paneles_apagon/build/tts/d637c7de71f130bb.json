@@ -1,0 +1,51 @@
+{
+ "text": "Y cuando hay un corte, alguien sale a repararlo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "cuando",
+   "start": 0.223916,
+   "end": 0.419582
+  },
+  {
+   "text": "hay",
+   "start": 0.419583,
+   "end": 0.517416
+  },
+  {
+   "text": "un",
+   "start": 0.539125,
+   "end": 0.680416
+  },
+  {
+   "text": "corte",
+   "start": 0.691291,
+   "end": 1.006499
+  },
+  {
+   "text": "alguien",
+   "start": 1.256541,
+   "end": 1.571749
+  },
+  {
+   "text": "sale",
+   "start": 1.593458,
+   "end": 1.832583
+  },
+  {
+   "text": "a",
+   "start": 1.843458,
+   "end": 1.908666
+  },
+  {
+   "text": "repararlo",
+   "start": 1.930416,
+   "end": 2.419541
+  }
+ ]
+}

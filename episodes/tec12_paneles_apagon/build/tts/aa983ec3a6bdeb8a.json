@@ -1,0 +1,36 @@
+{
+ "text": "¿Por qué se apagan tus paneles?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "qué",
+   "start": 0.256541,
+   "end": 0.321749
+  },
+  {
+   "text": "se",
+   "start": 0.343458,
+   "end": 0.430416
+  },
+  {
+   "text": "apagan",
+   "start": 0.430416,
+   "end": 0.799999
+  },
+  {
+   "text": "tus",
+   "start": 0.8,
+   "end": 0.919583
+  },
+  {
+   "text": "paneles",
+   "start": 0.973916,
+   "end": 1.430457
+  }
+ ]
+}

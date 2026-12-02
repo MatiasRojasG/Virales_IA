@@ -1,0 +1,76 @@
+{
+ "text": "Hace falta una batería y un interruptor que separe tu casa de la red.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hace",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "falta",
+   "start": 0.3,
+   "end": 0.582625
+  },
+  {
+   "text": "una",
+   "start": 0.626083,
+   "end": 0.778249
+  },
+  {
+   "text": "batería",
+   "start": 0.8,
+   "end": 1.202166
+  },
+  {
+   "text": "y",
+   "start": 1.245666,
+   "end": 1.299999
+  },
+  {
+   "text": "un",
+   "start": 1.332625,
+   "end": 1.419583
+  },
+  {
+   "text": "interruptor",
+   "start": 1.441291,
+   "end": 1.952166
+  },
+  {
+   "text": "que",
+   "start": 2.017375,
+   "end": 2.082583
+  },
+  {
+   "text": "separe",
+   "start": 2.104333,
+   "end": 2.419541
+  },
+  {
+   "text": "tu",
+   "start": 2.495666,
+   "end": 2.549999
+  },
+  {
+   "text": "casa",
+   "start": 2.615208,
+   "end": 2.843458
+  },
+  {
+   "text": "de",
+   "start": 2.865208,
+   "end": 2.941291
+  },
+  {
+   "text": "la",
+   "start": 2.963041,
+   "end": 3.049999
+  },
+  {
+   "text": "red",
+   "start": 3.082625,
+   "end": 3.289166
+  }
+ ]
+}

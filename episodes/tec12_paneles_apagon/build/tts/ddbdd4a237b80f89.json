@@ -1,0 +1,46 @@
+{
+ "text": "la corriente va y vuelve 50 veces por segundo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "la",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "corriente",
+   "start": 0.285833,
+   "end": 0.674999
+  },
+  {
+   "text": "va",
+   "start": 0.710375,
+   "end": 0.8165
+  },
+  {
+   "text": "y",
+   "start": 0.863666,
+   "end": 0.899041
+  },
+  {
+   "text": "vuelve",
+   "start": 0.946208,
+   "end": 1.205624
+  },
+  {
+   "text": "50 veces",
+   "start": 1.22925,
+   "end": 2.0193319
+  },
+  {
+   "text": "por",
+   "start": 2.090083,
+   "end": 2.184416
+  },
+  {
+   "text": "segundo",
+   "start": 2.219791,
+   "end": 2.656124
+  }
+ ]
+}

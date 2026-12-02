@@ -1,0 +1,26 @@
+{
+ "text": "No es una falla.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "es",
+   "start": 0.310875,
+   "end": 0.419583
+  },
+  {
+   "text": "una",
+   "start": 0.452166,
+   "end": 0.582582
+  },
+  {
+   "text": "falla",
+   "start": 0.604333,
+   "end": 0.919541
+  }
+ ]
+}

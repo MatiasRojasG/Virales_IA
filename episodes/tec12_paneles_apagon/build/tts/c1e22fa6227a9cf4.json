@@ -1,0 +1,51 @@
+{
+ "text": "¿Por qué se apagan justo cuando más los necesitas?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "qué",
+   "start": 0.267375,
+   "end": 0.332583
+  },
+  {
+   "text": "se",
+   "start": 0.354333,
+   "end": 0.441291
+  },
+  {
+   "text": "apagan",
+   "start": 0.441291,
+   "end": 0.778249
+  },
+  {
+   "text": "justo",
+   "start": 0.77825,
+   "end": 1.082583
+  },
+  {
+   "text": "cuando",
+   "start": 1.136958,
+   "end": 1.321749
+  },
+  {
+   "text": "más",
+   "start": 1.343458,
+   "end": 1.528249
+  },
+  {
+   "text": "los",
+   "start": 1.55,
+   "end": 1.691291
+  },
+  {
+   "text": "necesitas",
+   "start": 1.713041,
+   "end": 2.343457
+  }
+ ]
+}

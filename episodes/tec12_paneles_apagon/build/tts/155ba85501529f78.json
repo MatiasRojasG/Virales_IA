@@ -1,0 +1,41 @@
+{
+ "text": "Se corta la luz en tu barrio.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.095125,
+   "end": 0.236416
+  },
+  {
+   "text": "corta",
+   "start": 0.301625,
+   "end": 0.551625
+  },
+  {
+   "text": "la",
+   "start": 0.5625,
+   "end": 0.649458
+  },
+  {
+   "text": "luz",
+   "start": 0.660333,
+   "end": 0.866833
+  },
+  {
+   "text": "en",
+   "start": 0.866833,
+   "end": 0.997249
+  },
+  {
+   "text": "tu",
+   "start": 0.997291,
+   "end": 1.051624
+  },
+  {
+   "text": "barrio",
+   "start": 1.073375,
+   "end": 1.377708
+  }
+ ]
+}

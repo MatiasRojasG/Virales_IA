@@ -1,0 +1,188 @@
+1
+00:00:00,150 --> 00:00:00,922
+Se corta la luz
+
+2
+00:00:00,922 --> 00:00:01,923
+en tu barrio.
+
+3
+00:00:01,923 --> 00:00:03,795
+Hay sol, tienes paneles...
+
+4
+00:00:03,795 --> 00:00:04,502
+y tu casa queda
+
+5
+00:00:04,502 --> 00:00:05,696
+a oscuras.
+
+6
+00:00:05,696 --> 00:00:06,381
+¿Por qué se apagan
+
+7
+00:00:06,381 --> 00:00:08,646
+justo cuando más
+los necesitas?
+
+8
+00:00:08,686 --> 00:00:09,952
+No es una falla.
+
+9
+00:00:09,952 --> 00:00:11,653
+Lo hacen a propósito.
+
+10
+00:00:11,653 --> 00:00:12,816
+Tus paneles comparten el
+
+11
+00:00:12,816 --> 00:00:14,397
+cable con tus vecinos.
+
+12
+00:00:14,397 --> 00:00:15,321
+Y en un corte,
+
+13
+00:00:15,321 --> 00:00:17,074
+alguien sale a repararlo.
+
+14
+00:00:17,074 --> 00:00:18,806
+Si siguieran
+enviando energía,
+
+15
+00:00:18,806 --> 00:00:20,794
+ese cable tendría
+corriente...
+
+16
+00:00:20,794 --> 00:00:23,135
+y podría electrocutar
+al técnico.
+
+17
+00:00:23,225 --> 00:00:24,649
+Por eso, el inversor,
+
+18
+00:00:24,649 --> 00:00:25,594
+la caja que conecta
+
+19
+00:00:25,594 --> 00:00:26,989
+tus paneles, copia el
+
+20
+00:00:26,989 --> 00:00:28,140
+ritmo de la red:
+
+21
+00:00:28,140 --> 00:00:28,989
+la corriente va y
+
+22
+00:00:28,989 --> 00:00:31,339
+vuelve 50 veces
+por segundo.
+
+23
+00:00:31,339 --> 00:00:32,610
+Si la red desaparece,
+
+24
+00:00:32,610 --> 00:00:34,440
+ese ritmo se desordena...
+
+25
+00:00:34,440 --> 00:00:35,624
+el inversor lo nota,
+
+26
+00:00:35,624 --> 00:00:36,857
+y se apaga.
+
+27
+00:00:36,947 --> 00:00:38,232
+Las normas le dan,
+
+28
+00:00:38,232 --> 00:00:40,668
+como máximo,
+dos segundos.
+
+29
+00:00:40,668 --> 00:00:42,455
+Se llama protección
+anti-isla:
+
+30
+00:00:42,455 --> 00:00:43,227
+tu casa no puede
+
+31
+00:00:43,227 --> 00:00:44,162
+quedar como una isla
+
+32
+00:00:44,162 --> 00:00:46,144
+encendida en
+pleno apagón.
+
+33
+00:00:46,184 --> 00:00:47,653
+¿Y si quieres luz igual?
+
+34
+00:00:47,653 --> 00:00:48,805
+Hace falta una batería
+
+35
+00:00:48,805 --> 00:00:49,664
+y un interruptor que
+
+36
+00:00:49,664 --> 00:00:50,522
+separe tu casa de
+
+37
+00:00:50,522 --> 00:00:51,388
+la red.
+
+38
+00:00:51,388 --> 00:00:52,160
+Así tu casa es
+
+39
+00:00:52,160 --> 00:00:52,856
+una isla...
+
+40
+00:00:52,856 --> 00:00:53,660
+sin poner a nadie
+
+41
+00:00:53,660 --> 00:00:54,817
+en peligro.
+
+42
+00:00:54,907 --> 00:00:55,613
+¿Por qué se apagan
+
+43
+00:00:55,613 --> 00:00:56,584
+tus paneles?
+
+44
+00:00:56,584 --> 00:00:57,279
+Para que el cable
+
+45
+00:00:57,279 --> 00:00:59,292
+que alguien repara
+siga apagado.

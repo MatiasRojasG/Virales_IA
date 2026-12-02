@@ -1,0 +1,26 @@
+{
+ "text": "Hay sol, tienes paneles...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hay",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "sol",
+   "start": 0.267375,
+   "end": 0.52825
+  },
+  {
+   "text": "tienes",
+   "start": 0.832625,
+   "end": 1.082625
+  },
+  {
+   "text": "paneles",
+   "start": 1.136958,
+   "end": 1.626083
+  }
+ ]
+}

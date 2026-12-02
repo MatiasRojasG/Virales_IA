@@ -1,0 +1,61 @@
+{
+ "text": "Copia su ritmo: la corriente va y vuelve 50 veces por segundo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Copia",
+   "start": 0.097166,
+   "end": 0.391957
+  },
+  {
+   "text": "su",
+   "start": 0.415583,
+   "end": 0.545291
+  },
+  {
+   "text": "ritmo",
+   "start": 0.568875,
+   "end": 0.922666
+  },
+  {
+   "text": "la",
+   "start": 1.170291,
+   "end": 1.276416
+  },
+  {
+   "text": "corriente",
+   "start": 1.347166,
+   "end": 1.771707
+  },
+  {
+   "text": "va",
+   "start": 1.807083,
+   "end": 1.924999
+  },
+  {
+   "text": "y",
+   "start": 1.972166,
+   "end": 2.007541
+  },
+  {
+   "text": "vuelve",
+   "start": 2.042916,
+   "end": 2.325916
+  },
+  {
+   "text": "50 veces",
+   "start": 2.349541,
+   "end": 3.1632069
+  },
+  {
+   "text": "por",
+   "start": 3.233958,
+   "end": 3.328291
+  },
+  {
+   "text": "segundo",
+   "start": 3.363666,
+   "end": 3.799999
+  }
+ ]
+}

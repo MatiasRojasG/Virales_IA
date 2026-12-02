@@ -1,0 +1,46 @@
+{
+ "text": "Y en un corte, alguien sale a repararlo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "en",
+   "start": 0.169583,
+   "end": 0.256541
+  },
+  {
+   "text": "un",
+   "start": 0.27825,
+   "end": 0.430416
+  },
+  {
+   "text": "corte",
+   "start": 0.441291,
+   "end": 0.767374
+  },
+  {
+   "text": "alguien",
+   "start": 1.017375,
+   "end": 1.321708
+  },
+  {
+   "text": "sale",
+   "start": 1.332625,
+   "end": 1.582625
+  },
+  {
+   "text": "a",
+   "start": 1.593458,
+   "end": 1.658666
+  },
+  {
+   "text": "repararlo",
+   "start": 1.680416,
+   "end": 2.180416
+  }
+ ]
+}

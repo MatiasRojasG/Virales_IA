@@ -1,0 +1,41 @@
+{
+ "text": "el inversor lo nota, y se apaga.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "inversor",
+   "start": 0.223916,
+   "end": 0.615207
+  },
+  {
+   "text": "lo",
+   "start": 0.626083,
+   "end": 0.702166
+  },
+  {
+   "text": "nota",
+   "start": 0.723916,
+   "end": 1.049999
+  },
+  {
+   "text": "y",
+   "start": 1.27825,
+   "end": 1.332583
+  },
+  {
+   "text": "se",
+   "start": 1.365208,
+   "end": 1.430416
+  },
+  {
+   "text": "apaga",
+   "start": 1.430416,
+   "end": 1.810832
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "Para que el cable que alguien repara siga apagado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "que",
+   "start": 0.3,
+   "end": 0.354333
+  },
+  {
+   "text": "el",
+   "start": 0.365208,
+   "end": 0.452166
+  },
+  {
+   "text": "cable",
+   "start": 0.506541,
+   "end": 0.723916
+  },
+  {
+   "text": "que",
+   "start": 0.789125,
+   "end": 0.854333
+  },
+  {
+   "text": "alguien",
+   "start": 0.876083,
+   "end": 1.158708
+  },
+  {
+   "text": "repara",
+   "start": 1.169583,
+   "end": 1.495666
+  },
+  {
+   "text": "siga",
+   "start": 1.52825,
+   "end": 1.7565
+  },
+  {
+   "text": "apagado",
+   "start": 1.8,
+   "end": 2.202166
+  }
+ ]
+}

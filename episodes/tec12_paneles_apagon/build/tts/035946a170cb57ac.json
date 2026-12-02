@@ -1,0 +1,31 @@
+{
+ "text": "¿Y si quieres luz igual?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "si",
+   "start": 0.180416,
+   "end": 0.278249
+  },
+  {
+   "text": "quieres",
+   "start": 0.354333,
+   "end": 0.582583
+  },
+  {
+   "text": "luz",
+   "start": 0.604333,
+   "end": 0.767374
+  },
+  {
+   "text": "igual",
+   "start": 0.77825,
+   "end": 1.071708
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "text": "Para eso hace falta una batería y un interruptor que separe tu casa de la red.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "eso",
+   "start": 0.32175,
+   "end": 0.517375
+  },
+  {
+   "text": "hace",
+   "start": 0.517375,
+   "end": 0.691291
+  },
+  {
+   "text": "falta",
+   "start": 0.713041,
+   "end": 0.995666
+  },
+  {
+   "text": "una",
+   "start": 1.039125,
+   "end": 1.180416
+  },
+  {
+   "text": "batería",
+   "start": 1.202166,
+   "end": 1.615207
+  },
+  {
+   "text": "y",
+   "start": 1.658708,
+   "end": 1.713041
+  },
+  {
+   "text": "un",
+   "start": 1.745666,
+   "end": 1.832624
+  },
+  {
+   "text": "interruptor",
+   "start": 1.854333,
+   "end": 2.365208
+  },
+  {
+   "text": "que",
+   "start": 2.430416,
+   "end": 2.495624
+  },
+  {
+   "text": "separe",
+   "start": 2.517375,
+   "end": 2.821708
+  },
+  {
+   "text": "tu",
+   "start": 2.886958,
+   "end": 2.941291
+  },
+  {
+   "text": "casa",
+   "start": 3.006541,
+   "end": 3.234791
+  },
+  {
+   "text": "de",
+   "start": 3.256541,
+   "end": 3.332624
+  },
+  {
+   "text": "la",
+   "start": 3.354333,
+   "end": 3.441291
+  },
+  {
+   "text": "red",
+   "start": 3.473916,
+   "end": 3.680457
+  }
+ ]
+}

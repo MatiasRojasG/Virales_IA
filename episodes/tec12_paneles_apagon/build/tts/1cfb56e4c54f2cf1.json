@@ -1,0 +1,26 @@
+{
+ "text": "Se llama protección anti-isla:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "llama",
+   "start": 0.27825,
+   "end": 0.463041
+  },
+  {
+   "text": "protección",
+   "start": 0.52825,
+   "end": 0.941291
+  },
+  {
+   "text": "anti-isla",
+   "start": 0.952166,
+   "end": 1.441291
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "Tus paneles comparten el cable con tus vecinos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tus",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "paneles",
+   "start": 0.289125,
+   "end": 0.604333
+  },
+  {
+   "text": "comparten",
+   "start": 0.647833,
+   "end": 1.093499
+  },
+  {
+   "text": "el",
+   "start": 1.104333,
+   "end": 1.202166
+  },
+  {
+   "text": "cable",
+   "start": 1.256541,
+   "end": 1.484791
+  },
+  {
+   "text": "con",
+   "start": 1.539125,
+   "end": 1.702166
+  },
+  {
+   "text": "tus",
+   "start": 1.713041,
+   "end": 1.843457
+  },
+  {
+   "text": "vecinos",
+   "start": 1.865208,
+   "end": 2.397833
+  }
+ ]
+}

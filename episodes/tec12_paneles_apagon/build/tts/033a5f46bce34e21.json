@@ -1,0 +1,56 @@
+{
+ "text": "Por eso, el inversor, la caja que conecta tus paneles,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.463041
+  },
+  {
+   "text": "el",
+   "start": 0.713041,
+   "end": 0.821749
+  },
+  {
+   "text": "inversor",
+   "start": 0.832625,
+   "end": 1.245666
+  },
+  {
+   "text": "la",
+   "start": 1.517375,
+   "end": 1.626083
+  },
+  {
+   "text": "caja",
+   "start": 1.702166,
+   "end": 1.886957
+  },
+  {
+   "text": "que",
+   "start": 1.941291,
+   "end": 2.006499
+  },
+  {
+   "text": "conecta",
+   "start": 2.060875,
+   "end": 2.397833
+  },
+  {
+   "text": "tus",
+   "start": 2.463041,
+   "end": 2.582624
+  },
+  {
+   "text": "paneles",
+   "start": 2.636958,
+   "end": 3.115208
+  }
+ ]
+}

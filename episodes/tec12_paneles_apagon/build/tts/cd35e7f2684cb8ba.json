@@ -1,0 +1,26 @@
+{
+ "text": "Lo hacen a propósito.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "hacen",
+   "start": 0.245666,
+   "end": 0.484791
+  },
+  {
+   "text": "a",
+   "start": 0.495666,
+   "end": 0.539124
+  },
+  {
+   "text": "propósito",
+   "start": 0.593458,
+   "end": 1.104333
+  }
+ ]
+}

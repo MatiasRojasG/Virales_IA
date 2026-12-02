@@ -1,0 +1,29 @@
+[hook] (  0.1s –   8.6s)
+Se corta la luz en tu barrio. Hay sol, tienes paneles... y tu casa queda a oscuras. ¿Por qué se apagan justo cuando más los necesitas?
+
+[falla] (  8.6s –  11.6s)
+No es una falla. Lo hacen a propósito.
+
+[cable] ( 11.6s –  17.0s)
+Tus paneles comparten el cable con tus vecinos. Y en un corte, alguien sale a repararlo.
+
+[peligro] ( 17.0s –  23.2s)
+Si siguieran enviando energía, ese cable tendría corriente... y podría electrocutar al técnico.
+
+[inversor] ( 23.2s –  31.3s)
+Por eso, el inversor, la caja que conecta tus paneles, copia el ritmo de la red: la corriente va y vuelve 50 veces por segundo.
+
+[detecta] ( 31.3s –  36.9s)
+Si la red desaparece, ese ritmo se desordena... el inversor lo nota, y se apaga.
+
+[dato] ( 36.9s –  40.6s)
+Las normas le dan, como máximo, dos segundos.
+
+[nombre] ( 40.6s –  46.1s)
+Se llama protección anti-isla: tu casa no puede quedar como una isla encendida en pleno apagón.
+
+[solucion] ( 46.1s –  54.9s)
+¿Y si quieres luz igual? Hace falta una batería y un interruptor que separe tu casa de la red. Así tu casa es una isla... sin poner a nadie en peligro.
+
+[cierre] ( 54.9s –  59.3s)
+¿Por qué se apagan tus paneles? Para que el cable que alguien repara siga apagado.

@@ -1,0 +1,81 @@
+{
+ "text": "Normalmente, necesitas una batería y un interruptor que primero separe tu casa de la red.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Normalmente",
+   "start": 0.093458,
+   "end": 0.745624
+  },
+  {
+   "text": "necesitas",
+   "start": 0.995666,
+   "end": 1.539124
+  },
+  {
+   "text": "una",
+   "start": 1.560875,
+   "end": 1.680458
+  },
+  {
+   "text": "batería",
+   "start": 1.702166,
+   "end": 2.126082
+  },
+  {
+   "text": "y",
+   "start": 2.169583,
+   "end": 2.223916
+  },
+  {
+   "text": "un",
+   "start": 2.256541,
+   "end": 2.343499
+  },
+  {
+   "text": "interruptor",
+   "start": 2.365208,
+   "end": 2.876083
+  },
+  {
+   "text": "que",
+   "start": 2.941291,
+   "end": 2.984749
+  },
+  {
+   "text": "primero",
+   "start": 3.05,
+   "end": 3.332625
+  },
+  {
+   "text": "separe",
+   "start": 3.365208,
+   "end": 3.669541
+  },
+  {
+   "text": "tu",
+   "start": 3.734791,
+   "end": 3.789124
+  },
+  {
+   "text": "casa",
+   "start": 3.854333,
+   "end": 4.082583
+  },
+  {
+   "text": "de",
+   "start": 4.104333,
+   "end": 4.180416
+  },
+  {
+   "text": "la",
+   "start": 4.202166,
+   "end": 4.289124
+  },
+  {
+   "text": "red",
+   "start": 4.32175,
+   "end": 4.528291
+  }
+ ]
+}

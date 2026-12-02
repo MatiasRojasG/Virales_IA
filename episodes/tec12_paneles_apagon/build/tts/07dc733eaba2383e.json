@@ -1,0 +1,46 @@
+{
+ "text": "Las normas le dan, como máximo, dos segundos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.097166,
+   "end": 0.321207
+  },
+  {
+   "text": "normas",
+   "start": 0.344791,
+   "end": 0.710374
+  },
+  {
+   "text": "le",
+   "start": 0.733958,
+   "end": 0.816499
+  },
+  {
+   "text": "dan",
+   "start": 0.851875,
+   "end": 1.123083
+  },
+  {
+   "text": "como",
+   "start": 1.382541,
+   "end": 1.571207
+  },
+  {
+   "text": "máximo",
+   "start": 1.594791,
+   "end": 2.113666
+  },
+  {
+   "text": "dos",
+   "start": 2.420291,
+   "end": 2.573582
+  },
+  {
+   "text": "segundos",
+   "start": 2.573583,
+   "end": 3.127833
+  }
+ ]
+}

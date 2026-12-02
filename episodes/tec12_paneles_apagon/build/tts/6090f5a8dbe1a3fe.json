@@ -1,0 +1,66 @@
+{
+ "text": "Así sí puedes ser una isla... sin poner a nadie en peligro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "sí",
+   "start": 0.343458,
+   "end": 0.430416
+  },
+  {
+   "text": "puedes",
+   "start": 0.506541,
+   "end": 0.734791
+  },
+  {
+   "text": "ser",
+   "start": 0.734791,
+   "end": 0.865207
+  },
+  {
+   "text": "una",
+   "start": 0.876083,
+   "end": 1.017374
+  },
+  {
+   "text": "isla",
+   "start": 1.07175,
+   "end": 1.365208
+  },
+  {
+   "text": "sin",
+   "start": 1.604333,
+   "end": 1.810874
+  },
+  {
+   "text": "poner",
+   "start": 1.82175,
+   "end": 2.02825
+  },
+  {
+   "text": "a",
+   "start": 2.02825,
+   "end": 2.104333
+  },
+  {
+   "text": "nadie",
+   "start": 2.126083,
+   "end": 2.386958
+  },
+  {
+   "text": "en",
+   "start": 2.419583,
+   "end": 2.517374
+  },
+  {
+   "text": "peligro",
+   "start": 2.517375,
+   "end": 2.876083
+  }
+ ]
+}

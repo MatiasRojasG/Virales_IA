@@ -1,0 +1,36 @@
+{
+ "text": "Si tus paneles siguieran enviando energía,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "tus",
+   "start": 0.27825,
+   "end": 0.397833
+  },
+  {
+   "text": "paneles",
+   "start": 0.452166,
+   "end": 0.767374
+  },
+  {
+   "text": "siguieran",
+   "start": 0.767375,
+   "end": 1.126083
+  },
+  {
+   "text": "enviando",
+   "start": 1.136958,
+   "end": 1.473916
+  },
+  {
+   "text": "energía",
+   "start": 1.506541,
+   "end": 1.973916
+  }
+ ]
+}

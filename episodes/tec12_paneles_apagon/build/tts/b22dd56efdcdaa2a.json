@@ -1,0 +1,36 @@
+{
+ "text": "copia el ritmo de la red:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "copia",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "el",
+   "start": 0.397833,
+   "end": 0.484791
+  },
+  {
+   "text": "ritmo",
+   "start": 0.495666,
+   "end": 0.789124
+  },
+  {
+   "text": "de",
+   "start": 0.810875,
+   "end": 0.886958
+  },
+  {
+   "text": "la",
+   "start": 0.908708,
+   "end": 1.006541
+  },
+  {
+   "text": "red",
+   "start": 1.02825,
+   "end": 1.2565
+  }
+ ]
+}

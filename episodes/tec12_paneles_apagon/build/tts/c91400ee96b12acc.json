@@ -1,0 +1,26 @@
+{
+ "text": "ese cable tendría corriente...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "ese",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "cable",
+   "start": 0.354333,
+   "end": 0.560874
+  },
+  {
+   "text": "tendría",
+   "start": 0.626083,
+   "end": 0.952166
+  },
+  {
+   "text": "corriente",
+   "start": 1.017375,
+   "end": 1.441291
+  }
+ ]
+}

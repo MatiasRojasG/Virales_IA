@@ -1,0 +1,36 @@
+{
+ "text": "y tu casa queda a oscuras.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.136916
+  },
+  {
+   "text": "tu",
+   "start": 0.202166,
+   "end": 0.267374
+  },
+  {
+   "text": "casa",
+   "start": 0.32175,
+   "end": 0.517416
+  },
+  {
+   "text": "queda",
+   "start": 0.593458,
+   "end": 0.778249
+  },
+  {
+   "text": "a",
+   "start": 0.8,
+   "end": 0.810875
+  },
+  {
+   "text": "oscuras",
+   "start": 0.854333,
+   "end": 1.354333
+  }
+ ]
+}

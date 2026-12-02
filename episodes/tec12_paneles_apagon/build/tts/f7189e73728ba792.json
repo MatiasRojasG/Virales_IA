@@ -1,0 +1,26 @@
+{
+ "text": "Si siguieran enviando energía,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "siguieran",
+   "start": 0.267375,
+   "end": 0.636958
+  },
+  {
+   "text": "enviando",
+   "start": 0.647833,
+   "end": 1.006541
+  },
+  {
+   "text": "energía",
+   "start": 1.02825,
+   "end": 1.484791
+  }
+ ]
+}
