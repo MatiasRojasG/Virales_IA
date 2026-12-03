@@ -1,0 +1,73 @@
+{
+ "fecha": "3 DIC 2026",
+ "hora_publicacion": "2026-12-03 12:00 America/Santiago (15:00 UTC); ventana de noticias desde 2026-12-02 15:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/antena.jpg", "img/nsa.jpg", "img/waymo.jpg", "img/gaia.jpg"],
+  "focos": [[0.5, 0.3], [0.5, 0.5], [0.5, 0.5], [0.5, 0.5]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "TELECOMUNICACIONES",
+   "titulo": "En Chile, el 5G ya supera al 4G",
+   "texto": "Según cifras de la Subtel al tercer trimestre, Chile tiene 11,3 millones de conexiones 5G y 11,26 millones de 4G. Es la primera vez que el 5G queda adelante: creció 28,8 % en un año, mientras el 4G cayó 14,5 %.",
+   "importa": "La Subtel esperaba este cruce recién para enero de 2027. En total hay unos 22,9 millones de conexiones móviles: más de una por habitante.",
+   "fuente": "Subtel, vía BioBioChile y El Periodista · 2 dic 2026",
+   "publicada": "2026-12-02 (BioBioChile, El Periodista, Chócale)",
+   "img": "img/antena.jpg",
+   "foco": [0.5, 0.3],
+   "pie": "Antena de celulares camuflada como palmera en Maipú"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "La NSA pide pasar ya al cifrado poscuántico",
+   "texto": "La agencia de seguridad de EE. UU. pidió acelerar el cambio a cifrados que resistan a las computadoras cuánticas. Lo justificó en hallazgos recientes hechos con IA en laboratorios privados, sin nombrar a las empresas ni detallar los resultados.",
+   "importa": "El cifrado protege tus mensajes, tu banco y tus compras. El gobierno de EE. UU. dijo que no hay una amenaza inmediata ni generalizada, pero que conviene no esperar.",
+   "fuente": "NSA, vía CNBC y CSO Online · 2 dic 2026",
+   "publicada": "2026-12-02 (CNBC, VentureBeat, CSO Online)",
+   "img": "img/nsa.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Sede de la NSA en Fort Meade, Maryland"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "La UE prohíbe las apps que «desnudan» fotos con IA",
+   "texto": "Desde el 2 de diciembre rige en la Unión Europea la prohibición de sistemas de IA que crean imágenes, videos o audios sexuales realistas de una persona identificable sin su consentimiento. Alcanza a quienes los ofrecen y a quienes los usan.",
+   "importa": "Las multas llegan a 35 millones de euros o al 7 % de la facturación mundial. Ese día, la Comisión también pidió información a Apple, Google y Meta sobre cómo tratan estas apps.",
+   "fuente": "Comisión Europea · 2 dic 2026",
+   "publicada": "2026-12-02 (Comisión Europea; EU Perspectives, Technology.org)",
+   "img": "img/comision.jpg",
+   "foco": [0.62, 0.5],
+   "pie": "Sede de la Comisión Europea en Bruselas"
+  },
+  {
+   "cat": "AUTOS Y MOVILIDAD",
+   "titulo": "Waymo abre sus taxis sin conductor a adolescentes",
+   "texto": "Waymo abrió sus cuentas para jóvenes de 13 a 17 años en Dallas, Houston, Miami, Orlando, San Antonio y Tampa. La cuenta debe estar vinculada a la de un padre o tutor, que la activa por invitación.",
+   "importa": "Ya funcionaba en Phoenix y Nashville. Waymo no ha explicado cómo verifica la edad de los pasajeros ni si habrá tarifas especiales.",
+   "fuente": "Waymo, vía TechCrunch · 2 dic 2026",
+   "publicada": "2026-12-02 (TechCrunch; mlq.ai, Mezha)",
+   "img": "img/waymo.jpg",
+   "foco": [0.62, 0.55],
+   "pie": "Un auto autónomo de Waymo en San Francisco"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Un nuevo mapa de la Vía Láctea revela 23 agujeros negros",
+   "texto": "La Agencia Espacial Europea publicó la cuarta entrega de datos del telescopio Gaia, con cerca de 2.000 millones de estrellas. Incluye 23 agujeros negros «dormidos» nuevos y miles de posibles planetas fuera del sistema solar.",
+   "importa": "Uno de los agujeros negros tiene 37 veces la masa del Sol, el más pesado de su tipo en nuestra galaxia. Los planetas son candidatos: falta confirmarlos con otros telescopios.",
+   "fuente": "ESA, vía Phys.org, EarthSky y Discover · 2 dic 2026",
+   "publicada": "2026-12-02 (Gaia DR4; Phys.org, EarthSky, Discover, Sky at Night)",
+   "img": "img/gaia.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Vía Láctea vista por Gaia (entrega de datos anterior)"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
