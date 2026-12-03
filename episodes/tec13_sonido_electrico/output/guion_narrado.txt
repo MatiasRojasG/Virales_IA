@@ -1,0 +1,29 @@
+[hook] (  0.1s –   7.8s)
+¿Has escuchado el zumbido de un auto eléctrico cuando parte? Como de nave espacial... No es el motor. Es un sonido falso.
+
+[silencio] (  7.8s –  14.8s)
+Un auto a bencina avisa solo: su motor hace ruido. Pero un motor eléctrico, a baja velocidad, casi no se oye.
+
+[peligro] ( 14.8s –  19.5s)
+Imagina que cruzas la calle mirando el celular... y viene uno, en silencio.
+
+[estudio] ( 19.5s –  26.3s)
+Un estudio en Estados Unidos vio que, a baja velocidad, los híbridos chocaban más con peatones que los autos a bencina.
+
+[parlante] ( 26.3s –  31.6s)
+¿La solución? Un parlante en la parte de adelante del auto... que suena a propósito.
+
+[ley] ( 31.6s –  37.0s)
+Se llama AVAS, y en Europa es obligatorio en los eléctricos nuevos desde 2021.
+
+[velocidad] ( 37.0s –  44.5s)
+Pero solo suena cuando vas lento: hasta unos 20 kilómetros por hora en Europa, y 30 en Estados Unidos. ¿Y después?
+
+[viento] ( 44.5s –  48.2s)
+Más rápido, las ruedas y el viento ya hacen bastante ruido.
+
+[tono] ( 48.2s –  54.1s)
+Y en Europa, su tono sube cuando acelera: así sabes, de oído, si viene más rápido.
+
+[cierre] ( 54.1s –  58.6s)
+Ese zumbido no es una falla. Está ahí para que lo escuches... a tiempo.
