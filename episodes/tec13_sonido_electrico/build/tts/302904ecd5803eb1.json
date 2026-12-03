@@ -1,0 +1,61 @@
+{
+ "text": "Pero un motor eléctrico, a baja velocidad, casi no se oye.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "un",
+   "start": 0.27825,
+   "end": 0.365208
+  },
+  {
+   "text": "motor",
+   "start": 0.397833,
+   "end": 0.647833
+  },
+  {
+   "text": "eléctrico",
+   "start": 0.658708,
+   "end": 1.169583
+  },
+  {
+   "text": "a",
+   "start": 1.408708,
+   "end": 1.484791
+  },
+  {
+   "text": "baja",
+   "start": 1.517375,
+   "end": 1.723916
+  },
+  {
+   "text": "velocidad",
+   "start": 1.745666,
+   "end": 2.267416
+  },
+  {
+   "text": "casi",
+   "start": 2.560875,
+   "end": 2.82175
+  },
+  {
+   "text": "no",
+   "start": 2.843458,
+   "end": 2.984749
+  },
+  {
+   "text": "se",
+   "start": 3.006541,
+   "end": 3.126124
+  },
+  {
+   "text": "oye",
+   "start": 3.180416,
+   "end": 3.419541
+  }
+ ]
+}

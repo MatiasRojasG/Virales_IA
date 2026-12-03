@@ -1,0 +1,46 @@
+{
+ "text": "Y en Europa, su tono sube cuando acelera:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "en",
+   "start": 0.180416,
+   "end": 0.267374
+  },
+  {
+   "text": "Europa",
+   "start": 0.289125,
+   "end": 0.723916
+  },
+  {
+   "text": "su",
+   "start": 0.930416,
+   "end": 1.060832
+  },
+  {
+   "text": "tono",
+   "start": 1.136958,
+   "end": 1.310874
+  },
+  {
+   "text": "sube",
+   "start": 1.332625,
+   "end": 1.55
+  },
+  {
+   "text": "cuando",
+   "start": 1.626083,
+   "end": 1.789124
+  },
+  {
+   "text": "acelera",
+   "start": 1.789125,
+   "end": 2.234791
+  }
+ ]
+}

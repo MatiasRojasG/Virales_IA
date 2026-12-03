@@ -1,0 +1,26 @@
+{
+ "text": "Como de nave espacial...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Como",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "de",
+   "start": 0.310875,
+   "end": 0.397833
+  },
+  {
+   "text": "nave",
+   "start": 0.430416,
+   "end": 0.647791
+  },
+  {
+   "text": "espacial",
+   "start": 0.658708,
+   "end": 1.093499
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Más rápido, las ruedas y el viento ya hacen bastante ruido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Más",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "rápido",
+   "start": 0.32175,
+   "end": 0.723916
+  },
+  {
+   "text": "las",
+   "start": 0.973916,
+   "end": 1.126082
+  },
+  {
+   "text": "ruedas",
+   "start": 1.136958,
+   "end": 1.463041
+  },
+  {
+   "text": "y",
+   "start": 1.495666,
+   "end": 1.517416
+  },
+  {
+   "text": "el",
+   "start": 1.52825,
+   "end": 1.626083
+  },
+  {
+   "text": "viento",
+   "start": 1.647833,
+   "end": 1.952166
+  },
+  {
+   "text": "ya",
+   "start": 2.017375,
+   "end": 2.136958
+  },
+  {
+   "text": "hacen",
+   "start": 2.158708,
+   "end": 2.376083
+  },
+  {
+   "text": "bastante",
+   "start": 2.419583,
+   "end": 2.799999
+  },
+  {
+   "text": "ruido",
+   "start": 2.82175,
+   "end": 3.147833
+  }
+ ]
+}

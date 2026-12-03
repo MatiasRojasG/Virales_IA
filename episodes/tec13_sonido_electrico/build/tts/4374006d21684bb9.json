@@ -1,0 +1,36 @@
+{
+ "text": "Ese zumbido no es una falla.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ese",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "zumbido",
+   "start": 0.32175,
+   "end": 0.713041
+  },
+  {
+   "text": "no",
+   "start": 0.745666,
+   "end": 0.886957
+  },
+  {
+   "text": "es",
+   "start": 0.919583,
+   "end": 1.028291
+  },
+  {
+   "text": "una",
+   "start": 1.060875,
+   "end": 1.191291
+  },
+  {
+   "text": "falla",
+   "start": 1.202166,
+   "end": 1.517374
+  }
+ ]
+}

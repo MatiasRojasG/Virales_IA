@@ -1,0 +1,61 @@
+{
+ "text": "hasta unos 20 kilómetros por hora en Europa, y 30 en Estados Unidos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "hasta",
+   "start": 0.097166,
+   "end": 0.344791
+  },
+  {
+   "text": "unos 20 kilómetros",
+   "start": 0.392,
+   "end": 1.465083
+  },
+  {
+   "text": "por",
+   "start": 1.535833,
+   "end": 1.630166
+  },
+  {
+   "text": "hora",
+   "start": 1.630208,
+   "end": 1.771708
+  },
+  {
+   "text": "en",
+   "start": 1.807083,
+   "end": 1.8542489
+  },
+  {
+   "text": "Europa",
+   "start": 1.877833,
+   "end": 2.314166
+  },
+  {
+   "text": "y",
+   "start": 2.573583,
+   "end": 2.632541
+  },
+  {
+   "text": "30",
+   "start": 2.715083,
+   "end": 3.033499
+  },
+  {
+   "text": "en",
+   "start": 3.092458,
+   "end": 3.127833
+  },
+  {
+   "text": "Estados",
+   "start": 3.151416,
+   "end": 3.587749
+  },
+  {
+   "text": "Unidos",
+   "start": 3.611333,
+   "end": 4.083041
+  }
+ ]
+}

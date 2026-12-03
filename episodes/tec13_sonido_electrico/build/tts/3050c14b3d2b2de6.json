@@ -1,0 +1,21 @@
+{
+ "text": "Se llama avas,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.095125,
+   "end": 0.247291
+  },
+  {
+   "text": "llama",
+   "start": 0.29075,
+   "end": 0.529875
+  },
+  {
+   "text": "avas",
+   "start": 0.595125,
+   "end": 0.888583
+  }
+ ]
+}

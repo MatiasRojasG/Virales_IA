@@ -1,0 +1,26 @@
+{
+ "text": "que suena a propósito.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "que",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "suena",
+   "start": 0.213041,
+   "end": 0.495666
+  },
+  {
+   "text": "a",
+   "start": 0.539125,
+   "end": 0.55
+  },
+  {
+   "text": "propósito",
+   "start": 0.615208,
+   "end": 1.136958
+  }
+ ]
+}

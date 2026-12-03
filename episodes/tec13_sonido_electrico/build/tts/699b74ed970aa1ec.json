@@ -1,0 +1,46 @@
+{
+ "text": "Imagina que cruzas la calle mirando el celular...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Imagina",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "que",
+   "start": 0.57175,
+   "end": 0.636958
+  },
+  {
+   "text": "cruzas",
+   "start": 0.702166,
+   "end": 0.995624
+  },
+  {
+   "text": "la",
+   "start": 1.006541,
+   "end": 1.082624
+  },
+  {
+   "text": "calle",
+   "start": 1.147833,
+   "end": 1.354374
+  },
+  {
+   "text": "mirando",
+   "start": 1.386958,
+   "end": 1.713041
+  },
+  {
+   "text": "el",
+   "start": 1.723916,
+   "end": 1.799999
+  },
+  {
+   "text": "celular",
+   "start": 1.82175,
+   "end": 2.234791
+  }
+ ]
+}

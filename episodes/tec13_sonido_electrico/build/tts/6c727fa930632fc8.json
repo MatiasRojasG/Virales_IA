@@ -1,0 +1,46 @@
+{
+ "text": "Está ahí para que lo escuches... a tiempo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Está",
+   "start": 0.093458,
+   "end": 0.354333
+  },
+  {
+   "text": "ahí",
+   "start": 0.365208,
+   "end": 0.506499
+  },
+  {
+   "text": "para",
+   "start": 0.593458,
+   "end": 0.723874
+  },
+  {
+   "text": "que",
+   "start": 0.789125,
+   "end": 0.843458
+  },
+  {
+   "text": "lo",
+   "start": 0.865208,
+   "end": 0.908666
+  },
+  {
+   "text": "escuches",
+   "start": 0.919583,
+   "end": 1.408708
+  },
+  {
+   "text": "a",
+   "start": 1.55,
+   "end": 1.626083
+  },
+  {
+   "text": "tiempo",
+   "start": 1.702166,
+   "end": 2.017374
+  }
+ ]
+}

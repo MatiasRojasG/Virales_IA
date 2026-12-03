@@ -1,0 +1,56 @@
+{
+ "text": "Un auto a bencina avisa solo: su motor hace ruido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "auto",
+   "start": 0.223916,
+   "end": 0.463041
+  },
+  {
+   "text": "a",
+   "start": 0.463041,
+   "end": 0.495666
+  },
+  {
+   "text": "bencina",
+   "start": 0.517375,
+   "end": 0.865208
+  },
+  {
+   "text": "avisa",
+   "start": 0.919583,
+   "end": 1.158708
+  },
+  {
+   "text": "solo",
+   "start": 1.180416,
+   "end": 1.463041
+  },
+  {
+   "text": "su",
+   "start": 1.680416,
+   "end": 1.799999
+  },
+  {
+   "text": "motor",
+   "start": 1.810875,
+   "end": 2.093458
+  },
+  {
+   "text": "hace",
+   "start": 2.093458,
+   "end": 2.278249
+  },
+  {
+   "text": "ruido",
+   "start": 2.3,
+   "end": 2.604333
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "los híbridos chocaban más con peatones que los autos a bencina.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "los",
+   "start": 0.097166,
+   "end": 0.297624
+  },
+  {
+   "text": "híbridos",
+   "start": 0.309416,
+   "end": 0.674999
+  },
+  {
+   "text": "chocaban",
+   "start": 0.733958,
+   "end": 1.111333
+  },
+  {
+   "text": "más",
+   "start": 1.134916,
+   "end": 1.311791
+  },
+  {
+   "text": "con",
+   "start": 1.358958,
+   "end": 1.524041
+  },
+  {
+   "text": "peatones",
+   "start": 1.524041,
+   "end": 1.948582
+  },
+  {
+   "text": "que",
+   "start": 1.99575,
+   "end": 2.054708
+  },
+  {
+   "text": "los",
+   "start": 2.078291,
+   "end": 2.255166
+  },
+  {
+   "text": "autos",
+   "start": 2.255208,
+   "end": 2.597166
+  },
+  {
+   "text": "a",
+   "start": 2.597166,
+   "end": 2.6443319
+  },
+  {
+   "text": "bencina",
+   "start": 2.667916,
+   "end": 3.151416
+  }
+ ]
+}

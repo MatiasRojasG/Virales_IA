@@ -1,0 +1,51 @@
+{
+ "text": "Un parlante en la parte de adelante del auto...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "parlante",
+   "start": 0.245666,
+   "end": 0.647832
+  },
+  {
+   "text": "en",
+   "start": 0.680416,
+   "end": 0.702166
+  },
+  {
+   "text": "la",
+   "start": 0.723916,
+   "end": 0.799999
+  },
+  {
+   "text": "parte",
+   "start": 0.886958,
+   "end": 1.126083
+  },
+  {
+   "text": "de",
+   "start": 1.158708,
+   "end": 1.202166
+  },
+  {
+   "text": "adelante",
+   "start": 1.202166,
+   "end": 1.636957
+  },
+  {
+   "text": "del",
+   "start": 1.658708,
+   "end": 1.778291
+  },
+  {
+   "text": "auto",
+   "start": 1.789125,
+   "end": 2.07175
+  }
+ ]
+}

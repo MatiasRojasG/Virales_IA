@@ -1,0 +1,36 @@
+{
+ "text": "Pero solo suena cuando vas lento:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "solo",
+   "start": 0.267375,
+   "end": 0.5065
+  },
+  {
+   "text": "suena",
+   "start": 0.52825,
+   "end": 0.810875
+  },
+  {
+   "text": "cuando",
+   "start": 0.876083,
+   "end": 1.071749
+  },
+  {
+   "text": "vas",
+   "start": 1.104333,
+   "end": 1.267374
+  },
+  {
+   "text": "lento",
+   "start": 1.289125,
+   "end": 1.582583
+  }
+ ]
+}

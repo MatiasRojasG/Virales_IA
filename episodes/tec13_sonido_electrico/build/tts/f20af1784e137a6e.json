@@ -1,0 +1,56 @@
+{
+ "text": "¿Has escuchado el zumbido de un auto eléctrico cuando parte?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Has",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "escuchado",
+   "start": 0.245666,
+   "end": 0.691332
+  },
+  {
+   "text": "el",
+   "start": 0.713041,
+   "end": 0.778249
+  },
+  {
+   "text": "zumbido",
+   "start": 0.8,
+   "end": 1.158708
+  },
+  {
+   "text": "de",
+   "start": 1.180416,
+   "end": 1.256499
+  },
+  {
+   "text": "un",
+   "start": 1.3,
+   "end": 1.419583
+  },
+  {
+   "text": "auto",
+   "start": 1.430416,
+   "end": 1.669541
+  },
+  {
+   "text": "eléctrico",
+   "start": 1.691291,
+   "end": 2.126082
+  },
+  {
+   "text": "cuando",
+   "start": 2.191291,
+   "end": 2.386957
+  },
+  {
+   "text": "parte",
+   "start": 2.463041,
+   "end": 2.756499
+  }
+ ]
+}

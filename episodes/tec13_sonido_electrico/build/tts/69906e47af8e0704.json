@@ -1,0 +1,51 @@
+{
+ "text": "En Estados Unidos, un estudio vio que, maniobrando lento,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "Estados",
+   "start": 0.226875,
+   "end": 0.651416
+  },
+  {
+   "text": "Unidos",
+   "start": 0.675,
+   "end": 1.08775
+  },
+  {
+   "text": "un",
+   "start": 1.37075,
+   "end": 1.465083
+  },
+  {
+   "text": "estudio",
+   "start": 1.476875,
+   "end": 1.877833
+  },
+  {
+   "text": "vio",
+   "start": 1.913208,
+   "end": 2.078291
+  },
+  {
+   "text": "que",
+   "start": 2.160833,
+   "end": 2.290541
+  },
+  {
+   "text": "maniobrando",
+   "start": 2.55,
+   "end": 3.139625
+  },
+  {
+   "text": "lento",
+   "start": 3.163208,
+   "end": 3.505208
+  }
+ ]
+}

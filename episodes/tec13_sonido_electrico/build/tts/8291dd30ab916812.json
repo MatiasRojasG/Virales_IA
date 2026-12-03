@@ -1,0 +1,46 @@
+{
+ "text": "así sabes, de oído, si viene más rápido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "así",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "sabes",
+   "start": 0.365208,
+   "end": 0.745624
+  },
+  {
+   "text": "de",
+   "start": 1.006541,
+   "end": 1.060874
+  },
+  {
+   "text": "oído",
+   "start": 1.093458,
+   "end": 1.441291
+  },
+  {
+   "text": "si",
+   "start": 1.680416,
+   "end": 1.810832
+  },
+  {
+   "text": "viene",
+   "start": 1.854333,
+   "end": 2.082583
+  },
+  {
+   "text": "más",
+   "start": 2.115208,
+   "end": 2.267374
+  },
+  {
+   "text": "rápido",
+   "start": 2.3,
+   "end": 2.702166
+  }
+ ]
+}

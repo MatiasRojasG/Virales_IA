@@ -1,0 +1,16 @@
+{
+ "text": "¿La solución?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "solución",
+   "start": 0.213041,
+   "end": 0.702166
+  }
+ ]
+}

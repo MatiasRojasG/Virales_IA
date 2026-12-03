@@ -1,0 +1,16 @@
+{
+ "text": "¿Y después?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.136916
+  },
+  {
+   "text": "después",
+   "start": 0.169583,
+   "end": 0.636958
+  }
+ ]
+}

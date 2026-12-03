@@ -1,0 +1,66 @@
+{
+ "text": "y en Europa es obligatorio en eléctricos e híbridos nuevos desde 2021.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "en",
+   "start": 0.1915,
+   "end": 0.274041
+  },
+  {
+   "text": "Europa",
+   "start": 0.285833,
+   "end": 0.663208
+  },
+  {
+   "text": "es",
+   "start": 0.698583,
+   "end": 0.828291
+  },
+  {
+   "text": "obligatorio",
+   "start": 0.840083,
+   "end": 1.406124
+  },
+  {
+   "text": "en",
+   "start": 1.417916,
+   "end": 1.4650819
+  },
+  {
+   "text": "eléctricos",
+   "start": 1.476875,
+   "end": 2.090083
+  },
+  {
+   "text": "e",
+   "start": 2.101875,
+   "end": 2.1490409
+  },
+  {
+   "text": "híbridos",
+   "start": 2.196208,
+   "end": 2.597166
+  },
+  {
+   "text": "nuevos",
+   "start": 2.62075,
+   "end": 2.950958
+  },
+  {
+   "text": "desde",
+   "start": 2.974541,
+   "end": 3.174999
+  },
+  {
+   "text": "2021",
+   "start": 3.210375,
+   "end": 4.094832
+  }
+ ]
+}

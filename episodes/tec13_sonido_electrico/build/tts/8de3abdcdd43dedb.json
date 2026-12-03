@@ -1,0 +1,56 @@
+{
+ "text": "Un estudio en Estados Unidos vio que, a baja velocidad,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.097875,
+   "end": 0.204
+  },
+  {
+   "text": "estudio",
+   "start": 0.215791,
+   "end": 0.628541
+  },
+  {
+   "text": "en",
+   "start": 0.652125,
+   "end": 0.711083
+  },
+  {
+   "text": "Estados",
+   "start": 0.722875,
+   "end": 1.135625
+  },
+  {
+   "text": "Unidos",
+   "start": 1.159208,
+   "end": 1.512999
+  },
+  {
+   "text": "vio",
+   "start": 1.548333,
+   "end": 1.701624
+  },
+  {
+   "text": "que",
+   "start": 1.784208,
+   "end": 1.925708
+  },
+  {
+   "text": "a",
+   "start": 2.185125,
+   "end": 2.267666
+  },
+  {
+   "text": "baja",
+   "start": 2.303083,
+   "end": 2.562499
+  },
+  {
+   "text": "velocidad",
+   "start": 2.586083,
+   "end": 3.140333
+  }
+ ]
+}
