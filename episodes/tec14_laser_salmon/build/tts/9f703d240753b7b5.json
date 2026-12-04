@@ -1,0 +1,41 @@
+{
+ "text": "apunta a lo que se lo come.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "apunta",
+   "start": 0.093458,
+   "end": 0.495624
+  },
+  {
+   "text": "a",
+   "start": 0.539125,
+   "end": 0.55
+  },
+  {
+   "text": "lo",
+   "start": 0.560875,
+   "end": 0.626083
+  },
+  {
+   "text": "que",
+   "start": 0.680416,
+   "end": 0.745624
+  },
+  {
+   "text": "se",
+   "start": 0.756541,
+   "end": 0.843499
+  },
+  {
+   "text": "lo",
+   "start": 0.865208,
+   "end": 0.919541
+  },
+  {
+   "text": "come",
+   "start": 0.973916,
+   "end": 1.202166
+  }
+ ]
+}

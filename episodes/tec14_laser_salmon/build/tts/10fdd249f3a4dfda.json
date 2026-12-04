@@ -1,0 +1,61 @@
+{
+ "text": "Un estudio ligado a la empresa vio la mitad de tratamientos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.097875,
+   "end": 0.204
+  },
+  {
+   "text": "estudio",
+   "start": 0.215791,
+   "end": 0.593166
+  },
+  {
+   "text": "ligado",
+   "start": 0.61675,
+   "end": 0.958708
+  },
+  {
+   "text": "a",
+   "start": 0.958708,
+   "end": 1.0058739
+  },
+  {
+   "text": "la",
+   "start": 1.017708,
+   "end": 1.053083
+  },
+  {
+   "text": "empresa",
+   "start": 1.10025,
+   "end": 1.454041
+  },
+  {
+   "text": "vio",
+   "start": 1.489375,
+   "end": 1.630875
+  },
+  {
+   "text": "la",
+   "start": 1.6545,
+   "end": 1.737041
+  },
+  {
+   "text": "mitad",
+   "start": 1.760625,
+   "end": 2.067208
+  },
+  {
+   "text": "de",
+   "start": 2.090791,
+   "end": 2.149749
+  },
+  {
+   "text": "tratamientos",
+   "start": 2.208708,
+   "end": 2.939833
+  }
+ ]
+}

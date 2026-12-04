@@ -1,0 +1,21 @@
+{
+ "text": "Todavía se discute.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Todavía",
+   "start": 0.093458,
+   "end": 0.506499
+  },
+  {
+   "text": "se",
+   "start": 0.52825,
+   "end": 0.636958
+  },
+  {
+   "text": "discute",
+   "start": 0.658708,
+   "end": 1.082624
+  }
+ ]
+}

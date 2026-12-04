@@ -1,0 +1,41 @@
+{
+ "text": "Y el truco está en la luz:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "el",
+   "start": 0.169583,
+   "end": 0.289166
+  },
+  {
+   "text": "truco",
+   "start": 0.343458,
+   "end": 0.560833
+  },
+  {
+   "text": "está",
+   "start": 0.582625,
+   "end": 0.789166
+  },
+  {
+   "text": "en",
+   "start": 0.82175,
+   "end": 0.865208
+  },
+  {
+   "text": "la",
+   "start": 0.886958,
+   "end": 0.973916
+  },
+  {
+   "text": "luz",
+   "start": 0.995666,
+   "end": 1.278291
+  }
+ ]
+}

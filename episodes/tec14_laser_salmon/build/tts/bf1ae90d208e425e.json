@@ -1,0 +1,51 @@
+{
+ "text": "Se pega a su piel... y se la come.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "pega",
+   "start": 0.332625,
+   "end": 0.517416
+  },
+  {
+   "text": "a",
+   "start": 0.52825,
+   "end": 0.55
+  },
+  {
+   "text": "su",
+   "start": 0.57175,
+   "end": 0.669583
+  },
+  {
+   "text": "piel",
+   "start": 0.745666,
+   "end": 0.984791
+  },
+  {
+   "text": "y",
+   "start": 1.158708,
+   "end": 1.213041
+  },
+  {
+   "text": "se",
+   "start": 1.245666,
+   "end": 1.343499
+  },
+  {
+   "text": "la",
+   "start": 1.365208,
+   "end": 1.441291
+  },
+  {
+   "text": "come",
+   "start": 1.506541,
+   "end": 1.745666
+  }
+ ]
+}

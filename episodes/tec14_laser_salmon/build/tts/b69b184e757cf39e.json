@@ -1,0 +1,46 @@
+{
+ "text": "apunta a lo que se lo está comiendo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "apunta",
+   "start": 0.093458,
+   "end": 0.495624
+  },
+  {
+   "text": "a",
+   "start": 0.539125,
+   "end": 0.55
+  },
+  {
+   "text": "lo",
+   "start": 0.57175,
+   "end": 0.636958
+  },
+  {
+   "text": "que",
+   "start": 0.691291,
+   "end": 0.756499
+  },
+  {
+   "text": "se",
+   "start": 0.767375,
+   "end": 0.854333
+  },
+  {
+   "text": "lo",
+   "start": 0.876083,
+   "end": 0.930416
+  },
+  {
+   "text": "está",
+   "start": 0.941291,
+   "end": 1.136957
+  },
+  {
+   "text": "comiendo",
+   "start": 1.202166,
+   "end": 1.582582
+  }
+ ]
+}

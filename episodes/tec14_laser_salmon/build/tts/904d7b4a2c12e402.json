@@ -1,0 +1,31 @@
+{
+ "text": "La clave es la luz:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "clave",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "es",
+   "start": 0.593458,
+   "end": 0.669541
+  },
+  {
+   "text": "la",
+   "start": 0.691291,
+   "end": 0.778249
+  },
+  {
+   "text": "luz",
+   "start": 0.789125,
+   "end": 1.060875
+  }
+ ]
+}

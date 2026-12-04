@@ -1,0 +1,46 @@
+{
+ "text": "Con químicos... pero los piojos se vuelven resistentes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "químicos",
+   "start": 0.32175,
+   "end": 0.767416
+  },
+  {
+   "text": "pero",
+   "start": 1.039125,
+   "end": 1.158708
+  },
+  {
+   "text": "los",
+   "start": 1.180416,
+   "end": 1.299999
+  },
+  {
+   "text": "piojos",
+   "start": 1.365208,
+   "end": 1.626083
+  },
+  {
+   "text": "se",
+   "start": 1.626083,
+   "end": 1.702166
+  },
+  {
+   "text": "vuelven",
+   "start": 1.734791,
+   "end": 2.028249
+  },
+  {
+   "text": "resistentes",
+   "start": 2.039125,
+   "end": 2.745666
+  }
+ ]
+}

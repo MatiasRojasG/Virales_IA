@@ -1,0 +1,36 @@
+{
+ "text": "El blanco no es el pez.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "blanco",
+   "start": 0.234791,
+   "end": 0.560874
+  },
+  {
+   "text": "no",
+   "start": 0.593458,
+   "end": 0.723874
+  },
+  {
+   "text": "es",
+   "start": 0.767375,
+   "end": 0.897791
+  },
+  {
+   "text": "el",
+   "start": 0.897833,
+   "end": 0.973916
+  },
+  {
+   "text": "pez",
+   "start": 1.039125,
+   "end": 1.3
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "text": "¿Cómo se los sacan?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "se",
+   "start": 0.32175,
+   "end": 0.419583
+  },
+  {
+   "text": "los",
+   "start": 0.441291,
+   "end": 0.560874
+  },
+  {
+   "text": "sacan",
+   "start": 0.560875,
+   "end": 0.886958
+  }
+ ]
+}

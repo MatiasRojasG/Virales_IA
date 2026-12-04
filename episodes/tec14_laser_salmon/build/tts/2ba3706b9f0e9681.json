@@ -1,0 +1,61 @@
+{
+ "text": "En una jaula con miles de salmones, los piojos se multiplican.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "una",
+   "start": 0.234791,
+   "end": 0.386957
+  },
+  {
+   "text": "jaula",
+   "start": 0.408708,
+   "end": 0.691333
+  },
+  {
+   "text": "con",
+   "start": 0.756541,
+   "end": 0.854374
+  },
+  {
+   "text": "miles",
+   "start": 0.886958,
+   "end": 1.136958
+  },
+  {
+   "text": "de",
+   "start": 1.158708,
+   "end": 1.202166
+  },
+  {
+   "text": "salmones",
+   "start": 1.223916,
+   "end": 1.691291
+  },
+  {
+   "text": "los",
+   "start": 1.930416,
+   "end": 2.060832
+  },
+  {
+   "text": "piojos",
+   "start": 2.136958,
+   "end": 2.419583
+  },
+  {
+   "text": "se",
+   "start": 2.419583,
+   "end": 2.473916
+  },
+  {
+   "text": "multiplican",
+   "start": 2.506541,
+   "end": 3.093499
+  }
+ ]
+}

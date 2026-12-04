@@ -1,0 +1,71 @@
+{
+ "text": "O sacando a los peces para lavarlos con agua tibia o a presión.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "O",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "sacando",
+   "start": 0.169583,
+   "end": 0.517374
+  },
+  {
+   "text": "a",
+   "start": 0.517375,
+   "end": 0.55
+  },
+  {
+   "text": "los",
+   "start": 0.57175,
+   "end": 0.702166
+  },
+  {
+   "text": "peces",
+   "start": 0.756541,
+   "end": 0.984791
+  },
+  {
+   "text": "para",
+   "start": 1.039125,
+   "end": 1.180416
+  },
+  {
+   "text": "lavarlos",
+   "start": 1.191291,
+   "end": 1.593457
+  },
+  {
+   "text": "con",
+   "start": 1.636958,
+   "end": 1.734791
+  },
+  {
+   "text": "agua",
+   "start": 1.745666,
+   "end": 1.941332
+  },
+  {
+   "text": "tibia",
+   "start": 2.017375,
+   "end": 2.27825
+  },
+  {
+   "text": "o",
+   "start": 2.32175,
+   "end": 2.386958
+  },
+  {
+   "text": "a",
+   "start": 2.397833,
+   "end": 2.441291
+  },
+  {
+   "text": "presión",
+   "start": 2.506541,
+   "end": 2.854374
+  }
+ ]
+}

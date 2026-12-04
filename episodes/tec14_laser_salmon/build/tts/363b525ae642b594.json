@@ -1,0 +1,46 @@
+{
+ "text": "las escamas, brillantes, la reflejan. Como un espejo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "las",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "escamas",
+   "start": 0.27825,
+   "end": 0.7565
+  },
+  {
+   "text": "brillantes",
+   "start": 1.017375,
+   "end": 1.560833
+  },
+  {
+   "text": "la",
+   "start": 1.767375,
+   "end": 1.876083
+  },
+  {
+   "text": "reflejan",
+   "start": 1.897833,
+   "end": 2.354374
+  },
+  {
+   "text": "Como",
+   "start": 3.130416,
+   "end": 3.336957
+  },
+  {
+   "text": "un",
+   "start": 3.358708,
+   "end": 3.445666
+  },
+  {
+   "text": "espejo",
+   "start": 3.456541,
+   "end": 3.891332
+  }
+ ]
+}

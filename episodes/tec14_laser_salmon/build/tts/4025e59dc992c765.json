@@ -1,0 +1,36 @@
+{
+ "text": "Es esto: un piojo de mar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "esto",
+   "start": 0.256541,
+   "end": 0.539166
+  },
+  {
+   "text": "un",
+   "start": 0.745666,
+   "end": 0.919582
+  },
+  {
+   "text": "piojo",
+   "start": 0.941291,
+   "end": 1.202166
+  },
+  {
+   "text": "de",
+   "start": 1.234791,
+   "end": 1.299999
+  },
+  {
+   "text": "mar.",
+   "start": 1.332625,
+   "end": 1.560875
+  }
+ ]
+}

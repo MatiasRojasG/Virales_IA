@@ -1,0 +1,41 @@
+{
+ "text": "Porque el blanco no es el pez.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "el",
+   "start": 0.332625,
+   "end": 0.397833
+  },
+  {
+   "text": "blanco",
+   "start": 0.430416,
+   "end": 0.745624
+  },
+  {
+   "text": "no",
+   "start": 0.77825,
+   "end": 0.919541
+  },
+  {
+   "text": "es",
+   "start": 0.963041,
+   "end": 1.093457
+  },
+  {
+   "text": "el",
+   "start": 1.093458,
+   "end": 1.169541
+  },
+  {
+   "text": "pez",
+   "start": 1.234791,
+   "end": 1.495666
+  }
+ ]
+}

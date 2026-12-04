@@ -1,0 +1,76 @@
+{
+ "text": "Bajo el mar, en Noruega, un robot le dispara un láser a un salmón...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Bajo",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "el",
+   "start": 0.354333,
+   "end": 0.419541
+  },
+  {
+   "text": "mar",
+   "start": 0.441291,
+   "end": 0.626082
+  },
+  {
+   "text": "en",
+   "start": 0.908708,
+   "end": 1.006541
+  },
+  {
+   "text": "Noruega",
+   "start": 1.017375,
+   "end": 1.463041
+  },
+  {
+   "text": "un",
+   "start": 1.702166,
+   "end": 1.821749
+  },
+  {
+   "text": "robot",
+   "start": 1.832625,
+   "end": 2.11525
+  },
+  {
+   "text": "le",
+   "start": 2.147833,
+   "end": 2.223916
+  },
+  {
+   "text": "dispara",
+   "start": 2.245666,
+   "end": 2.626082
+  },
+  {
+   "text": "un",
+   "start": 2.658708,
+   "end": 2.756541
+  },
+  {
+   "text": "láser",
+   "start": 2.77825,
+   "end": 3.093458
+  },
+  {
+   "text": "a",
+   "start": 3.093458,
+   "end": 3.136916
+  },
+  {
+   "text": "un",
+   "start": 3.180416,
+   "end": 3.289124
+  },
+  {
+   "text": "salmón",
+   "start": 3.310875,
+   "end": 3.680458
+  }
+ ]
+}

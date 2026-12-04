@@ -1,0 +1,56 @@
+{
+ "text": "O sacándolos para lavarlos con agua tibia o a presión.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "O",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "sacándolos",
+   "start": 0.169583,
+   "end": 0.669583
+  },
+  {
+   "text": "para",
+   "start": 0.723916,
+   "end": 0.854332
+  },
+  {
+   "text": "lavarlos",
+   "start": 0.865208,
+   "end": 1.267374
+  },
+  {
+   "text": "con",
+   "start": 1.310875,
+   "end": 1.419583
+  },
+  {
+   "text": "agua",
+   "start": 1.430416,
+   "end": 1.626082
+  },
+  {
+   "text": "tibia",
+   "start": 1.702166,
+   "end": 1.963041
+  },
+  {
+   "text": "o",
+   "start": 2.006541,
+   "end": 2.071749
+  },
+  {
+   "text": "a",
+   "start": 2.082625,
+   "end": 2.126083
+  },
+  {
+   "text": "presión",
+   "start": 2.191291,
+   "end": 2.539124
+  }
+ ]
+}

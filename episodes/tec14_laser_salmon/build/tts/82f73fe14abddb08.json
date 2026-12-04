@@ -1,0 +1,91 @@
+{
+ "text": "Y en Noruega, según sus veterinarios, las heridas de ese manejo son la principal causa de muerte.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "en",
+   "start": 0.1915,
+   "end": 0.285833
+  },
+  {
+   "text": "Noruega",
+   "start": 0.297625,
+   "end": 0.74575
+  },
+  {
+   "text": "según",
+   "start": 0.981583,
+   "end": 1.311791
+  },
+  {
+   "text": "sus",
+   "start": 1.323583,
+   "end": 1.476874
+  },
+  {
+   "text": "veterinarios",
+   "start": 1.500458,
+   "end": 2.207999
+  },
+  {
+   "text": "las",
+   "start": 2.491041,
+   "end": 2.679707
+  },
+  {
+   "text": "heridas",
+   "start": 2.679708,
+   "end": 3.021708
+  },
+  {
+   "text": "de",
+   "start": 3.057083,
+   "end": 3.1042489
+  },
+  {
+   "text": "ese",
+   "start": 3.186791,
+   "end": 3.351874
+  },
+  {
+   "text": "manejo",
+   "start": 3.38725,
+   "end": 3.764625
+  },
+  {
+   "text": "son",
+   "start": 3.788208,
+   "end": 3.953291
+  },
+  {
+   "text": "la",
+   "start": 3.976875,
+   "end": 4.035833
+  },
+  {
+   "text": "principal",
+   "start": 4.106583,
+   "end": 4.542916
+  },
+  {
+   "text": "causa",
+   "start": 4.601875,
+   "end": 4.896666
+  },
+  {
+   "text": "de",
+   "start": 4.920291,
+   "end": 4.991041
+  },
+  {
+   "text": "muerte",
+   "start": 5.026416,
+   "end": 5.380207
+  }
+ ]
+}

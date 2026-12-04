@@ -1,0 +1,41 @@
+{
+ "text": "Otro, independiente, no vio diferencia en 54 días.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Otro",
+   "start": 0.097166,
+   "end": 0.450957
+  },
+  {
+   "text": "independiente",
+   "start": 0.710375,
+   "end": 1.4415
+  },
+  {
+   "text": "no",
+   "start": 1.71275,
+   "end": 1.866041
+  },
+  {
+   "text": "vio",
+   "start": 1.889625,
+   "end": 2.031125
+  },
+  {
+   "text": "diferencia",
+   "start": 2.054708,
+   "end": 2.561791
+  },
+  {
+   "text": "en",
+   "start": 2.608958,
+   "end": 2.679708
+  },
+  {
+   "text": "54 días",
+   "start": 2.6915,
+   "end": 3.965124
+  }
+ ]
+}

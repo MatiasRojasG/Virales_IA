@@ -1,0 +1,51 @@
+{
+ "text": "El robot mira con cámaras y reconoce los piojos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "robot",
+   "start": 0.245666,
+   "end": 0.506541
+  },
+  {
+   "text": "mira",
+   "start": 0.55,
+   "end": 0.734791
+  },
+  {
+   "text": "con",
+   "start": 0.789125,
+   "end": 0.973916
+  },
+  {
+   "text": "cámaras",
+   "start": 0.984791,
+   "end": 1.365207
+  },
+  {
+   "text": "y",
+   "start": 1.386958,
+   "end": 1.419583
+  },
+  {
+   "text": "reconoce",
+   "start": 1.441291,
+   "end": 1.876082
+  },
+  {
+   "text": "los",
+   "start": 1.897833,
+   "end": 2.017416
+  },
+  {
+   "text": "piojos",
+   "start": 2.082625,
+   "end": 2.506541
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "text": "Y en Noruega, según sus veterinarios, las heridas de esos tratamientos son la principal causa de muerte de salmones.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "en",
+   "start": 0.203291,
+   "end": 0.297624
+  },
+  {
+   "text": "Noruega",
+   "start": 0.309416,
+   "end": 0.757541
+  },
+  {
+   "text": "según",
+   "start": 0.993416,
+   "end": 1.311832
+  },
+  {
+   "text": "sus",
+   "start": 1.323583,
+   "end": 1.476874
+  },
+  {
+   "text": "veterinarios",
+   "start": 1.500458,
+   "end": 2.184416
+  },
+  {
+   "text": "las",
+   "start": 2.467458,
+   "end": 2.656124
+  },
+  {
+   "text": "heridas",
+   "start": 2.656125,
+   "end": 2.998125
+  },
+  {
+   "text": "de",
+   "start": 3.0335,
+   "end": 3.0806659
+  },
+  {
+   "text": "esos",
+   "start": 3.163208,
+   "end": 3.399041
+  },
+  {
+   "text": "tratamientos",
+   "start": 3.446208,
+   "end": 4.059416
+  },
+  {
+   "text": "son",
+   "start": 4.059416,
+   "end": 4.224499
+  },
+  {
+   "text": "la",
+   "start": 4.248125,
+   "end": 4.307083
+  },
+  {
+   "text": "principal",
+   "start": 4.366041,
+   "end": 4.825957
+  },
+  {
+   "text": "causa",
+   "start": 4.884916,
+   "end": 5.179707
+  },
+  {
+   "text": "de",
+   "start": 5.203291,
+   "end": 5.274041
+  },
+  {
+   "text": "muerte",
+   "start": 5.309416,
+   "end": 5.651416
+  },
+  {
+   "text": "de",
+   "start": 5.675,
+   "end": 5.757541
+  },
+  {
+   "text": "salmones",
+   "start": 5.792916,
+   "end": 6.394332
+  }
+ ]
+}

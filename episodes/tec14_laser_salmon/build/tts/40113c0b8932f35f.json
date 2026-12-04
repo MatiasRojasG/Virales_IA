@@ -1,0 +1,46 @@
+{
+ "text": "Dispara solo si dos fotos seguidas lo confirman.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Dispara",
+   "start": 0.097166,
+   "end": 0.509916
+  },
+  {
+   "text": "solo",
+   "start": 0.5335,
+   "end": 0.792916
+  },
+  {
+   "text": "si",
+   "start": 0.8165,
+   "end": 0.934416
+  },
+  {
+   "text": "dos",
+   "start": 0.981583,
+   "end": 1.170249
+  },
+  {
+   "text": "fotos",
+   "start": 1.193875,
+   "end": 1.488666
+  },
+  {
+   "text": "seguidas",
+   "start": 1.488666,
+   "end": 1.936791
+  },
+  {
+   "text": "lo",
+   "start": 1.960375,
+   "end": 2.031125
+  },
+  {
+   "text": "confirman",
+   "start": 2.090083,
+   "end": 2.620749
+  }
+ ]
+}

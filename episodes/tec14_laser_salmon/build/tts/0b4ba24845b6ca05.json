@@ -1,0 +1,46 @@
+{
+ "text": "Así que ese láser no apunta al salmón...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "que",
+   "start": 0.408708,
+   "end": 0.495666
+  },
+  {
+   "text": "ese",
+   "start": 0.55,
+   "end": 0.723916
+  },
+  {
+   "text": "láser",
+   "start": 0.745666,
+   "end": 1.071749
+  },
+  {
+   "text": "no",
+   "start": 1.093458,
+   "end": 1.202166
+  },
+  {
+   "text": "apunta",
+   "start": 1.202166,
+   "end": 1.539124
+  },
+  {
+   "text": "al",
+   "start": 1.55,
+   "end": 1.626083
+  },
+  {
+   "text": "salmón",
+   "start": 1.647833,
+   "end": 2.006541
+  }
+ ]
+}
