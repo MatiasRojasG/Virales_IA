@@ -1,0 +1,23 @@
+[hook] (  0.1s –   6.0s)
+Bajo el mar, un robot le dispara un láser a un salmón... y el salmón sigue nadando. ¿Por qué?
+
+[piojo] (  6.0s –  11.9s)
+El blanco no es el pez. Es esto: un piojo de mar. Se pega a su piel... y se la come.
+
+[jaula] ( 11.9s –  16.7s)
+En una jaula con miles de salmones, los piojos se multiplican. ¿Cómo se los sacan?
+
+[hoy] ( 16.7s –  28.8s)
+Con químicos... pero los piojos se vuelven resistentes. O sacándolos para lavarlos con agua tibia o a presión. Y en Noruega, según sus veterinarios, las heridas de ese manejo son la principal causa de muerte.
+
+[robot] ( 28.8s –  37.1s)
+¿Y si se pudieran sacar sin tocar al pez? El robot mira con cámaras y reconoce los piojos. Dispara solo si dos fotos seguidas lo confirman.
+
+[laser] ( 37.1s –  45.4s)
+La clave es la luz: el piojo, oscuro, la absorbe... las escamas, brillantes, la reflejan. Como un espejo.
+
+[funciona] ( 45.4s –  55.7s)
+¿Funciona? Un estudio ligado a la empresa vio la mitad de tratamientos. Otro, independiente, no vio diferencia en 54 días. Todavía se discute.
+
+[cierre] ( 55.7s –  59.3s)
+Ese láser no apunta al salmón... apunta a lo que se lo come.
