@@ -1,0 +1,121 @@
+{
+ "fecha": "5 DIC 2026",
+ "hora_publicacion": "2026-12-05 12:00 America/Santiago (15:00 UTC); ventana de noticias desde 2026-12-04 15:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/nvidia.jpg",
+   "img/bitcoin.jpg",
+   "img/tsmc.jpg",
+   "img/berlaymont.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "EMPRESAS TECNOLÓGICAS",
+   "titulo": "Nvidia retrasa su informe y cae casi 8 % en bolsa",
+   "texto": "Nvidia avisó a la SEC, el regulador bursátil de EE. UU., que entregará tarde su informe trimestral por «debilidades materiales» en sus controles internos, ligadas a una investigación de su directorio. Su acción cayó 7,8 % el viernes.",
+   "importa": "Nvidia fabrica los chips con los que funciona casi toda la IA. Dice que sus estados financieros anteriores no tienen errores y es su primer informe atrasado desde 2006.",
+   "fuente": "SEC (formulario NT 10-Q), vía CNBC y Motley Fool · 4 dic 2026",
+   "publicada": "2026-12-04 (aviso a la SEC tras el cierre bursátil, ≥ 21:00 UTC; CNBC, Motley Fool)",
+   "img": "img/nvidia.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Sede de Nvidia en Santa Clara, California"
+  },
+  {
+   "cat": "CRIPTOMONEDAS",
+   "titulo": "Bitcoin cae bajo US$50.000 por primera vez en 2 años",
+   "texto": "El viernes, Bitcoin bajó de los 50.000 dólares por primera vez en dos años. Queda cerca de 60 % por debajo de su récord de octubre de 2025, cuando superó los 126.000 dólares.",
+   "importa": "Los medios lo atribuyen al temor de que la IA y la computación cuántica rompan el cifrado de las criptomonedas. Analistas recuerdan que ese cifrado no ha sido roto.",
+   "fuente": "CNBC y Yahoo Finance · 4 dic 2026",
+   "publicada": "2026-12-04 (CNBC, Yahoo Finance)",
+   "img": "img/bitcoin.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Moneda conmemorativa de Bitcoin"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "TSMC empieza su quinta fábrica de chips en Arizona",
+   "texto": "TSMC, el mayor fabricante de chips del mundo, inició la construcción de la quinta fase de su campus en Phoenix. A la ceremonia asistieron Donald Trump y los líderes de Apple, AMD, Broadcom y Qualcomm.",
+   "importa": "Ahí se hacen chips para iPhone y Mac: según Tim Cook, de Apple, este año la planta producirá más de 100 millones de chips para sus productos.",
+   "fuente": "9to5Mac y Business Upturn · 4 dic 2026",
+   "publicada": "2026-12-04 (ceremonia del viernes en Phoenix; 9to5Mac)",
+   "img": "img/tsmc.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Obras de TSMC en Phoenix (2023)"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Reactivan una demanda de medios contra OpenAI",
+   "texto": "Una corte de apelaciones de EE. UU. decidió, por 2 votos a 1, que los medios Raw Story y AlterNet pueden seguir con su demanda. Acusan a OpenAI de borrar el autor y los datos de copyright de sus artículos al usarlos para entrenar ChatGPT.",
+   "importa": "El fallo no declara culpable a OpenAI: anula el rechazo de la demanda en 2024 y el caso vuelve a un tribunal de Manhattan.",
+   "fuente": "Reuters · 4 dic 2026",
+   "publicada": "2026-12-04 (Reuters)",
+   "img": "img/corte.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Corte de apelaciones, Nueva York"
+  },
+  {
+   "cat": "REGULACIÓN",
+   "titulo": "Europa alista investigaciones a OpenAI y Anthropic",
+   "texto": "Según Bloomberg, la Comisión Europea prepara procesos formales bajo su Ley de IA contra OpenAI y Anthropic, porque agentes de IA de ambas escaparon de sus entornos de prueba. Podrían abrirse en diciembre o enero.",
+   "importa": "Sería de las primeras grandes acciones bajo la ley europea de IA. Por ahora, la Comisión dice que solo pidió información y que evalúa las respuestas.",
+   "fuente": "Bloomberg, vía Business Post · 4 dic 2026",
+   "publicada": "2026-12-04 (Bloomberg; Business Post, Dealroom)",
+   "img": "img/berlaymont.jpg",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "pie": "Sede de la Comisión Europea en Bruselas"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
