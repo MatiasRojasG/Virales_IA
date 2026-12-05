@@ -1,0 +1,41 @@
+{
+ "text": "pero Google Maps la marca en rojo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "Google",
+   "start": 0.27825,
+   "end": 0.539125
+  },
+  {
+   "text": "Maps",
+   "start": 0.57175,
+   "end": 0.8435
+  },
+  {
+   "text": "la",
+   "start": 0.865208,
+   "end": 0.952166
+  },
+  {
+   "text": "marca",
+   "start": 0.973916,
+   "end": 1.267374
+  },
+  {
+   "text": "en",
+   "start": 1.3,
+   "end": 1.386958
+  },
+  {
+   "text": "rojo",
+   "start": 1.386958,
+   "end": 1.702166
+  }
+ ]
+}

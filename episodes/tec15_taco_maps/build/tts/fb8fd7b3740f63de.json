@@ -1,0 +1,31 @@
+{
+ "text": "el mapa no ve autos...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "mapa",
+   "start": 0.245666,
+   "end": 0.517416
+  },
+  {
+   "text": "no",
+   "start": 0.55,
+   "end": 0.658708
+  },
+  {
+   "text": "ve",
+   "start": 0.680416,
+   "end": 0.767374
+  },
+  {
+   "text": "autos",
+   "start": 0.8,
+   "end": 1.213041
+  }
+ ]
+}

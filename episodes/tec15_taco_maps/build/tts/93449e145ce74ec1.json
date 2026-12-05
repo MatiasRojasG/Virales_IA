@@ -1,0 +1,51 @@
+{
+ "text": "La clave: Google no ve las calles en vivo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "clave",
+   "start": 0.289125,
+   "end": 0.593458
+  },
+  {
+   "text": "Google",
+   "start": 0.876083,
+   "end": 1.147833
+  },
+  {
+   "text": "no",
+   "start": 1.158708,
+   "end": 1.278291
+  },
+  {
+   "text": "ve",
+   "start": 1.3,
+   "end": 1.376083
+  },
+  {
+   "text": "las",
+   "start": 1.397833,
+   "end": 1.549999
+  },
+  {
+   "text": "calles",
+   "start": 1.593458,
+   "end": 1.886916
+  },
+  {
+   "text": "en",
+   "start": 1.886958,
+   "end": 1.952166
+  },
+  {
+   "text": "vivo",
+   "start": 1.995666,
+   "end": 2.245666
+  }
+ ]
+}

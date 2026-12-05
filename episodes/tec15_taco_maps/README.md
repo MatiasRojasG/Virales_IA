@@ -23,4 +23,5 @@ Elegido automáticamente el 5-dic-2026 (puntaje 48/50, ver `propuestas/2026-12-0
 
 ## Producción
 - Voz: Edge TTS es-CL-CatalinaNeural (+15 %, −10 Hz). Música procedural; SFX sintetizados.
+- QC: 59,1 s, h264 1080×1920 60 fps + aac 48 kHz, −14,4 LUFS, pico −2,7 dBTP, máx. diferencia media entre cuadros 2,5/255 (sin saltos).
 - `python episodes/tec15_taco_maps/build.py --stills` y `python episodes/tec15_taco_maps/build.py`.

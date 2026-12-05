@@ -1,0 +1,21 @@
+{
+ "text": "con 99 celulares encendidos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "con",
+   "start": 0.097166,
+   "end": 0.226874
+  },
+  {
+   "text": "99 celulares",
+   "start": 0.226875,
+   "end": 1.488666
+  },
+  {
+   "text": "encendidos",
+   "start": 1.488666,
+   "end": 2.196207
+  }
+ ]
+}

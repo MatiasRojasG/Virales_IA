@@ -1,0 +1,51 @@
+{
+ "text": "Por los celulares que van dentro de los autos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "los",
+   "start": 0.234791,
+   "end": 0.332624
+  },
+  {
+   "text": "celulares",
+   "start": 0.332625,
+   "end": 0.8
+  },
+  {
+   "text": "que",
+   "start": 0.843458,
+   "end": 0.908666
+  },
+  {
+   "text": "van",
+   "start": 0.930416,
+   "end": 1.093457
+  },
+  {
+   "text": "dentro",
+   "start": 1.136958,
+   "end": 1.397833
+  },
+  {
+   "text": "de",
+   "start": 1.419583,
+   "end": 1.484791
+  },
+  {
+   "text": "los",
+   "start": 1.506541,
+   "end": 1.669582
+  },
+  {
+   "text": "autos",
+   "start": 1.669583,
+   "end": 2.071749
+  }
+ ]
+}

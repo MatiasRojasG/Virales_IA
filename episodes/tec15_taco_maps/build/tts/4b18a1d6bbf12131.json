@@ -1,0 +1,26 @@
+{
+ "text": "Ahora mira el carrito:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahora",
+   "start": 0.095125,
+   "end": 0.399458
+  },
+  {
+   "text": "mira",
+   "start": 0.421208,
+   "end": 0.638583
+  },
+  {
+   "text": "el",
+   "start": 0.660333,
+   "end": 0.714666
+  },
+  {
+   "text": "carrito",
+   "start": 0.758166,
+   "end": 1.127749
+  }
+ ]
+}

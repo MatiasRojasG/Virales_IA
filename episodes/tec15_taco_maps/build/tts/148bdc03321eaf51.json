@@ -1,0 +1,36 @@
+{
+ "text": "Y el mapa dibujó un taco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "el",
+   "start": 0.191291,
+   "end": 0.299999
+  },
+  {
+   "text": "mapa",
+   "start": 0.332625,
+   "end": 0.582625
+  },
+  {
+   "text": "dibujó",
+   "start": 0.604333,
+   "end": 0.973916
+  },
+  {
+   "text": "un",
+   "start": 0.984791,
+   "end": 1.136957
+  },
+  {
+   "text": "taco",
+   "start": 1.147833,
+   "end": 1.397833
+  }
+ ]
+}

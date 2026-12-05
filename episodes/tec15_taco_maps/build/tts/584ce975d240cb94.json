@@ -1,0 +1,26 @@
+{
+ "text": "Esta calle está vacía...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Esta",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "calle",
+   "start": 0.365208,
+   "end": 0.560874
+  },
+  {
+   "text": "está",
+   "start": 0.582625,
+   "end": 0.756541
+  },
+  {
+   "text": "vacía",
+   "start": 0.77825,
+   "end": 1.136958
+  }
+ ]
+}

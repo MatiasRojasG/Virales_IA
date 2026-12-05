@@ -1,0 +1,41 @@
+{
+ "text": "tú quieres saber cómo estará cuando llegues.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "tú",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "quieres",
+   "start": 0.234791,
+   "end": 0.441291
+  },
+  {
+   "text": "saber",
+   "start": 0.441291,
+   "end": 0.691291
+  },
+  {
+   "text": "cómo",
+   "start": 0.756541,
+   "end": 0.886957
+  },
+  {
+   "text": "estará",
+   "start": 0.908708,
+   "end": 1.202166
+  },
+  {
+   "text": "cuando",
+   "start": 1.267375,
+   "end": 1.463041
+  },
+  {
+   "text": "llegues",
+   "start": 1.517375,
+   "end": 1.908666
+  }
+ ]
+}

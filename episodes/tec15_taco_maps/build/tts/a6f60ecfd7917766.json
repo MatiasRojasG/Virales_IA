@@ -1,0 +1,61 @@
+{
+ "text": "Y una IA mezcla ese pasado con lo que pasa ahora.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "una",
+   "start": 0.202166,
+   "end": 0.354332
+  },
+  {
+   "text": "IA",
+   "start": 0.386958,
+   "end": 0.549999
+  },
+  {
+   "text": "mezcla",
+   "start": 0.582625,
+   "end": 0.941333
+  },
+  {
+   "text": "ese",
+   "start": 1.006541,
+   "end": 1.158707
+  },
+  {
+   "text": "pasado",
+   "start": 1.223916,
+   "end": 1.517374
+  },
+  {
+   "text": "con",
+   "start": 1.57175,
+   "end": 1.647833
+  },
+  {
+   "text": "lo",
+   "start": 1.680416,
+   "end": 1.734749
+  },
+  {
+   "text": "que",
+   "start": 1.789125,
+   "end": 1.843458
+  },
+  {
+   "text": "pasa",
+   "start": 1.919583,
+   "end": 2.136958
+  },
+  {
+   "text": "ahora",
+   "start": 2.147833,
+   "end": 2.452166
+  }
+ ]
+}

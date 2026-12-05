@@ -1,0 +1,36 @@
+{
+ "text": "¿Cómo sabe, entonces, dónde hay taco?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "sabe",
+   "start": 0.332625,
+   "end": 0.604375
+  },
+  {
+   "text": "entonces",
+   "start": 0.82175,
+   "end": 1.365208
+  },
+  {
+   "text": "dónde",
+   "start": 1.604333,
+   "end": 1.799999
+  },
+  {
+   "text": "hay",
+   "start": 1.810875,
+   "end": 1.930458
+  },
+  {
+   "text": "taco",
+   "start": 2.006541,
+   "end": 2.256541
+  }
+ ]
+}

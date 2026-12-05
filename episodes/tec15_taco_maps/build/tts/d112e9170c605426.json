@@ -1,0 +1,56 @@
+{
+ "text": "Según Google, acierta en más del 97% de los viajes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Según",
+   "start": 0.097166,
+   "end": 0.486332
+  },
+  {
+   "text": "Google",
+   "start": 0.509916,
+   "end": 0.840124
+  },
+  {
+   "text": "acierta",
+   "start": 1.075958,
+   "end": 1.488708
+  },
+  {
+   "text": "en",
+   "start": 1.51225,
+   "end": 1.583
+  },
+  {
+   "text": "más",
+   "start": 1.606583,
+   "end": 1.783458
+  },
+  {
+   "text": "del",
+   "start": 1.807083,
+   "end": 1.913208
+  },
+  {
+   "text": "97%",
+   "start": 1.936791,
+   "end": 3.127833
+  },
+  {
+   "text": "de",
+   "start": 3.151416,
+   "end": 3.222166
+  },
+  {
+   "text": "los",
+   "start": 3.24575,
+   "end": 3.399041
+  },
+  {
+   "text": "viajes",
+   "start": 3.422625,
+   "end": 3.9415
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "text": "Por eso Maps recuerda cómo se mueve cada calle... por ejemplo, un viernes a las seis.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "eso",
+   "start": 0.234791,
+   "end": 0.408707
+  },
+  {
+   "text": "Maps",
+   "start": 0.430416,
+   "end": 0.669541
+  },
+  {
+   "text": "recuerda",
+   "start": 0.680416,
+   "end": 1.028249
+  },
+  {
+   "text": "cómo",
+   "start": 1.082625,
+   "end": 1.245666
+  },
+  {
+   "text": "se",
+   "start": 1.256541,
+   "end": 1.343499
+  },
+  {
+   "text": "mueve",
+   "start": 1.376083,
+   "end": 1.593458
+  },
+  {
+   "text": "cada",
+   "start": 1.658708,
+   "end": 1.821749
+  },
+  {
+   "text": "calle",
+   "start": 1.876083,
+   "end": 2.136958
+  },
+  {
+   "text": "por",
+   "start": 2.386958,
+   "end": 2.463041
+  },
+  {
+   "text": "ejemplo",
+   "start": 2.473916,
+   "end": 2.886957
+  },
+  {
+   "text": "un",
+   "start": 3.136958,
+   "end": 3.245666
+  },
+  {
+   "text": "viernes",
+   "start": 3.289125,
+   "end": 3.658708
+  },
+  {
+   "text": "a",
+   "start": 3.658708,
+   "end": 3.702166
+  },
+  {
+   "text": "las",
+   "start": 3.713041,
+   "end": 3.832624
+  },
+  {
+   "text": "seis",
+   "start": 3.832625,
+   "end": 4.213041
+  }
+ ]
+}

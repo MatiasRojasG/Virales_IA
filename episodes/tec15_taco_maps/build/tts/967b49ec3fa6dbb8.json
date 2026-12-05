@@ -1,0 +1,31 @@
+{
+ "text": "Muchos puntos rápidos: calle despejada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Muchos",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "puntos",
+   "start": 0.473916,
+   "end": 0.745666
+  },
+  {
+   "text": "rápidos",
+   "start": 0.756541,
+   "end": 1.223916
+  },
+  {
+   "text": "calle",
+   "start": 1.473916,
+   "end": 1.680457
+  },
+  {
+   "text": "despejada",
+   "start": 1.702166,
+   "end": 2.245624
+  }
+ ]
+}

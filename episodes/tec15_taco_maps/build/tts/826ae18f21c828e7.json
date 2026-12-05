@@ -1,0 +1,56 @@
+{
+ "text": "En 2020, un artista en Berlín caminó tirando un carrito...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "2020",
+   "start": 0.250458,
+   "end": 0.993416
+  },
+  {
+   "text": "un",
+   "start": 1.288208,
+   "end": 1.370749
+  },
+  {
+   "text": "artista",
+   "start": 1.382541,
+   "end": 1.795291
+  },
+  {
+   "text": "en",
+   "start": 1.818875,
+   "end": 1.8660409
+  },
+  {
+   "text": "Berlín",
+   "start": 1.925,
+   "end": 2.243416
+  },
+  {
+   "text": "caminó",
+   "start": 2.243416,
+   "end": 2.585416
+  },
+  {
+   "text": "tirando",
+   "start": 2.656125,
+   "end": 3.009916
+  },
+  {
+   "text": "un",
+   "start": 3.0335,
+   "end": 3.175
+  },
+  {
+   "text": "carrito",
+   "start": 3.175,
+   "end": 3.58775
+  }
+ ]
+}

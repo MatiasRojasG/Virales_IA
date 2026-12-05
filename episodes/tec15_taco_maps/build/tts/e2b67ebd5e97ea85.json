@@ -1,0 +1,46 @@
+{
+ "text": "Por eso esa calle vacía se veía roja:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "eso",
+   "start": 0.234791,
+   "end": 0.430457
+  },
+  {
+   "text": "esa",
+   "start": 0.463041,
+   "end": 0.626082
+  },
+  {
+   "text": "calle",
+   "start": 0.691291,
+   "end": 0.886957
+  },
+  {
+   "text": "vacía",
+   "start": 0.919583,
+   "end": 1.267416
+  },
+  {
+   "text": "se",
+   "start": 1.289125,
+   "end": 1.397833
+  },
+  {
+   "text": "veía",
+   "start": 1.419583,
+   "end": 1.713041
+  },
+  {
+   "text": "roja",
+   "start": 1.734791,
+   "end": 2.060874
+  }
+ ]
+}

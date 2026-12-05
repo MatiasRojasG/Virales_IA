@@ -1,0 +1,31 @@
+{
+ "text": "99 celulares, a paso de persona...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "99 celulares",
+   "start": 0.097166,
+   "end": 1.429708
+  },
+  {
+   "text": "a",
+   "start": 1.653791,
+   "end": 1.724541
+  },
+  {
+   "text": "paso",
+   "start": 1.830666,
+   "end": 2.054707
+  },
+  {
+   "text": "de",
+   "start": 2.078291,
+   "end": 2.149041
+  },
+  {
+   "text": "persona",
+   "start": 2.219791,
+   "end": 2.656124
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "text": "Puntos lentos: taco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Puntos",
+   "start": 0.093458,
+   "end": 0.463041
+  },
+  {
+   "text": "lentos",
+   "start": 0.484791,
+   "end": 0.886957
+  },
+  {
+   "text": "taco",
+   "start": 1.136958,
+   "end": 1.376083
+  }
+ ]
+}

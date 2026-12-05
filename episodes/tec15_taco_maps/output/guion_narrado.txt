@@ -1,0 +1,20 @@
+[hook] (  0.1s –   4.7s)
+Esta calle está vacía... pero Google Maps la marca en rojo. ¿Por qué?
+
+[carrito] (  4.7s –  12.6s)
+En 2020, un artista en Berlín caminó tirando un carrito... con 99 celulares. Y el mapa dibujó un taco.
+
+[pregunta] ( 12.6s –  18.0s)
+La clave: Google no ve las calles en vivo. ¿Cómo sabe, entonces, dónde hay taco?
+
+[puntos] ( 18.0s –  29.0s)
+Por los celulares que van dentro de los autos. Con la ubicación activada, comparten dónde están... y a qué velocidad avanzan. Puntos rápidos: calle despejada. Puntos lentos: taco.
+
+[revela] ( 29.0s –  37.2s)
+Ahora mira el carrito: 99 celulares, a paso de persona... para el mapa, son 99 autos casi detenidos.
+
+[futuro] ( 37.2s –  53.2s)
+Pero el taco de ahora no basta: tú quieres saber cómo estará cuando llegues. Por eso Maps recuerda cómo se mueve cada calle... por ejemplo, un viernes a las seis. Y una IA mezcla ese pasado con lo que pasa ahora. Según Google, acierta en más del 97% de los viajes.
+
+[cierre] ( 53.2s –  58.5s)
+Por eso esa calle vacía se veía roja: el mapa no ve autos... ve celulares.

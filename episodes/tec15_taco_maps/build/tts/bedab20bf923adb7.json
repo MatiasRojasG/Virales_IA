@@ -1,0 +1,41 @@
+{
+ "text": "Pero el taco de ahora no basta:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "el",
+   "start": 0.213041,
+   "end": 0.321749
+  },
+  {
+   "text": "taco",
+   "start": 0.376083,
+   "end": 0.582624
+  },
+  {
+   "text": "de",
+   "start": 0.604333,
+   "end": 0.669541
+  },
+  {
+   "text": "ahora",
+   "start": 0.669583,
+   "end": 0.963041
+  },
+  {
+   "text": "no",
+   "start": 0.984791,
+   "end": 1.082624
+  },
+  {
+   "text": "basta",
+   "start": 1.104333,
+   "end": 1.419541
+  }
+ ]
+}

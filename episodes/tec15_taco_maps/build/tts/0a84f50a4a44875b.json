@@ -1,0 +1,66 @@
+{
+ "text": "Con la ubicación activada, comparten dónde están... y a qué velocidad avanzan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "la",
+   "start": 0.223916,
+   "end": 0.289124
+  },
+  {
+   "text": "ubicación",
+   "start": 0.32175,
+   "end": 0.734791
+  },
+  {
+   "text": "activada",
+   "start": 0.745666,
+   "end": 1.223916
+  },
+  {
+   "text": "comparten",
+   "start": 1.463041,
+   "end": 1.919582
+  },
+  {
+   "text": "dónde",
+   "start": 1.963041,
+   "end": 2.104332
+  },
+  {
+   "text": "están",
+   "start": 2.115208,
+   "end": 2.463041
+  },
+  {
+   "text": "y",
+   "start": 2.680416,
+   "end": 2.745624
+  },
+  {
+   "text": "a",
+   "start": 2.756541,
+   "end": 2.799999
+  },
+  {
+   "text": "qué",
+   "start": 2.865208,
+   "end": 2.930416
+  },
+  {
+   "text": "velocidad",
+   "start": 2.941291,
+   "end": 3.430416
+  },
+  {
+   "text": "avanzan",
+   "start": 3.430416,
+   "end": 3.886957
+  }
+ ]
+}
