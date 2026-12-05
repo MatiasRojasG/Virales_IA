@@ -25,3 +25,23 @@ Elegido automáticamente el 5-dic-2026 (puntaje 48/50, ver `propuestas/2026-12-0
 - Voz: Edge TTS es-CL-CatalinaNeural (+15 %, −10 Hz). Música procedural; SFX sintetizados.
 - QC: 59,1 s, h264 1080×1920 60 fps + aac 48 kHz, −14,4 LUFS, pico −2,7 dBTP, máx. diferencia media entre cuadros 2,5/255 (sin saltos).
 - `python episodes/tec15_taco_maps/build.py --stills` y `python episodes/tec15_taco_maps/build.py`.
+
+## Publicación (Metricool, programada el 5-dic-2026)
+- Instagram Reel 10:00 (id 455316638) · YouTube Short 16:00 (id 455316704) · media con SHA 89dc34a.
+- Título YouTube: «¿Cómo sabe Google Maps que hay taco? 🚗 #shorts»
+
+## Texto para publicar
+Esta calle está vacía… pero Google Maps la marca en rojo 🚗🔴
+
+En 2020, el artista Simon Weckert caminó por Berlín tirando un carrito con 99 celulares, y el mapa dibujó un taco.
+¿Por qué? Google no ve las calles en vivo: usa la ubicación y la velocidad (agregadas) de los celulares que van en los
+autos. Muchos puntos lentos = taco. Y para saber cómo estará cuando llegues, una IA mezcla la historia de cada calle
+con lo que pasa ahora; según Google, acierta en más del 97 % de los viajes.
+
+¿Confías en el tiempo que te da Maps o siempre llegas tarde? 👇
+
+Guárdalo para no olvidarlo.
+
+Fuentes: Google, «Google Maps 101: How AI helps predict traffic» (2020) · DeepMind (2020) · Simon Weckert, «Google Maps Hacks» (2020)
+
+#stheqia #googlemaps #tecnologia #inteligenciaartificial #trafico #santiago #movilidad
