@@ -1,0 +1,21 @@
+{
+ "text": "Entonces, ¿hace trampa?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.647791
+  },
+  {
+   "text": "hace",
+   "start": 0.832625,
+   "end": 1.017416
+  },
+  {
+   "text": "trampa",
+   "start": 1.093458,
+   "end": 1.441291
+  }
+ ]
+}

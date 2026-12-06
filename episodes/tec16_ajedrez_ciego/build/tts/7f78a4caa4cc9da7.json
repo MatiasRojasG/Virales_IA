@@ -1,0 +1,41 @@
+{
+ "text": "o cuando un programa revisa cada jugada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "o",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "cuando",
+   "start": 0.223916,
+   "end": 0.408707
+  },
+  {
+   "text": "un",
+   "start": 0.430416,
+   "end": 0.560832
+  },
+  {
+   "text": "programa",
+   "start": 0.560875,
+   "end": 0.919583
+  },
+  {
+   "text": "revisa",
+   "start": 0.941291,
+   "end": 1.289124
+  },
+  {
+   "text": "cada",
+   "start": 1.354333,
+   "end": 1.528249
+  },
+  {
+   "text": "jugada",
+   "start": 1.539125,
+   "end": 1.952166
+  }
+ ]
+}

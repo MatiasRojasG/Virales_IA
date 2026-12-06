@@ -1,0 +1,21 @@
+{
+ "text": "seguimiento del estado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "seguimiento",
+   "start": 0.097875,
+   "end": 0.711083
+  },
+  {
+   "text": "del",
+   "start": 0.734666,
+   "end": 0.840791
+  },
+  {
+   "text": "estado",
+   "start": 0.852583,
+   "end": 1.253541
+  }
+ ]
+}

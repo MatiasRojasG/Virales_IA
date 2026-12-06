@@ -1,0 +1,56 @@
+{
+ "text": "Tiene que imaginar el tablero, jugada por jugada, de memoria.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tiene",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "que",
+   "start": 0.365208,
+   "end": 0.419541
+  },
+  {
+   "text": "imaginar",
+   "start": 0.452166,
+   "end": 0.854332
+  },
+  {
+   "text": "el",
+   "start": 0.865208,
+   "end": 0.952166
+  },
+  {
+   "text": "tablero",
+   "start": 0.995666,
+   "end": 1.332624
+  },
+  {
+   "text": "jugada",
+   "start": 1.57175,
+   "end": 1.952166
+  },
+  {
+   "text": "por",
+   "start": 2.02825,
+   "end": 2.126083
+  },
+  {
+   "text": "jugada",
+   "start": 2.147833,
+   "end": 2.593499
+  },
+  {
+   "text": "de",
+   "start": 2.82175,
+   "end": 2.876083
+  },
+  {
+   "text": "memoria",
+   "start": 2.897833,
+   "end": 3.321749
+  }
+ ]
+}

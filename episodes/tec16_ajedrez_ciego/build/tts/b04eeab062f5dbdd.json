@@ -1,0 +1,46 @@
+{
+ "text": "y ahí ya no hay de dónde copiar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "ahí",
+   "start": 0.191291,
+   "end": 0.386957
+  },
+  {
+   "text": "ya",
+   "start": 0.452166,
+   "end": 0.571749
+  },
+  {
+   "text": "no",
+   "start": 0.604333,
+   "end": 0.723916
+  },
+  {
+   "text": "hay",
+   "start": 0.734791,
+   "end": 0.865207
+  },
+  {
+   "text": "de",
+   "start": 0.908708,
+   "end": 0.984791
+  },
+  {
+   "text": "dónde",
+   "start": 1.017375,
+   "end": 1.23475
+  },
+  {
+   "text": "copiar",
+   "start": 1.289125,
+   "end": 1.647833
+  }
+ ]
+}

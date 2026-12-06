@@ -1,0 +1,61 @@
+{
+ "text": "Para saber dónde está cada pieza, tiene que imaginar el tablero...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "saber",
+   "start": 0.267375,
+   "end": 0.52825
+  },
+  {
+   "text": "dónde",
+   "start": 0.560875,
+   "end": 0.745666
+  },
+  {
+   "text": "está",
+   "start": 0.756541,
+   "end": 0.963082
+  },
+  {
+   "text": "cada",
+   "start": 1.02825,
+   "end": 1.191291
+  },
+  {
+   "text": "pieza",
+   "start": 1.267375,
+   "end": 1.560833
+  },
+  {
+   "text": "tiene",
+   "start": 1.832625,
+   "end": 2.017416
+  },
+  {
+   "text": "que",
+   "start": 2.082625,
+   "end": 2.126083
+  },
+  {
+   "text": "imaginar",
+   "start": 2.169583,
+   "end": 2.604374
+  },
+  {
+   "text": "el",
+   "start": 2.615208,
+   "end": 2.713041
+  },
+  {
+   "text": "tablero",
+   "start": 2.745666,
+   "end": 3.071749
+  }
+ ]
+}

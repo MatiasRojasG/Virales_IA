@@ -1,0 +1,198 @@
+1
+00:00:00,150 --> 00:00:02,236
+Juegas ajedrez
+contra ChatGPT...
+
+2
+00:00:02,236 --> 00:00:03,105
+y de repente mueve
+
+3
+00:00:03,105 --> 00:00:03,866
+un alfil que ya
+
+4
+00:00:03,866 --> 00:00:04,917
+no existe.
+
+5
+00:00:04,917 --> 00:00:06,568
+¿Está haciendo trampa?
+
+6
+00:00:06,568 --> 00:00:08,014
+Las reglas son clarísimas,
+
+7
+00:00:08,014 --> 00:00:08,883
+y cualquier programa de
+
+8
+00:00:08,883 --> 00:00:10,265
+ajedrez las cumple.
+
+9
+00:00:10,265 --> 00:00:10,982
+¿Por qué una IA
+
+10
+00:00:10,982 --> 00:00:12,372
+tan avanzada no?
+
+11
+00:00:12,372 --> 00:00:13,578
+Porque ChatGPT no ve
+
+12
+00:00:13,578 --> 00:00:14,564
+el tablero.
+
+13
+00:00:14,564 --> 00:00:15,779
+Solo recibe una lista
+
+14
+00:00:15,779 --> 00:00:17,690
+de jugadas, en texto.
+
+15
+00:00:17,690 --> 00:00:19,168
+Tiene que imaginar
+el tablero,
+
+16
+00:00:19,168 --> 00:00:20,418
+jugada por jugada,
+
+17
+00:00:20,418 --> 00:00:21,408
+de memoria.
+
+18
+00:00:21,408 --> 00:00:23,260
+Es como jugar a ciegas.
+
+19
+00:00:23,350 --> 00:00:24,937
+Nadie le programó
+las reglas:
+
+20
+00:00:24,937 --> 00:00:26,372
+aprendió adivinando
+qué palabra
+
+21
+00:00:26,372 --> 00:00:27,590
+viene después.
+
+22
+00:00:27,590 --> 00:00:28,644
+Las primeras jugadas se
+
+23
+00:00:28,644 --> 00:00:30,210
+repiten en miles
+de partidas:
+
+24
+00:00:30,210 --> 00:00:31,334
+ahí acierta.
+
+25
+00:00:31,334 --> 00:00:32,389
+Pero cada jugada crea
+
+26
+00:00:32,389 --> 00:00:33,731
+una posición nueva...
+
+27
+00:00:33,731 --> 00:00:34,307
+y ya no hay
+
+28
+00:00:34,307 --> 00:00:35,675
+de dónde copiar.
+
+29
+00:00:35,675 --> 00:00:36,827
+Basta un descuido:
+
+30
+00:00:36,827 --> 00:00:37,784
+olvidar que su alfil
+
+31
+00:00:37,784 --> 00:00:38,970
+fue capturado.
+
+32
+00:00:38,970 --> 00:00:40,133
+El error se arrastra,
+
+33
+00:00:40,133 --> 00:00:41,634
+jugada tras jugada...
+
+34
+00:00:41,634 --> 00:00:42,481
+hasta que mueve una
+
+35
+00:00:42,481 --> 00:00:43,942
+pieza fantasma.
+
+36
+00:00:44,032 --> 00:00:45,261
+Recordar cómo
+quedó todo
+
+37
+00:00:45,261 --> 00:00:46,141
+tras cada cambio se
+
+38
+00:00:46,141 --> 00:00:47,898
+llama seguimiento
+del estado.
+
+39
+00:00:47,898 --> 00:00:48,790
+Por eso suele jugar
+
+40
+00:00:48,790 --> 00:00:49,703
+mejor si le muestras
+
+41
+00:00:49,703 --> 00:00:50,527
+el tablero...
+
+42
+00:00:50,527 --> 00:00:51,267
+o si un programa
+
+43
+00:00:51,267 --> 00:00:52,907
+revisa cada jugada.
+
+44
+00:00:52,907 --> 00:00:54,744
+Entonces, ¿hace trampa?
+
+45
+00:00:54,744 --> 00:00:55,234
+No:
+
+46
+00:00:55,234 --> 00:00:56,493
+juega a ciegas...
+
+47
+00:00:56,493 --> 00:00:57,156
+y se le olvida
+
+48
+00:00:57,156 --> 00:00:58,887
+dónde dejó sus piezas.

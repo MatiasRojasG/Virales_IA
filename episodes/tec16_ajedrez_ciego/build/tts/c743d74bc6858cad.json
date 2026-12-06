@@ -1,0 +1,66 @@
+{
+ "text": "Por eso, estos modelos suelen jugar mejor cuando les muestras el tablero...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "eso",
+   "start": 0.202166,
+   "end": 0.441291
+  },
+  {
+   "text": "estos",
+   "start": 0.734791,
+   "end": 0.973916
+  },
+  {
+   "text": "modelos",
+   "start": 0.995666,
+   "end": 1.310874
+  },
+  {
+   "text": "suelen",
+   "start": 1.310875,
+   "end": 1.582625
+  },
+  {
+   "text": "jugar",
+   "start": 1.582625,
+   "end": 1.8435
+  },
+  {
+   "text": "mejor",
+   "start": 1.865208,
+   "end": 2.136958
+  },
+  {
+   "text": "cuando",
+   "start": 2.202166,
+   "end": 2.376082
+  },
+  {
+   "text": "les",
+   "start": 2.397833,
+   "end": 2.528249
+  },
+  {
+   "text": "muestras",
+   "start": 2.560875,
+   "end": 2.952166
+  },
+  {
+   "text": "el",
+   "start": 2.952166,
+   "end": 3.028249
+  },
+  {
+   "text": "tablero",
+   "start": 3.07175,
+   "end": 3.386958
+  }
+ ]
+}

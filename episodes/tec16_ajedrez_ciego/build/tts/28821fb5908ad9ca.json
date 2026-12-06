@@ -1,0 +1,66 @@
+{
+ "text": "Recordar cómo quedó todo tras cada cambio se llama seguimiento del estado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Recordar",
+   "start": 0.093458,
+   "end": 0.484749
+  },
+  {
+   "text": "cómo",
+   "start": 0.55,
+   "end": 0.713041
+  },
+  {
+   "text": "quedó",
+   "start": 0.77825,
+   "end": 0.984791
+  },
+  {
+   "text": "todo",
+   "start": 1.082625,
+   "end": 1.256541
+  },
+  {
+   "text": "tras",
+   "start": 1.32175,
+   "end": 1.495666
+  },
+  {
+   "text": "cada",
+   "start": 1.539125,
+   "end": 1.702166
+  },
+  {
+   "text": "cambio",
+   "start": 1.767375,
+   "end": 2.02825
+  },
+  {
+   "text": "se",
+   "start": 2.05,
+   "end": 2.147833
+  },
+  {
+   "text": "llama",
+   "start": 2.202166,
+   "end": 2.408707
+  },
+  {
+   "text": "seguimiento",
+   "start": 2.419583,
+   "end": 2.919583
+  },
+  {
+   "text": "del",
+   "start": 2.941291,
+   "end": 3.028249
+  },
+  {
+   "text": "estado",
+   "start": 3.039125,
+   "end": 3.419541
+  }
+ ]
+}

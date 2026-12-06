@@ -1,0 +1,26 @@
+{
+ "text": "Juegas ajedrez contra ChatGPT...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Juegas",
+   "start": 0.093458,
+   "end": 0.430416
+  },
+  {
+   "text": "ajedrez",
+   "start": 0.430416,
+   "end": 0.832582
+  },
+  {
+   "text": "contra",
+   "start": 0.876083,
+   "end": 1.104333
+  },
+  {
+   "text": "ChatGPT",
+   "start": 1.169583,
+   "end": 1.789166
+  }
+ ]
+}

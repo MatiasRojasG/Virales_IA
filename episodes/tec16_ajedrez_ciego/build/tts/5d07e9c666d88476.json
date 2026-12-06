@@ -1,0 +1,31 @@
+{
+ "text": "jugada por jugada, de memoria.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "jugada",
+   "start": 0.097166,
+   "end": 0.509916
+  },
+  {
+   "text": "por",
+   "start": 0.592458,
+   "end": 0.698583
+  },
+  {
+   "text": "jugada",
+   "start": 0.722166,
+   "end": 1.193874
+  },
+  {
+   "text": "de",
+   "start": 1.465083,
+   "end": 1.535833
+  },
+  {
+   "text": "memoria",
+   "start": 1.571208,
+   "end": 2.031124
+  }
+ ]
+}

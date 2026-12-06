@@ -1,0 +1,36 @@
+{
+ "text": "Las reglas del ajedrez son clarísimas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "reglas",
+   "start": 0.289125,
+   "end": 0.57175
+  },
+  {
+   "text": "del",
+   "start": 0.582625,
+   "end": 0.669583
+  },
+  {
+   "text": "ajedrez",
+   "start": 0.669583,
+   "end": 1.039124
+  },
+  {
+   "text": "son",
+   "start": 1.039125,
+   "end": 1.234791
+  },
+  {
+   "text": "clarísimas",
+   "start": 1.234791,
+   "end": 1.843499
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "aprendió leyendo muchísimos textos, adivinando qué viene después.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "aprendió",
+   "start": 0.093458,
+   "end": 0.495624
+  },
+  {
+   "text": "leyendo",
+   "start": 0.517375,
+   "end": 0.843458
+  },
+  {
+   "text": "muchísimos",
+   "start": 0.865208,
+   "end": 1.386958
+  },
+  {
+   "text": "textos",
+   "start": 1.441291,
+   "end": 1.810874
+  },
+  {
+   "text": "adivinando",
+   "start": 2.02825,
+   "end": 2.560875
+  },
+  {
+   "text": "qué",
+   "start": 2.615208,
+   "end": 2.680416
+  },
+  {
+   "text": "viene",
+   "start": 2.713041,
+   "end": 2.952166
+  },
+  {
+   "text": "después",
+   "start": 2.973916,
+   "end": 3.441291
+  }
+ ]
+}

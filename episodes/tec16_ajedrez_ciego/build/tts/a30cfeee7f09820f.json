@@ -1,0 +1,46 @@
+{
+ "text": "Solo recibe una lista de jugadas, en texto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Solo",
+   "start": 0.097875,
+   "end": 0.380875
+  },
+  {
+   "text": "recibe",
+   "start": 0.4045,
+   "end": 0.758291
+  },
+  {
+   "text": "una",
+   "start": 0.793625,
+   "end": 0.9705
+  },
+  {
+   "text": "lista",
+   "start": 0.994083,
+   "end": 1.288874
+  },
+  {
+   "text": "de",
+   "start": 1.3125,
+   "end": 1.371458
+  },
+  {
+   "text": "jugadas",
+   "start": 1.38325,
+   "end": 1.902125
+  },
+  {
+   "text": "en",
+   "start": 2.067208,
+   "end": 2.244083
+  },
+  {
+   "text": "texto",
+   "start": 2.267708,
+   "end": 2.633291
+  }
+ ]
+}

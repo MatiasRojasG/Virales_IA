@@ -1,0 +1,41 @@
+{
+ "text": "¿Por qué una IA tan avanzada no?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "qué",
+   "start": 0.267375,
+   "end": 0.354333
+  },
+  {
+   "text": "una",
+   "start": 0.376083,
+   "end": 0.539124
+  },
+  {
+   "text": "IA",
+   "start": 0.57175,
+   "end": 0.734791
+  },
+  {
+   "text": "tan",
+   "start": 0.810875,
+   "end": 0.908708
+  },
+  {
+   "text": "avanzada",
+   "start": 0.919583,
+   "end": 1.386958
+  },
+  {
+   "text": "no",
+   "start": 1.419583,
+   "end": 1.560874
+  }
+ ]
+}

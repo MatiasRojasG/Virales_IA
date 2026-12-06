@@ -1,0 +1,61 @@
+{
+ "text": "Nadie le programó las reglas: aprendió adivinando qué palabra viene después.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Nadie",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "le",
+   "start": 0.419583,
+   "end": 0.484791
+  },
+  {
+   "text": "programó",
+   "start": 0.55,
+   "end": 0.897833
+  },
+  {
+   "text": "las",
+   "start": 0.919583,
+   "end": 1.028291
+  },
+  {
+   "text": "reglas",
+   "start": 1.060875,
+   "end": 1.441291
+  },
+  {
+   "text": "aprendió",
+   "start": 1.680416,
+   "end": 2.071707
+  },
+  {
+   "text": "adivinando",
+   "start": 2.07175,
+   "end": 2.57175
+  },
+  {
+   "text": "qué",
+   "start": 2.626083,
+   "end": 2.691291
+  },
+  {
+   "text": "palabra",
+   "start": 2.756541,
+   "end": 3.082624
+  },
+  {
+   "text": "viene",
+   "start": 3.115208,
+   "end": 3.343458
+  },
+  {
+   "text": "después",
+   "start": 3.376083,
+   "end": 3.843458
+  }
+ ]
+}

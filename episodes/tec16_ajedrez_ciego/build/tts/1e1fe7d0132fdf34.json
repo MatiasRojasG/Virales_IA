@@ -1,0 +1,56 @@
+{
+ "text": "Por eso suele jugar mejor si le muestras el tablero...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.202166,
+   "end": 0.386957
+  },
+  {
+   "text": "suele",
+   "start": 0.419583,
+   "end": 0.647833
+  },
+  {
+   "text": "jugar",
+   "start": 0.669583,
+   "end": 0.963041
+  },
+  {
+   "text": "mejor",
+   "start": 0.984791,
+   "end": 1.256541
+  },
+  {
+   "text": "si",
+   "start": 1.27825,
+   "end": 1.386958
+  },
+  {
+   "text": "le",
+   "start": 1.408708,
+   "end": 1.473916
+  },
+  {
+   "text": "muestras",
+   "start": 1.506541,
+   "end": 1.897832
+  },
+  {
+   "text": "el",
+   "start": 1.897833,
+   "end": 1.973916
+  },
+  {
+   "text": "tablero",
+   "start": 2.017375,
+   "end": 2.332583
+  }
+ ]
+}

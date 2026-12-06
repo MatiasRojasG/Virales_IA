@@ -1,0 +1,56 @@
+{
+ "text": "Recordar cómo quedó todo después de cada cambio tiene nombre:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Recordar",
+   "start": 0.093458,
+   "end": 0.473874
+  },
+  {
+   "text": "cómo",
+   "start": 0.539125,
+   "end": 0.702166
+  },
+  {
+   "text": "quedó",
+   "start": 0.767375,
+   "end": 0.973916
+  },
+  {
+   "text": "todo",
+   "start": 1.07175,
+   "end": 1.256541
+  },
+  {
+   "text": "después",
+   "start": 1.27825,
+   "end": 1.615208
+  },
+  {
+   "text": "de",
+   "start": 1.626083,
+   "end": 1.680416
+  },
+  {
+   "text": "cada",
+   "start": 1.756541,
+   "end": 1.930457
+  },
+  {
+   "text": "cambio",
+   "start": 2.006541,
+   "end": 2.256541
+  },
+  {
+   "text": "tiene",
+   "start": 2.332625,
+   "end": 2.517416
+  },
+  {
+   "text": "nombre",
+   "start": 2.55,
+   "end": 2.854333
+  }
+ ]
+}

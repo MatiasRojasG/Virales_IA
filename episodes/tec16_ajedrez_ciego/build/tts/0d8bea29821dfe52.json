@@ -1,0 +1,41 @@
+{
+ "text": "una lista de jugadas, una tras otra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "una",
+   "start": 0.097166,
+   "end": 0.274041
+  },
+  {
+   "text": "lista",
+   "start": 0.297625,
+   "end": 0.580625
+  },
+  {
+   "text": "de",
+   "start": 0.60425,
+   "end": 0.686791
+  },
+  {
+   "text": "jugadas",
+   "start": 0.698583,
+   "end": 1.229249
+  },
+  {
+   "text": "una",
+   "start": 1.465083,
+   "end": 1.641958
+  },
+  {
+   "text": "tras",
+   "start": 1.71275,
+   "end": 1.925
+  },
+  {
+   "text": "otra",
+   "start": 1.936791,
+   "end": 2.219791
+  }
+ ]
+}

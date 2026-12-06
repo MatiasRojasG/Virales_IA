@@ -1,0 +1,56 @@
+{
+ "text": "y de repente mueve un alfil que ya no existe.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "de",
+   "start": 0.180416,
+   "end": 0.267374
+  },
+  {
+   "text": "repente",
+   "start": 0.289125,
+   "end": 0.647833
+  },
+  {
+   "text": "mueve",
+   "start": 0.680416,
+   "end": 0.930416
+  },
+  {
+   "text": "un",
+   "start": 0.963041,
+   "end": 1.049999
+  },
+  {
+   "text": "alfil",
+   "start": 1.060875,
+   "end": 1.397833
+  },
+  {
+   "text": "que",
+   "start": 1.452166,
+   "end": 1.528249
+  },
+  {
+   "text": "ya",
+   "start": 1.593458,
+   "end": 1.702166
+  },
+  {
+   "text": "no",
+   "start": 1.723916,
+   "end": 1.789124
+  },
+  {
+   "text": "existe",
+   "start": 1.810875,
+   "end": 2.234791
+  }
+ ]
+}

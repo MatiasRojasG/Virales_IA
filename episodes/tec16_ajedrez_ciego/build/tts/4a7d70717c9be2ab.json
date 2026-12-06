@@ -1,0 +1,36 @@
+{
+ "text": "Y nadie le programó las reglas:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "nadie",
+   "start": 0.191291,
+   "end": 0.463041
+  },
+  {
+   "text": "le",
+   "start": 0.484791,
+   "end": 0.549999
+  },
+  {
+   "text": "programó",
+   "start": 0.615208,
+   "end": 0.963041
+  },
+  {
+   "text": "las",
+   "start": 0.984791,
+   "end": 1.093499
+  },
+  {
+   "text": "reglas",
+   "start": 1.126083,
+   "end": 1.539124
+  }
+ ]
+}

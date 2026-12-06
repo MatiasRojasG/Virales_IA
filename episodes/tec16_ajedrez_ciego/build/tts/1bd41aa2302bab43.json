@@ -1,0 +1,41 @@
+{
+ "text": "Pero cada jugada crea una posición nueva...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "cada",
+   "start": 0.3,
+   "end": 0.473916
+  },
+  {
+   "text": "jugada",
+   "start": 0.495666,
+   "end": 0.854374
+  },
+  {
+   "text": "crea",
+   "start": 0.930416,
+   "end": 1.115207
+  },
+  {
+   "text": "una",
+   "start": 1.147833,
+   "end": 1.289124
+  },
+  {
+   "text": "posición",
+   "start": 1.354333,
+   "end": 1.734749
+  },
+  {
+   "text": "nueva",
+   "start": 1.734791,
+   "end": 2.049999
+  }
+ ]
+}

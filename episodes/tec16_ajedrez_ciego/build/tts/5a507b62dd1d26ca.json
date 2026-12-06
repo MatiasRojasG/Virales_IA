@@ -1,0 +1,31 @@
+{
+ "text": "Es como jugar a ciegas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "como",
+   "start": 0.256541,
+   "end": 0.408707
+  },
+  {
+   "text": "jugar",
+   "start": 0.419583,
+   "end": 0.702166
+  },
+  {
+   "text": "a",
+   "start": 0.702166,
+   "end": 0.767374
+  },
+  {
+   "text": "ciegas",
+   "start": 0.789125,
+   "end": 1.245666
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Las reglas son clarísimas, y cualquier programa de ajedrez las cumple.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "reglas",
+   "start": 0.289125,
+   "end": 0.560875
+  },
+  {
+   "text": "son",
+   "start": 0.560875,
+   "end": 0.734791
+  },
+  {
+   "text": "clarísimas",
+   "start": 0.734791,
+   "end": 1.267416
+  },
+  {
+   "text": "y",
+   "start": 1.539125,
+   "end": 1.582583
+  },
+  {
+   "text": "cualquier",
+   "start": 1.647833,
+   "end": 1.919583
+  },
+  {
+   "text": "programa",
+   "start": 1.984791,
+   "end": 2.332624
+  },
+  {
+   "text": "de",
+   "start": 2.354333,
+   "end": 2.397791
+  },
+  {
+   "text": "ajedrez",
+   "start": 2.408708,
+   "end": 2.821749
+  },
+  {
+   "text": "las",
+   "start": 2.843458,
+   "end": 2.973874
+  },
+  {
+   "text": "cumple",
+   "start": 3.017375,
+   "end": 3.3
+  }
+ ]
+}

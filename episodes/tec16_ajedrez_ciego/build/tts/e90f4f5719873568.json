@@ -1,0 +1,36 @@
+{
+ "text": "hasta que mueve una pieza fantasma.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "hasta",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "que",
+   "start": 0.365208,
+   "end": 0.419541
+  },
+  {
+   "text": "mueve",
+   "start": 0.441291,
+   "end": 0.680416
+  },
+  {
+   "text": "una",
+   "start": 0.713041,
+   "end": 0.865207
+  },
+  {
+   "text": "pieza",
+   "start": 0.941291,
+   "end": 1.158666
+  },
+  {
+   "text": "fantasma",
+   "start": 1.180416,
+   "end": 1.702166
+  }
+ ]
+}

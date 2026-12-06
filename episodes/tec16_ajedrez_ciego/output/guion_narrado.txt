@@ -1,0 +1,23 @@
+[hook] (  0.1s –   6.5s)
+Juegas ajedrez contra ChatGPT... y de repente mueve un alfil que ya no existe. ¿Está haciendo trampa?
+
+[reglas] (  6.5s –  12.3s)
+Las reglas son clarísimas, y cualquier programa de ajedrez las cumple. ¿Por qué una IA tan avanzada no?
+
+[texto] ( 12.3s –  17.6s)
+Porque ChatGPT no ve el tablero. Solo recibe una lista de jugadas, en texto.
+
+[ciegas] ( 17.6s –  23.3s)
+Tiene que imaginar el tablero, jugada por jugada, de memoria. Es como jugar a ciegas.
+
+[aprende] ( 23.3s –  35.6s)
+Nadie le programó las reglas: aprendió adivinando qué palabra viene después. Las primeras jugadas se repiten en miles de partidas: ahí acierta. Pero cada jugada crea una posición nueva... y ya no hay de dónde copiar.
+
+[error] ( 35.6s –  44.0s)
+Basta un descuido: olvidar que su alfil fue capturado. El error se arrastra, jugada tras jugada... hasta que mueve una pieza fantasma.
+
+[solucion] ( 44.0s –  52.9s)
+Recordar cómo quedó todo tras cada cambio se llama seguimiento del estado. Por eso suele jugar mejor si le muestras el tablero... o si un programa revisa cada jugada.
+
+[cierre] ( 52.9s –  59.0s)
+Entonces, ¿hace trampa? No: juega a ciegas... y se le olvida dónde dejó sus piezas.

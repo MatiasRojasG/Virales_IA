@@ -1,0 +1,61 @@
+{
+ "text": "Las primeras jugadas se repiten en miles de partidas: ahí acierta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "primeras",
+   "start": 0.310875,
+   "end": 0.626083
+  },
+  {
+   "text": "jugadas",
+   "start": 0.636958,
+   "end": 1.006541
+  },
+  {
+   "text": "se",
+   "start": 1.006541,
+   "end": 1.115249
+  },
+  {
+   "text": "repiten",
+   "start": 1.147833,
+   "end": 1.528249
+  },
+  {
+   "text": "en",
+   "start": 1.539125,
+   "end": 1.636958
+  },
+  {
+   "text": "miles",
+   "start": 1.669583,
+   "end": 1.930458
+  },
+  {
+   "text": "de",
+   "start": 1.941291,
+   "end": 1.984749
+  },
+  {
+   "text": "partidas",
+   "start": 2.05,
+   "end": 2.539125
+  },
+  {
+   "text": "ahí",
+   "start": 2.713041,
+   "end": 2.908707
+  },
+  {
+   "text": "acierta",
+   "start": 2.930416,
+   "end": 3.397791
+  }
+ ]
+}

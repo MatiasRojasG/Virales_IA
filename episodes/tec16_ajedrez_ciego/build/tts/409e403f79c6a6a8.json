@@ -1,0 +1,46 @@
+{
+ "text": "Un programa de ajedrez sencillo las cumple siempre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.236416
+  },
+  {
+   "text": "programa",
+   "start": 0.247291,
+   "end": 0.616874
+  },
+  {
+   "text": "de",
+   "start": 0.638583,
+   "end": 0.692916
+  },
+  {
+   "text": "ajedrez",
+   "start": 0.692916,
+   "end": 1.073332
+  },
+  {
+   "text": "sencillo",
+   "start": 1.073375,
+   "end": 1.497291
+  },
+  {
+   "text": "las",
+   "start": 1.519041,
+   "end": 1.660332
+  },
+  {
+   "text": "cumple",
+   "start": 1.703791,
+   "end": 1.953791
+  },
+  {
+   "text": "siempre",
+   "start": 1.975541,
+   "end": 2.323374
+  }
+ ]
+}
