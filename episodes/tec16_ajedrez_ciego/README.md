@@ -27,3 +27,7 @@ Elegido automáticamente el 6-dic-2026 (puntaje 45/50, ver `propuestas/2026-12-0
 - QC: 59,6 s, h264 1080×1920 60 fps + aac 48 kHz, −14,5 LUFS, pico −2,7 dBFS, máx. diferencia media entre cuadros
   3,4/255 (sin saltos aislados).
 - `python episodes/tec16_ajedrez_ciego/build.py --stills` y `python episodes/tec16_ajedrez_ciego/build.py`.
+
+## Publicación (Metricool, programada el 6-dic-2026)
+- Instagram Reel 10:00 (id 456310038) · YouTube Short 16:00 (id 456310105) · media con SHA 9e257fa.
+- Título YouTube: «¿Por qué ChatGPT hace trampa en ajedrez? ♟️ #shorts».
