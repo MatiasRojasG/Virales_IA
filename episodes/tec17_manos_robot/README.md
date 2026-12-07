@@ -49,3 +49,8 @@ Res (1984, 1987) · Yuan, Dong y Adelson, Sensors (2017, MIT) · OpenAI, «Solvi
 Animación propia de stheq.ia.
 
 #stheqia #robotica #robots #tecnologia #ciencia #inteligenciaartificial #ingenieria
+
+## Publicación (Metricool, stheticIA)
+- Instagram Reel: 7-dic-2026 12:00 (America/Santiago), id 457623842.
+- YouTube Short: 7-dic-2026 16:00 (America/Santiago), id 457624063. Título: «¿Por qué a los robots les cuesta agarrar un huevo? 🥚🤖 #shorts».
+- Media del commit e6d078b. El carrusel de noticias del día sale a las 11:00 (id 457618558).
