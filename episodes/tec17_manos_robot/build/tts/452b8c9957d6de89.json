@@ -1,0 +1,36 @@
+{
+ "text": "¿Entonces por qué les cuesta tanto?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.539124
+  },
+  {
+   "text": "por",
+   "start": 0.604333,
+   "end": 0.691291
+  },
+  {
+   "text": "qué",
+   "start": 0.745666,
+   "end": 0.799999
+  },
+  {
+   "text": "les",
+   "start": 0.82175,
+   "end": 0.952166
+  },
+  {
+   "text": "cuesta",
+   "start": 0.995666,
+   "end": 1.234791
+  },
+  {
+   "text": "tanto",
+   "start": 1.3,
+   "end": 1.582625
+  }
+ ]
+}

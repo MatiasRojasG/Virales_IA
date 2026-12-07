@@ -1,0 +1,20 @@
+[hook] (  0.1s –   6.6s)
+Una computadora le gana al campeón mundial de ajedrez... pero a muchos robots les cuesta agarrar un huevo. ¿Por qué?
+
+[apretar] (  6.6s –  12.8s)
+Para agarrarlo, hay que apretar justo. Muy poco, y se resbala. Demasiado, y se rompe.
+
+[tacto] ( 12.8s –  24.8s)
+Tú lo haces sin pensar, porque tu mano siente. Tiene unos 17.000 sensores de tacto. Si el huevo empieza a resbalar, lo notas... y en menos de una décima de segundo, aprietas un poco más.
+
+[robot] ( 24.8s –  31.0s)
+Muchos robots, en cambio, se guían sobre todo con cámaras. Ven el huevo... pero no lo sienten.
+
+[paradoja] ( 31.0s –  38.3s)
+Para una máquina, el ajedrez es lo fácil... y lo que tú haces sin pensar, es lo difícil. Se llama paradoja de Moravec.
+
+[solucion] ( 38.3s –  51.2s)
+Por eso les están dando tacto: un gel con una cámara adentro, que ve cómo se aplasta. Y una mano robótica de OpenAI practicó 13.000 años en simulación para resolver un cubo Rubik... y aun así, a veces se le caía.
+
+[cierre] ( 51.2s –  57.9s)
+¿Entonces por qué les cuesta tanto? Porque agarrar no es solo apretar... es sentir, y corregir a cada instante.

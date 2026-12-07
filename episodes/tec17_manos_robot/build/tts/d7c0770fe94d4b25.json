@@ -1,0 +1,66 @@
+{
+ "text": "y en menos de una décima de segundo, aprietas un poco más.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "en",
+   "start": 0.1915,
+   "end": 0.297625
+  },
+  {
+   "text": "menos",
+   "start": 0.333,
+   "end": 0.616
+  },
+  {
+   "text": "de",
+   "start": 0.639625,
+   "end": 0.710375
+  },
+  {
+   "text": "una",
+   "start": 0.757541,
+   "end": 0.934416
+  },
+  {
+   "text": "décima",
+   "start": 0.958,
+   "end": 1.323583
+  },
+  {
+   "text": "de",
+   "start": 1.347166,
+   "end": 1.429707
+  },
+  {
+   "text": "segundo",
+   "start": 1.453291,
+   "end": 1.889624
+  },
+  {
+   "text": "aprietas",
+   "start": 2.13725,
+   "end": 2.62075
+  },
+  {
+   "text": "un",
+   "start": 2.632541,
+   "end": 2.797624
+  },
+  {
+   "text": "poco",
+   "start": 2.809416,
+   "end": 3.021666
+  },
+  {
+   "text": "más",
+   "start": 3.0335,
+   "end": 3.340083
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Para agarrarlo, hay que apretar justo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "agarrarlo",
+   "start": 0.332625,
+   "end": 0.8
+  },
+  {
+   "text": "hay",
+   "start": 1.05,
+   "end": 1.158708
+  },
+  {
+   "text": "que",
+   "start": 1.223916,
+   "end": 1.256541
+  },
+  {
+   "text": "apretar",
+   "start": 1.256541,
+   "end": 1.615249
+  },
+  {
+   "text": "justo",
+   "start": 1.636958,
+   "end": 2.006541
+  }
+ ]
+}

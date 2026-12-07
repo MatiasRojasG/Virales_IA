@@ -1,0 +1,31 @@
+{
+ "text": "Muy poco, y se resbala.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Muy",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "poco",
+   "start": 0.376083,
+   "end": 0.669541
+  },
+  {
+   "text": "y",
+   "start": 0.908708,
+   "end": 0.963041
+  },
+  {
+   "text": "se",
+   "start": 0.995666,
+   "end": 1.093499
+  },
+  {
+   "text": "resbala",
+   "start": 1.115208,
+   "end": 1.549999
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "text": "Se llama paradoja de Moravec.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "llama",
+   "start": 0.27825,
+   "end": 0.463041
+  },
+  {
+   "text": "paradoja",
+   "start": 0.539125,
+   "end": 0.963041
+  },
+  {
+   "text": "de",
+   "start": 0.984791,
+   "end": 1.049999
+  },
+  {
+   "text": "Moravec",
+   "start": 1.07175,
+   "end": 1.463041
+  }
+ ]
+}

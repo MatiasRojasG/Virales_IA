@@ -1,0 +1,51 @@
+{
+ "text": "Tú lo haces sin pensar, porque tu mano siente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tú",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "lo",
+   "start": 0.213041,
+   "end": 0.299999
+  },
+  {
+   "text": "haces",
+   "start": 0.32175,
+   "end": 0.560875
+  },
+  {
+   "text": "sin",
+   "start": 0.560875,
+   "end": 0.734791
+  },
+  {
+   "text": "pensar",
+   "start": 0.734791,
+   "end": 1.060874
+  },
+  {
+   "text": "porque",
+   "start": 1.365208,
+   "end": 1.560874
+  },
+  {
+   "text": "tu",
+   "start": 1.626083,
+   "end": 1.691291
+  },
+  {
+   "text": "mano",
+   "start": 1.702166,
+   "end": 1.930416
+  },
+  {
+   "text": "siente",
+   "start": 1.963041,
+   "end": 2.299999
+  }
+ ]
+}

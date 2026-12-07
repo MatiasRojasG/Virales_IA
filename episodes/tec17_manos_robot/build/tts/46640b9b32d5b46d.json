@@ -1,0 +1,61 @@
+{
+ "text": "un gel con una cámara adentro, que ve cómo se aplasta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "un",
+   "start": 0.095125,
+   "end": 0.225541
+  },
+  {
+   "text": "gel",
+   "start": 0.236416,
+   "end": 0.410332
+  },
+  {
+   "text": "con",
+   "start": 0.464666,
+   "end": 0.562499
+  },
+  {
+   "text": "una",
+   "start": 0.573375,
+   "end": 0.725541
+  },
+  {
+   "text": "cámara",
+   "start": 0.79075,
+   "end": 1.051625
+  },
+  {
+   "text": "adentro",
+   "start": 1.105958,
+   "end": 1.475541
+  },
+  {
+   "text": "que",
+   "start": 1.747291,
+   "end": 1.812499
+  },
+  {
+   "text": "ve",
+   "start": 1.845125,
+   "end": 1.932083
+  },
+  {
+   "text": "cómo",
+   "start": 2.008166,
+   "end": 2.171207
+  },
+  {
+   "text": "se",
+   "start": 2.182083,
+   "end": 2.258166
+  },
+  {
+   "text": "aplasta",
+   "start": 2.258166,
+   "end": 2.682082
+  }
+ ]
+}

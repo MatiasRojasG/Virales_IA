@@ -1,0 +1,56 @@
+{
+ "text": "y lo que tú haces sin pensar, es lo difícil.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "lo",
+   "start": 0.169583,
+   "end": 0.245666
+  },
+  {
+   "text": "que",
+   "start": 0.3,
+   "end": 0.365208
+  },
+  {
+   "text": "tú",
+   "start": 0.430416,
+   "end": 0.495624
+  },
+  {
+   "text": "haces",
+   "start": 0.517375,
+   "end": 0.745625
+  },
+  {
+   "text": "sin",
+   "start": 0.745666,
+   "end": 0.919582
+  },
+  {
+   "text": "pensar",
+   "start": 0.919583,
+   "end": 1.256541
+  },
+  {
+   "text": "es",
+   "start": 1.517375,
+   "end": 1.658666
+  },
+  {
+   "text": "lo",
+   "start": 1.680416,
+   "end": 1.756499
+  },
+  {
+   "text": "difícil",
+   "start": 1.789125,
+   "end": 2.245666
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "text": "Demasiado, y se rompe.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Demasiado",
+   "start": 0.095125,
+   "end": 0.660333
+  },
+  {
+   "text": "y",
+   "start": 0.910333,
+   "end": 0.964666
+  },
+  {
+   "text": "se",
+   "start": 0.997291,
+   "end": 1.095124
+  },
+  {
+   "text": "rompe",
+   "start": 1.127708,
+   "end": 1.432041
+  }
+ ]
+}

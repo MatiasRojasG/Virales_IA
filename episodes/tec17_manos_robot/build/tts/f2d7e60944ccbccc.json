@@ -1,0 +1,81 @@
+{
+ "text": "Y una mano robótica de OpenAI practicó 13.000 años en simulación para resolver un cubo Rubik...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "una",
+   "start": 0.226875,
+   "end": 0.380166
+  },
+  {
+   "text": "mano",
+   "start": 0.403791,
+   "end": 0.639624
+  },
+  {
+   "text": "robótica",
+   "start": 0.651416,
+   "end": 1.146707
+  },
+  {
+   "text": "de",
+   "start": 1.170291,
+   "end": 1.241041
+  },
+  {
+   "text": "OpenAI",
+   "start": 1.288208,
+   "end": 1.748124
+  },
+  {
+   "text": "practicó",
+   "start": 1.818875,
+   "end": 2.219833
+  },
+  {
+   "text": "13.000 años",
+   "start": 2.302375,
+   "end": 3.080624
+  },
+  {
+   "text": "en",
+   "start": 3.080666,
+   "end": 3.174999
+  },
+  {
+   "text": "simulación",
+   "start": 3.186791,
+   "end": 3.799999
+  },
+  {
+   "text": "para",
+   "start": 3.811791,
+   "end": 3.965082
+  },
+  {
+   "text": "resolver",
+   "start": 4.000458,
+   "end": 4.424999
+  },
+  {
+   "text": "un",
+   "start": 4.425,
+   "end": 4.601875
+  },
+  {
+   "text": "cubo",
+   "start": 4.613666,
+   "end": 4.849499
+  },
+  {
+   "text": "Rubik",
+   "start": 4.873125,
+   "end": 5.226916
+  }
+ ]
+}

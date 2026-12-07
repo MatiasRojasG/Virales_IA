@@ -1,0 +1,56 @@
+{
+ "text": "Muchos robots, en cambio, se guían sobre todo con cámaras.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Muchos",
+   "start": 0.093458,
+   "end": 0.386916
+  },
+  {
+   "text": "robots",
+   "start": 0.386958,
+   "end": 0.734791
+  },
+  {
+   "text": "en",
+   "start": 0.952166,
+   "end": 1.104332
+  },
+  {
+   "text": "cambio",
+   "start": 1.115208,
+   "end": 1.408666
+  },
+  {
+   "text": "se",
+   "start": 1.647833,
+   "end": 1.778249
+  },
+  {
+   "text": "guían",
+   "start": 1.82175,
+   "end": 2.060875
+  },
+  {
+   "text": "sobre",
+   "start": 2.082625,
+   "end": 2.310875
+  },
+  {
+   "text": "todo",
+   "start": 2.408708,
+   "end": 2.571749
+  },
+  {
+   "text": "con",
+   "start": 2.626083,
+   "end": 2.789124
+  },
+  {
+   "text": "cámaras",
+   "start": 2.789125,
+   "end": 3.2565
+  }
+ ]
+}

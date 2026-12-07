@@ -1,0 +1,26 @@
+{
+ "text": "Tiene unos 17.000 sensores de tacto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tiene",
+   "start": 0.097166,
+   "end": 0.356582
+  },
+  {
+   "text": "unos 17.000 sensores",
+   "start": 0.392,
+   "end": 1.866041
+  },
+  {
+   "text": "de",
+   "start": 1.889625,
+   "end": 1.9367909
+  },
+  {
+   "text": "tacto",
+   "start": 2.007541,
+   "end": 2.325957
+  }
+ ]
+}

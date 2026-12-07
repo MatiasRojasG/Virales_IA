@@ -1,0 +1,46 @@
+{
+ "text": "Si el huevo empieza a resbalar, lo notas...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "el",
+   "start": 0.267375,
+   "end": 0.365208
+  },
+  {
+   "text": "huevo",
+   "start": 0.397833,
+   "end": 0.571749
+  },
+  {
+   "text": "empieza",
+   "start": 0.582625,
+   "end": 0.952208
+  },
+  {
+   "text": "a",
+   "start": 0.973916,
+   "end": 1.006541
+  },
+  {
+   "text": "resbalar",
+   "start": 1.02825,
+   "end": 1.452166
+  },
+  {
+   "text": "lo",
+   "start": 1.702166,
+   "end": 1.821749
+  },
+  {
+   "text": "notas",
+   "start": 1.843458,
+   "end": 2.267374
+  }
+ ]
+}

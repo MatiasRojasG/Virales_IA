@@ -1,0 +1,21 @@
+{
+ "text": "Ven el huevo...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ven",
+   "start": 0.09675,
+   "end": 0.270666
+  },
+  {
+   "text": "el",
+   "start": 0.281541,
+   "end": 0.368499
+  },
+  {
+   "text": "huevo",
+   "start": 0.401083,
+   "end": 0.672833
+  }
+ ]
+}

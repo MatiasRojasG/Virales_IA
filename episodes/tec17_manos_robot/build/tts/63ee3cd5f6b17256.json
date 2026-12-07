@@ -1,0 +1,41 @@
+{
+ "text": "es sentir, y corregir a cada instante.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "es",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "sentir",
+   "start": 0.202166,
+   "end": 0.560874
+  },
+  {
+   "text": "y",
+   "start": 0.82175,
+   "end": 0.865208
+  },
+  {
+   "text": "corregir",
+   "start": 0.930416,
+   "end": 1.310832
+  },
+  {
+   "text": "a",
+   "start": 1.310875,
+   "end": 1.365208
+  },
+  {
+   "text": "cada",
+   "start": 1.430416,
+   "end": 1.593457
+  },
+  {
+   "text": "instante",
+   "start": 1.636958,
+   "end": 2.104333
+  }
+ ]
+}

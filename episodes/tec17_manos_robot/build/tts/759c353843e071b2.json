@@ -1,0 +1,36 @@
+{
+ "text": "Por eso les están dando tacto:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.397832
+  },
+  {
+   "text": "les",
+   "start": 0.419583,
+   "end": 0.582624
+  },
+  {
+   "text": "están",
+   "start": 0.582625,
+   "end": 0.8435
+  },
+  {
+   "text": "dando",
+   "start": 0.897833,
+   "end": 1.093499
+  },
+  {
+   "text": "tacto",
+   "start": 1.158708,
+   "end": 1.430458
+  }
+ ]
+}

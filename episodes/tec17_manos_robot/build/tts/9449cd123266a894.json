@@ -1,0 +1,46 @@
+{
+ "text": "y aun así, a veces se le caía.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "aun",
+   "start": 0.191291,
+   "end": 0.343457
+  },
+  {
+   "text": "así",
+   "start": 0.354333,
+   "end": 0.636958
+  },
+  {
+   "text": "a",
+   "start": 0.897833,
+   "end": 0.973916
+  },
+  {
+   "text": "veces",
+   "start": 0.995666,
+   "end": 1.256541
+  },
+  {
+   "text": "se",
+   "start": 1.256541,
+   "end": 1.354374
+  },
+  {
+   "text": "le",
+   "start": 1.376083,
+   "end": 1.430416
+  },
+  {
+   "text": "caía",
+   "start": 1.484791,
+   "end": 1.810874
+  }
+ ]
+}

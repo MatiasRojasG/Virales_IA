@@ -1,0 +1,46 @@
+{
+ "text": "Para una máquina, el ajedrez es lo fácil...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "una",
+   "start": 0.27825,
+   "end": 0.419541
+  },
+  {
+   "text": "máquina",
+   "start": 0.452166,
+   "end": 0.854332
+  },
+  {
+   "text": "el",
+   "start": 1.082625,
+   "end": 1.180416
+  },
+  {
+   "text": "ajedrez",
+   "start": 1.180416,
+   "end": 1.658666
+  },
+  {
+   "text": "es",
+   "start": 1.669583,
+   "end": 1.756541
+  },
+  {
+   "text": "lo",
+   "start": 1.77825,
+   "end": 1.854333
+  },
+  {
+   "text": "fácil",
+   "start": 1.876083,
+   "end": 2.234791
+  }
+ ]
+}
