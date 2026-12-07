@@ -1,0 +1,89 @@
+{
+ "fecha": "7 DIC 2026",
+ "hora_publicacion": "2026-12-07 11:00 America/Santiago (14:00 UTC); ventana de noticias desde 2026-12-06 14:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/bateria.jpg",
+   "img/nsa.jpg",
+   "img/taiex.jpg",
+   "img/tse.jpg"
+  ],
+  "focos": [
+   [0.5, 0.5],
+   [0.5, 0.5],
+   [0.5, 0.5],
+   [0.5, 0.5]
+  ],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Un ciberataque paró las 15 fábricas de LG Energy Solution",
+   "texto": "El fabricante coreano de baterías detuvo todas sus plantas del mundo tras detectar un ataque informático en la madrugada del domingo. El lunes ya había reactivado 7 de las 15, entre ellas plantas en Michigan y Arizona.",
+   "importa": "LG Energy Solution fabrica baterías para autos eléctricos y para guardar energía en la red. Las demás plantas volverán por etapas, tras revisiones de seguridad.",
+   "fuente": "AP (ABC News), The Kyunghyang Shinmun y SBS · 7 dic 2026",
+   "publicada": "2026-12-07 (reanudación de 7 plantas a las 15:00 hora de Corea = 06:00 UTC; AP, Kyunghyang, SBS)",
+   "img": "img/bateria.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Celdas de batería"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Una filtración de datos frena la mayor salida a bolsa de Japón",
+   "texto": "WHI Holdings, empresa de software de recursos humanos, suspendió su salida a la bolsa de Tokio, prevista para el 15 de diciembre. Un atacante entró a la nube de una filial y descargó más de 2.000 archivos con datos personales.",
+   "importa": "Iba a ser la mayor salida a bolsa del año en Japón. La empresa no dio una nueva fecha: primero atenderá la filtración.",
+   "fuente": "Bloomberg, The Japan Times y Al Jazeera · 7 dic 2026",
+   "publicada": "2026-12-07 (Bloomberg, The Japan Times, Al Jazeera)",
+   "img": "img/tse.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Bolsa de Valores de Tokio"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "La NSA evalúa limitar la IA que busca romper el cifrado",
+   "texto": "Según Reuters, la agencia de seguridad de EE. UU. estudia exigir permisos de seguridad y revisión previa a quienes usen IA para buscar fallas en el cifrado. Google, OpenAI y Anthropic ya habrían pausado ese trabajo a pedido de la NSA.",
+   "importa": "El cifrado protege tus compras, mensajes y claves. Las medidas aún no están decididas y críticos advierten que otros países seguirán investigando.",
+   "fuente": "Reuters, vía Bloomberg y CNBC · 6 dic 2026",
+   "publicada": "2026-12-06 (exclusiva de Reuters del domingo; Bloomberg y CNBC del 6 dic)",
+   "img": "img/nsa.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Sede de la NSA en Fort Meade, Maryland"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "El jefe de Anthropic: pausar la IA, solo si China también lo hace",
+   "texto": "Dario Amodei, director ejecutivo de Anthropic, escribió que EE. UU. no debe frenar la IA por su cuenta, pero que apoyaría una pausa mundial y verificable que incluya a China. Él mismo dijo que eso es poco probable.",
+   "importa": "Como alternativa propone frenar a nivel mundial con regulación y control de chips. Es su opinión personal: ningún gobierno ha propuesto esa pausa.",
+   "fuente": "Publicación de Dario Amodei en X, vía Bloomberg · 7 dic 2026",
+   "publicada": "2026-12-07 (Bloomberg, The Tribune, Free Malaysia Today)",
+   "img": "img/amodei.jpg",
+   "foco": [0.5, 0.35],
+   "pie": "Dario Amodei, director ejecutivo de Anthropic (2023)"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "La bolsa de Taiwán cae 5 % por la revisión de Nvidia",
+   "texto": "El índice de Taiwán cerró el lunes con una caída de 5,07 % y TSMC bajó 5,3 %. Nvidia revisa ciertos envíos de chips controlados en Taiwán, y el gobierno de la isla dijo que colabora con EE. UU. para investigar servidores de IA enviados a China por terceros países.",
+   "importa": "En Taiwán se fabrica la mayoría de los chips más avanzados del mundo. Las autoridades dicen que varios casos ya están en manos de la justicia, sin nombrar empresas.",
+   "fuente": "Bloomberg, Focus Taiwan y Reuters · 6 y 7 dic 2026",
+   "publicada": "2026-12-07 (cierre de la bolsa de Taiwán ≈ 05:30 UTC; Bloomberg, Focus Taiwan) y 2026-12-06 noche en Taiwán (Reuters)",
+   "img": "img/taiex.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Bolsa de Taiwán (2021)"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
