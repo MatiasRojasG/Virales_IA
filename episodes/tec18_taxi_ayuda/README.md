@@ -50,3 +50,8 @@ Fuentes: Waymo, «Fleet response» (mayo 2024); Waymo ante el Congreso de EE. UU
 Operators», Sen. Ed Markey (31-mar-2026).
 
 #stheqia #autosautonomos #robotaxi #waymo #tecnologia #movilidad #inteligenciaartificial
+
+## Publicación (Metricool, marca stheticIA)
+- Media: SHA `0f3e0f28d767ebbdd6bf09f1ec5e576a6c356ecf` (raw de `output/tec18_taxi_ayuda.mp4`; portada como miniatura en Instagram).
+- Instagram Reel: 8-dic-2026 10:00 (America/Santiago), id 459203914.
+- YouTube Short: 8-dic-2026 16:00, id 459204020, título «¿Quién ayuda a un taxi sin chofer cuando se confunde? 🚕 #shorts».
