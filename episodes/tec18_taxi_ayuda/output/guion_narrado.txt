@@ -1,0 +1,23 @@
+[hook] (  0.1s –   4.7s)
+Este taxi no tiene chofer... y se quedó quieto. ¿Quién lo ayuda ahora?
+
+[solo] (  4.7s –   9.5s)
+Casi siempre, maneja solo: sus cámaras y sensores miran todo alrededor.
+
+[raro] (  9.5s –  18.8s)
+Pero a veces aparece algo raro: un camión detenido, unos conos... ¿Pasa por el lado? ¿Espera? Si no está seguro, prefiere detenerse.
+
+[ayuda] ( 18.8s –  25.7s)
+Y entonces, hace algo muy humano: pide ayuda. En una central, una persona ve lo que ven sus cámaras.
+
+[consejo] ( 25.7s –  37.7s)
+Pero no toma el volante. Le da un consejo: esta pista está cerrada... o le dibuja un camino posible. El auto revisa esa idea con sus sensores... y decide él. Incluso puede decir que no.
+
+[dato] ( 37.7s –  45.1s)
+¿Y cuántas personas hacen esto? Waymo dijo en febrero tener unas 70 atentas a la vez... para más de 3.000 autos.
+
+[tesla] ( 45.1s –  52.2s)
+Ojo: no todas lo hacen igual. Tesla reconoció que su gente sí puede manejar a distancia... como último recurso.
+
+[cierre] ( 52.2s –  59.2s)
+Entonces, ¿quién ayuda al taxi sin chofer? Una persona, lejos, que no maneja... solo le aconseja.
