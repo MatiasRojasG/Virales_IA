@@ -1,0 +1,31 @@
+{
+ "text": "Incluso puede decir que no.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Incluso",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "puede",
+   "start": 0.604333,
+   "end": 0.789124
+  },
+  {
+   "text": "decir",
+   "start": 0.810875,
+   "end": 1.104333
+  },
+  {
+   "text": "que",
+   "start": 1.169583,
+   "end": 1.234791
+  },
+  {
+   "text": "no.",
+   "start": 1.267375,
+   "end": 1.408666
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "text": "Waymo dijo en febrero tener unas 70 atentas a la vez...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Waymo",
+   "start": 0.097166,
+   "end": 0.403749
+  },
+  {
+   "text": "dijo",
+   "start": 0.439166,
+   "end": 0.663207
+  },
+  {
+   "text": "en",
+   "start": 0.675,
+   "end": 0.757541
+  },
+  {
+   "text": "febrero",
+   "start": 0.757541,
+   "end": 1.099541
+  },
+  {
+   "text": "tener",
+   "start": 1.170291,
+   "end": 1.394332
+  },
+  {
+   "text": "unas 70",
+   "start": 1.406125,
+   "end": 2.007541
+  },
+  {
+   "text": "atentas",
+   "start": 2.031125,
+   "end": 2.502833
+  },
+  {
+   "text": "a",
+   "start": 2.502833,
+   "end": 2.5499989
+  },
+  {
+   "text": "la",
+   "start": 2.561791,
+   "end": 2.644332
+  },
+  {
+   "text": "vez",
+   "start": 2.667916,
+   "end": 2.962707
+  }
+ ]
+}

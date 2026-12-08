@@ -1,0 +1,21 @@
+{
+ "text": "y decide él.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.095125,
+   "end": 0.160333
+  },
+  {
+   "text": "decide",
+   "start": 0.192916,
+   "end": 0.573332
+  },
+  {
+   "text": "él",
+   "start": 0.627708,
+   "end": 0.758124
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "text": "Le da un consejo:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "da",
+   "start": 0.245666,
+   "end": 0.354374
+  },
+  {
+   "text": "un",
+   "start": 0.386958,
+   "end": 0.528249
+  },
+  {
+   "text": "consejo",
+   "start": 0.52825,
+   "end": 0.973916
+  }
+ ]
+}

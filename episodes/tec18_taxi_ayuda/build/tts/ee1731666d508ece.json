@@ -1,0 +1,41 @@
+{
+ "text": "Entonces, ¿quién ayuda al taxi sin chofer?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.636916
+  },
+  {
+   "text": "quién",
+   "start": 0.908708,
+   "end": 1.039124
+  },
+  {
+   "text": "ayuda",
+   "start": 1.05,
+   "end": 1.354333
+  },
+  {
+   "text": "al",
+   "start": 1.376083,
+   "end": 1.484791
+  },
+  {
+   "text": "taxi",
+   "start": 1.539125,
+   "end": 1.77825
+  },
+  {
+   "text": "sin",
+   "start": 1.810875,
+   "end": 1.984791
+  },
+  {
+   "text": "chofer",
+   "start": 1.984791,
+   "end": 2.332624
+  }
+ ]
+}

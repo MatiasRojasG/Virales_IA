@@ -1,0 +1,31 @@
+{
+ "text": "Este taxi no tiene chofer...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Este",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "taxi",
+   "start": 0.376083,
+   "end": 0.636958
+  },
+  {
+   "text": "no",
+   "start": 0.658708,
+   "end": 0.767416
+  },
+  {
+   "text": "tiene",
+   "start": 0.843458,
+   "end": 1.028249
+  },
+  {
+   "text": "chofer",
+   "start": 1.082625,
+   "end": 1.419583
+  }
+ ]
+}

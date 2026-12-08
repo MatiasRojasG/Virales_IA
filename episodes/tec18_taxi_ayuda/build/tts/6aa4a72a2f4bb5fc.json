@@ -1,0 +1,26 @@
+{
+ "text": "para más de 3.000 autos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "para",
+   "start": 0.097166,
+   "end": 0.285832
+  },
+  {
+   "text": "más",
+   "start": 0.309416,
+   "end": 0.521666
+  },
+  {
+   "text": "de",
+   "start": 0.5335,
+   "end": 0.60425
+  },
+  {
+   "text": "3.000 autos",
+   "start": 0.686791,
+   "end": 1.5476659
+  }
+ ]
+}

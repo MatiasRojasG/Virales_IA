@@ -1,0 +1,36 @@
+{
+ "text": "Y entonces, hace algo muy humano:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "entonces",
+   "start": 0.191291,
+   "end": 0.745624
+  },
+  {
+   "text": "hace",
+   "start": 0.930416,
+   "end": 1.169541
+  },
+  {
+   "text": "algo",
+   "start": 1.202166,
+   "end": 1.419541
+  },
+  {
+   "text": "muy",
+   "start": 1.441291,
+   "end": 1.636957
+  },
+  {
+   "text": "humano",
+   "start": 1.669583,
+   "end": 2.017416
+  }
+ ]
+}

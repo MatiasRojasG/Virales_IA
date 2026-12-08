@@ -1,0 +1,56 @@
+{
+ "text": "En febrero, Waymo dijo tener unas 70 atentas a la vez...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "febrero",
+   "start": 0.250458,
+   "end": 0.663208
+  },
+  {
+   "text": "Waymo",
+   "start": 0.993416,
+   "end": 1.241041
+  },
+  {
+   "text": "dijo",
+   "start": 1.276416,
+   "end": 1.512249
+  },
+  {
+   "text": "tener",
+   "start": 1.583,
+   "end": 1.79525
+  },
+  {
+   "text": "unas 70",
+   "start": 1.807083,
+   "end": 2.4438739
+  },
+  {
+   "text": "atentas",
+   "start": 2.467458,
+   "end": 2.962749
+  },
+  {
+   "text": "a",
+   "start": 2.96275,
+   "end": 3.0099159
+  },
+  {
+   "text": "la",
+   "start": 3.021708,
+   "end": 3.104249
+  },
+  {
+   "text": "vez",
+   "start": 3.127833,
+   "end": 3.422624
+  }
+ ]
+}

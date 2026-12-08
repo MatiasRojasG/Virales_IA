@@ -1,0 +1,36 @@
+{
+ "text": "Pero a veces aparece algo raro:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "a",
+   "start": 0.245666,
+   "end": 0.299999
+  },
+  {
+   "text": "veces",
+   "start": 0.32175,
+   "end": 0.615208
+  },
+  {
+   "text": "aparece",
+   "start": 0.615208,
+   "end": 0.995624
+  },
+  {
+   "text": "algo",
+   "start": 1.02825,
+   "end": 1.245625
+  },
+  {
+   "text": "raro",
+   "start": 1.267375,
+   "end": 1.5065
+  }
+ ]
+}

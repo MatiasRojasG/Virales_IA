@@ -1,0 +1,21 @@
+{
+ "text": "solo le aconseja.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "solo",
+   "start": 0.095125,
+   "end": 0.37775
+  },
+  {
+   "text": "le",
+   "start": 0.399458,
+   "end": 0.453791
+  },
+  {
+   "text": "aconseja",
+   "start": 0.453791,
+   "end": 0.997249
+  }
+ ]
+}

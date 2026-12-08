@@ -1,0 +1,16 @@
+{
+ "text": "pide ayuda.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pide",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "ayuda",
+   "start": 0.310875,
+   "end": 0.702166
+  }
+ ]
+}

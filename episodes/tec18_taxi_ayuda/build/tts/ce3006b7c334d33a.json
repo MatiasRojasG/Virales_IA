@@ -1,0 +1,26 @@
+{
+ "text": "y se quedó quieto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "se",
+   "start": 0.180416,
+   "end": 0.278249
+  },
+  {
+   "text": "quedó",
+   "start": 0.343458,
+   "end": 0.506499
+  },
+  {
+   "text": "quieto",
+   "start": 0.582625,
+   "end": 0.86525
+  }
+ ]
+}

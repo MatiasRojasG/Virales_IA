@@ -1,0 +1,26 @@
+{
+ "text": "Casi siempre, maneja solo:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Casi",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "siempre",
+   "start": 0.376083,
+   "end": 0.778249
+  },
+  {
+   "text": "maneja",
+   "start": 1.017375,
+   "end": 1.386958
+  },
+  {
+   "text": "solo",
+   "start": 1.408708,
+   "end": 1.680458
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "un camión detenido, conos, una calle cerrada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "un",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "camión",
+   "start": 0.256541,
+   "end": 0.528291
+  },
+  {
+   "text": "detenido",
+   "start": 0.560875,
+   "end": 1.017416
+  },
+  {
+   "text": "conos",
+   "start": 1.27825,
+   "end": 1.615208
+  },
+  {
+   "text": "una",
+   "start": 1.854333,
+   "end": 2.017374
+  },
+  {
+   "text": "calle",
+   "start": 2.082625,
+   "end": 2.3
+  },
+  {
+   "text": "cerrada",
+   "start": 2.332625,
+   "end": 2.734791
+  }
+ ]
+}

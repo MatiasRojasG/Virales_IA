@@ -1,0 +1,51 @@
+{
+ "text": "Eso sí, no todas las empresas lo hacen igual:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Eso",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "sí",
+   "start": 0.332625,
+   "end": 0.506541
+  },
+  {
+   "text": "no",
+   "start": 0.756541,
+   "end": 0.897832
+  },
+  {
+   "text": "todas",
+   "start": 0.984791,
+   "end": 1.202166
+  },
+  {
+   "text": "las",
+   "start": 1.223916,
+   "end": 1.376082
+  },
+  {
+   "text": "empresas",
+   "start": 1.376083,
+   "end": 1.799999
+  },
+  {
+   "text": "lo",
+   "start": 1.832625,
+   "end": 1.908708
+  },
+  {
+   "text": "hacen",
+   "start": 1.930416,
+   "end": 2.158666
+  },
+  {
+   "text": "igual",
+   "start": 2.191291,
+   "end": 2.473916
+  }
+ ]
+}

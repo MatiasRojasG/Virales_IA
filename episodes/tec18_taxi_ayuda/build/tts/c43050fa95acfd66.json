@@ -1,0 +1,36 @@
+{
+ "text": "o le dibuja un camino posible.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "o",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "le",
+   "start": 0.169583,
+   "end": 0.256541
+  },
+  {
+   "text": "dibuja",
+   "start": 0.289125,
+   "end": 0.647833
+  },
+  {
+   "text": "un",
+   "start": 0.680416,
+   "end": 0.821707
+  },
+  {
+   "text": "camino",
+   "start": 0.82175,
+   "end": 1.115208
+  },
+  {
+   "text": "posible",
+   "start": 1.169583,
+   "end": 1.539166
+  }
+ ]
+}

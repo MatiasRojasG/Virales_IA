@@ -1,0 +1,26 @@
+{
+ "text": "¿Quién lo ayuda ahora?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Quién",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "lo",
+   "start": 0.289125,
+   "end": 0.354333
+  },
+  {
+   "text": "ayuda",
+   "start": 0.354333,
+   "end": 0.669541
+  },
+  {
+   "text": "ahora",
+   "start": 0.702166,
+   "end": 0.984791
+  }
+ ]
+}

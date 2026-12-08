@@ -1,0 +1,31 @@
+{
+ "text": "¿Pasa por el lado? ¿Espera?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pasa",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "por",
+   "start": 0.365208,
+   "end": 0.452166
+  },
+  {
+   "text": "el",
+   "start": 0.463041,
+   "end": 0.539124
+  },
+  {
+   "text": "lado",
+   "start": 0.539125,
+   "end": 0.82175
+  },
+  {
+   "text": "Espera",
+   "start": 1.597833,
+   "end": 2.010874
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "En una central, una persona ve lo que ven sus cámaras.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "una",
+   "start": 0.245666,
+   "end": 0.386957
+  },
+  {
+   "text": "central",
+   "start": 0.408708,
+   "end": 0.821749
+  },
+  {
+   "text": "una",
+   "start": 1.05,
+   "end": 1.180416
+  },
+  {
+   "text": "persona",
+   "start": 1.245666,
+   "end": 1.571749
+  },
+  {
+   "text": "ve",
+   "start": 1.593458,
+   "end": 1.680416
+  },
+  {
+   "text": "lo",
+   "start": 1.702166,
+   "end": 1.767374
+  },
+  {
+   "text": "que",
+   "start": 1.832625,
+   "end": 1.897833
+  },
+  {
+   "text": "ven",
+   "start": 1.919583,
+   "end": 2.060874
+  },
+  {
+   "text": "sus",
+   "start": 2.07175,
+   "end": 2.234791
+  },
+  {
+   "text": "cámaras",
+   "start": 2.27825,
+   "end": 2.723916
+  }
+ ]
+}

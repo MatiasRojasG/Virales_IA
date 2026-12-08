@@ -1,0 +1,31 @@
+{
+ "text": "un camión detenido, unos conos...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "un",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "camión",
+   "start": 0.245666,
+   "end": 0.517416
+  },
+  {
+   "text": "detenido",
+   "start": 0.55,
+   "end": 0.995666
+  },
+  {
+   "text": "unos",
+   "start": 1.213041,
+   "end": 1.452166
+  },
+  {
+   "text": "conos",
+   "start": 1.506541,
+   "end": 1.886957
+  }
+ ]
+}

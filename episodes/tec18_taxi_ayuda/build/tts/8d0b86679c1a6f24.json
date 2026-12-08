@@ -1,0 +1,36 @@
+{
+ "text": "Una persona, lejos, que no maneja...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.095125,
+   "end": 0.247291
+  },
+  {
+   "text": "persona",
+   "start": 0.3125,
+   "end": 0.736416
+  },
+  {
+   "text": "lejos",
+   "start": 0.921208,
+   "end": 1.366874
+  },
+  {
+   "text": "que",
+   "start": 1.616833,
+   "end": 1.692916
+  },
+  {
+   "text": "no",
+   "start": 1.714666,
+   "end": 1.834249
+  },
+  {
+   "text": "maneja",
+   "start": 1.855958,
+   "end": 2.279874
+  }
+ ]
+}

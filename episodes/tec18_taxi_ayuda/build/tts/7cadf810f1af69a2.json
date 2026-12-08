@@ -1,0 +1,51 @@
+{
+ "text": "El auto revisa esa idea con sus propios sensores...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "auto",
+   "start": 0.234791,
+   "end": 0.463041
+  },
+  {
+   "text": "revisa",
+   "start": 0.484791,
+   "end": 0.843499
+  },
+  {
+   "text": "esa",
+   "start": 0.897833,
+   "end": 1.039124
+  },
+  {
+   "text": "idea",
+   "start": 1.093458,
+   "end": 1.332583
+  },
+  {
+   "text": "con",
+   "start": 1.386958,
+   "end": 1.484791
+  },
+  {
+   "text": "sus",
+   "start": 1.495666,
+   "end": 1.636957
+  },
+  {
+   "text": "propios",
+   "start": 1.702166,
+   "end": 1.984791
+  },
+  {
+   "text": "sensores",
+   "start": 1.984791,
+   "end": 2.539124
+  }
+ ]
+}

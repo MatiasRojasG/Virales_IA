@@ -1,0 +1,36 @@
+{
+ "text": "Si no está seguro, prefiere detenerse.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "no",
+   "start": 0.27825,
+   "end": 0.386958
+  },
+  {
+   "text": "está",
+   "start": 0.419583,
+   "end": 0.615249
+  },
+  {
+   "text": "seguro",
+   "start": 0.636958,
+   "end": 1.017374
+  },
+  {
+   "text": "prefiere",
+   "start": 1.27825,
+   "end": 1.615208
+  },
+  {
+   "text": "detenerse",
+   "start": 1.636958,
+   "end": 2.158708
+  }
+ ]
+}

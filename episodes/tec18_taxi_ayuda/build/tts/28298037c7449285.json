@@ -1,0 +1,31 @@
+{
+ "text": "y él decide cada movimiento.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "él",
+   "start": 0.180416,
+   "end": 0.299999
+  },
+  {
+   "text": "decide",
+   "start": 0.32175,
+   "end": 0.636958
+  },
+  {
+   "text": "cada",
+   "start": 0.713041,
+   "end": 0.886957
+  },
+  {
+   "text": "movimiento",
+   "start": 0.919583,
+   "end": 1.473916
+  }
+ ]
+}

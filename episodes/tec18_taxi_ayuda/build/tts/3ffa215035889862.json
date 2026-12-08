@@ -1,0 +1,41 @@
+{
+ "text": "sus cámaras y sensores miran todo alrededor.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "sus",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "cámaras",
+   "start": 0.343458,
+   "end": 0.680416
+  },
+  {
+   "text": "y",
+   "start": 0.702166,
+   "end": 0.723916
+  },
+  {
+   "text": "sensores",
+   "start": 0.756541,
+   "end": 1.191332
+  },
+  {
+   "text": "miran",
+   "start": 1.213041,
+   "end": 1.539124
+  },
+  {
+   "text": "todo",
+   "start": 1.582625,
+   "end": 1.745666
+  },
+  {
+   "text": "alrededor",
+   "start": 1.745666,
+   "end": 2.278291
+  }
+ ]
+}

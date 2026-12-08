@@ -1,0 +1,31 @@
+{
+ "text": "¿Y cuántas personas hacen esto?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "cuántas",
+   "start": 0.223916,
+   "end": 0.495666
+  },
+  {
+   "text": "personas",
+   "start": 0.55,
+   "end": 0.963041
+  },
+  {
+   "text": "hacen",
+   "start": 0.963041,
+   "end": 1.180416
+  },
+  {
+   "text": "esto",
+   "start": 1.202166,
+   "end": 1.441291
+  }
+ ]
+}

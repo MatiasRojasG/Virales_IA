@@ -1,0 +1,56 @@
+{
+ "text": "Tesla reconoció que su gente sí puede manejar a distancia...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tesla",
+   "start": 0.097166,
+   "end": 0.368374
+  },
+  {
+   "text": "reconoció",
+   "start": 0.392,
+   "end": 0.863708
+  },
+  {
+   "text": "que",
+   "start": 0.922625,
+   "end": 0.993375
+  },
+  {
+   "text": "su",
+   "start": 1.017,
+   "end": 1.123125
+  },
+  {
+   "text": "gente",
+   "start": 1.146708,
+   "end": 1.441499
+  },
+  {
+   "text": "sí",
+   "start": 1.465083,
+   "end": 1.559416
+  },
+  {
+   "text": "puede",
+   "start": 1.642,
+   "end": 1.830666
+  },
+  {
+   "text": "manejar",
+   "start": 1.866041,
+   "end": 2.231582
+  },
+  {
+   "text": "a",
+   "start": 2.231583,
+   "end": 2.290541
+  },
+  {
+   "text": "distancia",
+   "start": 2.314166,
+   "end": 2.856624
+  }
+ ]
+}
