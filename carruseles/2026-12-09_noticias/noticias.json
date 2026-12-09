@@ -1,0 +1,73 @@
+{
+ "fecha": "9 DIC 2026",
+ "hora_publicacion": "2026-12-09 11:00 America/Santiago (14:00 UTC); ventana de noticias desde 2026-12-08 14:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/samsung.jpg", "img/nvidia.jpg", "img/instagram.jpg", "img/woolworths.jpg"],
+  "focos": [[0.5, 0.5], [0.5, 0.5], [0.45, 0.5], [0.6, 0.4]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "EMPRESAS",
+   "titulo": "Samsung hace la mayor compra de su historia: US$ 14.500 millones",
+   "texto": "Samsung Electronics comprará Modexus Solutions, una empresa de EE. UU. que fabrica sistemas para enfriar centros de datos. Pagará US$ 267,35 por acción, en efectivo.",
+   "importa": "Los centros de datos de IA generan muchísimo calor, y enfriarlos es clave. La compra aún necesita aprobaciones y se cerraría en 2027.",
+   "fuente": "Bloomberg, CNBC y The Korea Times · 8 y 9 dic 2026",
+   "publicada": "2026-12-09 (anuncio en Seúl; Bloomberg 8 dic hora de EE. UU., CNBC y Korea Times 9 dic)",
+   "img": "img/samsung.jpg",
+   "foco": [0.35, 0.45],
+   "pie": "Tienda de Samsung"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "EE. UU. acusa a tres personas de desviar chips de Nvidia a China",
+   "texto": "La fiscalía de Nueva York acusa a un empresario chino y a dos personas ligadas a Super Micro de enviar a China servidores con chips de Nvidia para la empresa Megaspeed, burlando los controles de exportación. Serían unos US$ 2.500 millones.",
+   "importa": "Son acusaciones, no condenas. Ni Nvidia ni Super Micro están acusadas, y dos de los tres acusados no han sido detenidos.",
+   "fuente": "Depto. de Justicia de EE. UU., vía Fortune, PBS y Al Jazeera · 8 dic 2026",
+   "publicada": "2026-12-08 (martes; cobertura con cotizaciones de las 11:19 ET = 16:19 UTC)",
+   "img": "img/nvidia.jpg",
+   "foco": [0.55, 0.4],
+   "pie": "Tarjetas Nvidia H100, chips para IA"
+  },
+  {
+   "cat": "REDES SOCIALES",
+   "titulo": "Instagram avisará a los padres ante posibles casos de sextorsión",
+   "texto": "Si un adolescente sigue o chatea con una cuenta sospechosa de sextorsión (chantaje con fotos íntimas), o habló con una que luego fue eliminada por eso, sus padres recibirán una alerta. Parte en EE. UU., Reino Unido, Canadá y Australia.",
+   "importa": "Solo llega a padres que activaron la supervisión. Meta aclara que una alerta no prueba que haya un delito.",
+   "fuente": "Meta, vía Variety y 41NBC · 8 dic 2026",
+   "publicada": "2026-12-08 (martes; Meta, Variety)",
+   "img": "img/instagram.jpg",
+   "foco": [0.4, 0.5],
+   "pie": "Ícono de Instagram en un celular"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Woolworths sigue sin compras por internet tras un ciberataque",
+   "texto": "La mayor cadena de supermercados de Australia apagó sus compras online en Australia y Nueva Zelanda tras un segundo incidente en pocos días. Su gerenta general, Amanda Bardwell, dijo que aún no puede decir cuándo volverán.",
+   "importa": "En el primer ataque se habrían expuesto nombres, direcciones y contactos de clientes. La empresa canceló los pedidos en curso y devolverá el dinero; las tiendas siguen abiertas.",
+   "fuente": "ABC News (Australia) y Yahoo Finance · 8 y 9 dic 2026",
+   "publicada": "2026-12-09 (ABC: sin plazo para restablecer el servicio; declaración de la gerenta general)",
+   "img": "img/woolworths.jpg",
+   "foco": [0.65, 0.4],
+   "pie": "Woolworths en Booragoon, Australia"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Google lanza Nano Banana 3 para editar fotos con IA en Gemini",
+   "texto": "El nuevo modelo de imágenes permite cambiar un objeto sin alterar el resto, separar una imagen en capas y crear fondos transparentes. Llega a todos los usuarios de Gemini mayores de 18 años, con límites según el plan.",
+   "importa": "Editar fotos con IA se vuelve más preciso y más fácil. Por lo mismo, conviene mirar con más cuidado las imágenes que circulan en redes.",
+   "fuente": "Google (blog oficial), 9to5Google y Android Authority · 8 dic 2026",
+   "publicada": "2026-12-08 (Google blog; 9to5Google 2026/12/08)",
+   "img": "img/gemini.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Logo de Gemini, la IA de Google"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
