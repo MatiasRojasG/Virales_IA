@@ -1,0 +1,71 @@
+{
+ "text": "el tono de una, el de la otra, y el tiempo entre ambas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.097166,
+   "end": 0.250457
+  },
+  {
+   "text": "tono",
+   "start": 0.321208,
+   "end": 0.509874
+  },
+  {
+   "text": "de",
+   "start": 0.5335,
+   "end": 0.616041
+  },
+  {
+   "text": "una",
+   "start": 0.663208,
+   "end": 0.934416
+  },
+  {
+   "text": "el",
+   "start": 1.170291,
+   "end": 1.299999
+  },
+  {
+   "text": "de",
+   "start": 1.323583,
+   "end": 1.3707489
+  },
+  {
+   "text": "la",
+   "start": 1.406125,
+   "end": 1.500458
+  },
+  {
+   "text": "otra",
+   "start": 1.559416,
+   "end": 1.889624
+  },
+  {
+   "text": "y",
+   "start": 2.172625,
+   "end": 2.243375
+  },
+  {
+   "text": "el",
+   "start": 2.243416,
+   "end": 2.384916
+  },
+  {
+   "text": "tiempo",
+   "start": 2.443875,
+   "end": 2.726875
+  },
+  {
+   "text": "entre",
+   "start": 2.750458,
+   "end": 2.986291
+  },
+  {
+   "text": "ambas",
+   "start": 3.021708,
+   "end": 3.422666
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "Por eso Shazam no escucha como tú.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.408707
+  },
+  {
+   "text": "Shazam",
+   "start": 0.441291,
+   "end": 0.745624
+  },
+  {
+   "text": "no",
+   "start": 0.767375,
+   "end": 0.865208
+  },
+  {
+   "text": "escucha",
+   "start": 0.897833,
+   "end": 1.223916
+  },
+  {
+   "text": "como",
+   "start": 1.27825,
+   "end": 1.430416
+  },
+  {
+   "text": "tú",
+   "start": 1.495666,
+   "end": 1.593499
+  }
+ ]
+}

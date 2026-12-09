@@ -32,3 +32,12 @@ desfase → experimento → cierre: «no la escucha entera… busca su constelac
 Voz: Edge TTS `es-CL-CatalinaNeural`. Música y SFX procedurales (`reelforge/audio.py`). Sin fotos.
 
 ## Texto para publicar
+**Gancho:** Un bar lleno de ruido… y tu celular reconoce la canción en segundos. ¿Cómo? 🎶
+
+Shazam no escucha la canción entera: la convierte en un mapa, guarda solo los puntos más intensos (que sobreviven al
+ruido) y los une de a pares en códigos. Los códigos de tu grabación que calzan caen alineados en el tiempo. Lo
+probamos con 300 canciones simuladas y 4 veces más ruido que música: calzó solo ~7 % de los códigos… y acertó 60/60.
+
+Publicación: Instagram Reel 9-dic 11:00 y YouTube Short 9-dic 16:00 (America/Santiago).
+
+QC: 1080×1920, 60 fps, H.264 + AAC 48 kHz, 58,4 s; −14,5 LUFS, pico −2,3 dBFS; hoja de cuadros cada 3 s revisada.

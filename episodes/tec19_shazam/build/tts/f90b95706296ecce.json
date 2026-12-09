@@ -1,0 +1,76 @@
+{
+ "text": "el tiempo hacia el lado, y los tonos, de graves a agudos, hacia arriba.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "tiempo",
+   "start": 0.3,
+   "end": 0.52825
+  },
+  {
+   "text": "hacia",
+   "start": 0.539125,
+   "end": 0.702166
+  },
+  {
+   "text": "el",
+   "start": 0.745666,
+   "end": 0.7673739
+  },
+  {
+   "text": "lado",
+   "start": 0.767375,
+   "end": 1.039125
+  },
+  {
+   "text": "y",
+   "start": 1.289125,
+   "end": 1.343458
+  },
+  {
+   "text": "los",
+   "start": 1.365208,
+   "end": 1.506499
+  },
+  {
+   "text": "tonos",
+   "start": 1.560875,
+   "end": 1.908708
+  },
+  {
+   "text": "de",
+   "start": 2.191291,
+   "end": 2.245624
+  },
+  {
+   "text": "graves",
+   "start": 2.289125,
+   "end": 2.593458
+  },
+  {
+   "text": "a",
+   "start": 2.593458,
+   "end": 2.615208
+  },
+  {
+   "text": "agudos",
+   "start": 2.626083,
+   "end": 3.028249
+  },
+  {
+   "text": "hacia",
+   "start": 3.202166,
+   "end": 3.419541
+  },
+  {
+   "text": "arriba",
+   "start": 3.441291,
+   "end": 3.799999
+  }
+ ]
+}

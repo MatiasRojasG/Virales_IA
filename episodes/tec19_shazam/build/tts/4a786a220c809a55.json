@@ -1,0 +1,31 @@
+{
+ "text": "la huella de la canción.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "la",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "huella",
+   "start": 0.245666,
+   "end": 0.473916
+  },
+  {
+   "text": "de",
+   "start": 0.495666,
+   "end": 0.571749
+  },
+  {
+   "text": "la",
+   "start": 0.593458,
+   "end": 0.647791
+  },
+  {
+   "text": "canción",
+   "start": 0.702166,
+   "end": 1.082582
+  }
+ ]
+}

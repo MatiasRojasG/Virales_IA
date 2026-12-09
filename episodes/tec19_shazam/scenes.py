@@ -27,7 +27,8 @@ _IMG = {}
 FADE = 0.35
 
 # ------------------------------------------------------------------ datos del experimento
-D = np.load(HERE / "datos.npz")
+with np.load(HERE / "datos.npz") as _z:
+    D = {k: _z[k] for k in _z.files}
 FMAX = 470                                  # bins de frecuencia que se muestran
 NT = D["S_noisy"].shape[1]                  # cuadros de tiempo de la consulta (5 s)
 OFF = int(D["meta"][1])                     # desfase real de la consulta dentro de la ventana de la canción

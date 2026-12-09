@@ -1,0 +1,56 @@
+{
+ "text": "Compararla onda por onda con millones de canciones... no funcionaría.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Compararla",
+   "start": 0.093458,
+   "end": 0.615208
+  },
+  {
+   "text": "onda",
+   "start": 0.647833,
+   "end": 0.843499
+  },
+  {
+   "text": "por",
+   "start": 0.919583,
+   "end": 1.006541
+  },
+  {
+   "text": "onda",
+   "start": 1.006541,
+   "end": 1.202207
+  },
+  {
+   "text": "con",
+   "start": 1.256541,
+   "end": 1.354374
+  },
+  {
+   "text": "millones",
+   "start": 1.386958,
+   "end": 1.756541
+  },
+  {
+   "text": "de",
+   "start": 1.77825,
+   "end": 1.821708
+  },
+  {
+   "text": "canciones",
+   "start": 1.865208,
+   "end": 2.419541
+  },
+  {
+   "text": "no",
+   "start": 2.593458,
+   "end": 2.734749
+  },
+  {
+   "text": "funcionaría",
+   "start": 2.756541,
+   "end": 3.397832
+  }
+ ]
+}

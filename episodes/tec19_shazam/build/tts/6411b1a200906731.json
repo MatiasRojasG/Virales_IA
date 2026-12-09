@@ -1,0 +1,41 @@
+{
+ "text": "El micrófono no graba la canción limpia:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "micrófono",
+   "start": 0.234791,
+   "end": 0.702166
+  },
+  {
+   "text": "no",
+   "start": 0.734791,
+   "end": 0.854374
+  },
+  {
+   "text": "graba",
+   "start": 0.886958,
+   "end": 1.115208
+  },
+  {
+   "text": "la",
+   "start": 1.126083,
+   "end": 1.191291
+  },
+  {
+   "text": "canción",
+   "start": 1.245666,
+   "end": 1.560874
+  },
+  {
+   "text": "limpia",
+   "start": 1.57175,
+   "end": 1.930458
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "pero los más fuertes de la canción suelen sobrevivir.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "los",
+   "start": 0.267375,
+   "end": 0.397791
+  },
+  {
+   "text": "más",
+   "start": 0.419583,
+   "end": 0.571749
+  },
+  {
+   "text": "fuertes",
+   "start": 0.604333,
+   "end": 0.930416
+  },
+  {
+   "text": "de",
+   "start": 0.941291,
+   "end": 1.006499
+  },
+  {
+   "text": "la",
+   "start": 1.02825,
+   "end": 1.082583
+  },
+  {
+   "text": "canción",
+   "start": 1.136958,
+   "end": 1.463041
+  },
+  {
+   "text": "suelen",
+   "start": 1.484791,
+   "end": 1.778249
+  },
+  {
+   "text": "sobrevivir",
+   "start": 1.8,
+   "end": 2.354333
+  }
+ ]
+}

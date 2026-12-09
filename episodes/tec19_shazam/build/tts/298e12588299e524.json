@@ -1,0 +1,36 @@
+{
+ "text": "Convierte el sonido en un mapa:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Convierte",
+   "start": 0.093458,
+   "end": 0.528249
+  },
+  {
+   "text": "el",
+   "start": 0.539125,
+   "end": 0.604333
+  },
+  {
+   "text": "sonido",
+   "start": 0.636958,
+   "end": 0.973916
+  },
+  {
+   "text": "en",
+   "start": 0.995666,
+   "end": 1.060874
+  },
+  {
+   "text": "un",
+   "start": 1.07175,
+   "end": 1.191333
+  },
+  {
+   "text": "mapa",
+   "start": 1.223916,
+   "end": 1.517374
+  }
+ ]
+}

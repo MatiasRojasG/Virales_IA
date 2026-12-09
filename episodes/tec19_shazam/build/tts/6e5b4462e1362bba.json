@@ -1,0 +1,41 @@
+{
+ "text": "Y guarda solo los puntos más intensos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "guarda",
+   "start": 0.180416,
+   "end": 0.495624
+  },
+  {
+   "text": "solo",
+   "start": 0.506541,
+   "end": 0.734791
+  },
+  {
+   "text": "los",
+   "start": 0.756541,
+   "end": 0.886957
+  },
+  {
+   "text": "puntos",
+   "start": 0.963041,
+   "end": 1.256499
+  },
+  {
+   "text": "más",
+   "start": 1.27825,
+   "end": 1.452166
+  },
+  {
+   "text": "intensos",
+   "start": 1.484791,
+   "end": 2.017416
+  }
+ ]
+}

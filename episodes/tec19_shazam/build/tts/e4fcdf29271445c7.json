@@ -1,0 +1,41 @@
+{
+ "text": "dos tonos, y el tiempo entre ellos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "dos",
+   "start": 0.098583,
+   "end": 0.322624
+  },
+  {
+   "text": "tonos",
+   "start": 0.393416,
+   "end": 0.770791
+  },
+  {
+   "text": "y",
+   "start": 1.018416,
+   "end": 1.100957
+  },
+  {
+   "text": "el",
+   "start": 1.11275,
+   "end": 1.25425
+  },
+  {
+   "text": "tiempo",
+   "start": 1.313208,
+   "end": 1.572624
+  },
+  {
+   "text": "entre",
+   "start": 1.596208,
+   "end": 1.808458
+  },
+  {
+   "text": "ellos",
+   "start": 1.891041,
+   "end": 2.268416
+  }
+ ]
+}

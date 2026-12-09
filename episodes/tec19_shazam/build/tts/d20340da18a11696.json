@@ -1,0 +1,36 @@
+{
+ "text": "Tu grabación arma sus propios códigos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "grabación",
+   "start": 0.191291,
+   "end": 0.593457
+  },
+  {
+   "text": "arma",
+   "start": 0.604333,
+   "end": 0.821708
+  },
+  {
+   "text": "sus",
+   "start": 0.832625,
+   "end": 0.995666
+  },
+  {
+   "text": "propios",
+   "start": 1.060875,
+   "end": 1.365208
+  },
+  {
+   "text": "códigos",
+   "start": 1.408708,
+   "end": 1.876083
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "Calzó solo cerca del 7 % de los códigos...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Calzó",
+   "start": 0.097166,
+   "end": 0.415582
+  },
+  {
+   "text": "solo",
+   "start": 0.439166,
+   "end": 0.686791
+  },
+  {
+   "text": "cerca",
+   "start": 0.710375,
+   "end": 1.016958
+  },
+  {
+   "text": "del",
+   "start": 1.040583,
+   "end": 1.205666
+  },
+  {
+   "text": "7 %",
+   "start": 1.217458,
+   "end": 2.0311659
+  },
+  {
+   "text": "de",
+   "start": 2.054708,
+   "end": 2.125458
+  },
+  {
+   "text": "los",
+   "start": 2.149041,
+   "end": 2.302332
+  },
+  {
+   "text": "códigos",
+   "start": 2.349541,
+   "end": 2.868416
+  }
+ ]
+}

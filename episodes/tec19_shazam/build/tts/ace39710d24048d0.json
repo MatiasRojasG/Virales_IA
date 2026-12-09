@@ -1,0 +1,46 @@
+{
+ "text": "y tu celular reconoce la canción en segundos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "tu",
+   "start": 0.213041,
+   "end": 0.278249
+  },
+  {
+   "text": "celular",
+   "start": 0.310875,
+   "end": 0.658708
+  },
+  {
+   "text": "reconoce",
+   "start": 0.669583,
+   "end": 1.104374
+  },
+  {
+   "text": "la",
+   "start": 1.126083,
+   "end": 1.191291
+  },
+  {
+   "text": "canción",
+   "start": 1.245666,
+   "end": 1.549999
+  },
+  {
+   "text": "en",
+   "start": 1.560875,
+   "end": 1.647833
+  },
+  {
+   "text": "segundos",
+   "start": 1.658708,
+   "end": 2.180458
+  }
+ ]
+}

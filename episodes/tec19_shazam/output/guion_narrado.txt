@@ -1,0 +1,23 @@
+[hook] (  0.1s –   5.4s)
+Un bar lleno de ruido... y tu celular reconoce la canción en segundos. ¿Cómo lo hace?
+
+[problema] (  5.4s –  12.5s)
+El micrófono graba la música mezclada con voces y vasos. Compararla onda por onda con millones de canciones... no funcionaría.
+
+[mapa] ( 12.5s –  17.8s)
+Por eso, Shazam la convierte en un mapa: el tiempo hacia el lado, los tonos hacia arriba.
+
+[picos] ( 17.8s –  26.8s)
+Y guarda solo los puntos más intensos. El ruido tapa muchos, pero los de la canción suelen sobrevivir. Quedan como estrellas: la huella de la canción.
+
+[pares] ( 26.8s –  34.2s)
+Luego une las estrellas de a pares: dos tonos, y el tiempo entre ellos. Cada par es un código, fácil de buscar.
+
+[match] ( 34.2s –  41.5s)
+Tu grabación arma sus propios códigos. ¿Muchos se pierden? Sí... pero los que calzan caen todos alineados en el tiempo.
+
+[dato] ( 41.5s –  52.6s)
+Lo probamos con 300 canciones simuladas... y cuatro veces más ruido que música. Calzó solo cerca del 7 % de los códigos... y acertó 60 de 60 veces.
+
+[cierre] ( 52.6s –  57.8s)
+¿Cómo encuentra la canción en el ruido? No la escucha entera... busca su constelación.

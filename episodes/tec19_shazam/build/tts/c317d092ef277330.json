@@ -1,0 +1,41 @@
+{
+ "text": "y aun así, acertó 60 de 60 veces.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097875,
+   "end": 0.180416
+  },
+  {
+   "text": "aun",
+   "start": 0.204,
+   "end": 0.380875
+  },
+  {
+   "text": "así",
+   "start": 0.392708,
+   "end": 0.687499
+  },
+  {
+   "text": "acertó",
+   "start": 0.9705,
+   "end": 1.371458
+  },
+  {
+   "text": "60",
+   "start": 1.38325,
+   "end": 1.831375
+  },
+  {
+   "text": "de",
+   "start": 1.854958,
+   "end": 1.937499
+  },
+  {
+   "text": "60 veces",
+   "start": 1.949291,
+   "end": 2.857332
+  }
+ ]
+}

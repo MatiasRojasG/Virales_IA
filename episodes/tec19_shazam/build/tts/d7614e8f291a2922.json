@@ -1,0 +1,46 @@
+{
+ "text": "graba voces, vasos... y la música mezclada debajo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "graba",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "voces",
+   "start": 0.397833,
+   "end": 0.767416
+  },
+  {
+   "text": "vasos",
+   "start": 1.039125,
+   "end": 1.441291
+  },
+  {
+   "text": "y",
+   "start": 1.636958,
+   "end": 1.702166
+  },
+  {
+   "text": "la",
+   "start": 1.723916,
+   "end": 1.799999
+  },
+  {
+   "text": "música",
+   "start": 1.832625,
+   "end": 2.202208
+  },
+  {
+   "text": "mezclada",
+   "start": 2.223916,
+   "end": 2.658707
+  },
+  {
+   "text": "debajo",
+   "start": 2.680416,
+   "end": 3.039124
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "una constelación que es la huella de la canción.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "una",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "constelación",
+   "start": 0.27825,
+   "end": 0.897833
+  },
+  {
+   "text": "que",
+   "start": 0.908708,
+   "end": 0.973916
+  },
+  {
+   "text": "es",
+   "start": 1.05,
+   "end": 1.126083
+  },
+  {
+   "text": "la",
+   "start": 1.147833,
+   "end": 1.234791
+  },
+  {
+   "text": "huella",
+   "start": 1.27825,
+   "end": 1.517375
+  },
+  {
+   "text": "de",
+   "start": 1.539125,
+   "end": 1.615208
+  },
+  {
+   "text": "la",
+   "start": 1.636958,
+   "end": 1.702166
+  },
+  {
+   "text": "canción",
+   "start": 1.756541,
+   "end": 2.136957
+  }
+ ]
+}

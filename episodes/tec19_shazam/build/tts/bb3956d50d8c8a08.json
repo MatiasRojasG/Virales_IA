@@ -1,0 +1,46 @@
+{
+ "text": "Cada par es un código, fácil de buscar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "par",
+   "start": 0.365208,
+   "end": 0.463041
+  },
+  {
+   "text": "es",
+   "start": 0.473916,
+   "end": 0.604332
+  },
+  {
+   "text": "un",
+   "start": 0.626083,
+   "end": 0.778249
+  },
+  {
+   "text": "código",
+   "start": 0.789125,
+   "end": 1.147833
+  },
+  {
+   "text": "fácil",
+   "start": 1.376083,
+   "end": 1.702166
+  },
+  {
+   "text": "de",
+   "start": 1.745666,
+   "end": 1.789124
+  },
+  {
+   "text": "buscar",
+   "start": 1.82175,
+   "end": 2.213041
+  }
+ ]
+}

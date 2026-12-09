@@ -1,0 +1,46 @@
+{
+ "text": "pero los que calzan con la canción correcta...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "los",
+   "start": 0.267375,
+   "end": 0.397791
+  },
+  {
+   "text": "que",
+   "start": 0.430416,
+   "end": 0.484749
+  },
+  {
+   "text": "calzan",
+   "start": 0.55,
+   "end": 0.876083
+  },
+  {
+   "text": "con",
+   "start": 0.876083,
+   "end": 0.963041
+  },
+  {
+   "text": "la",
+   "start": 0.984791,
+   "end": 1.039124
+  },
+  {
+   "text": "canción",
+   "start": 1.093458,
+   "end": 1.441291
+  },
+  {
+   "text": "correcta",
+   "start": 1.441291,
+   "end": 1.854332
+  }
+ ]
+}

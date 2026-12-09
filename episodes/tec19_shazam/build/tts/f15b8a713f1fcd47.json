@@ -1,0 +1,46 @@
+{
+ "text": "Por eso, Shazam la convierte en un mapa:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.223916,
+   "end": 0.495666
+  },
+  {
+   "text": "Shazam",
+   "start": 0.745666,
+   "end": 1.093499
+  },
+  {
+   "text": "la",
+   "start": 1.115208,
+   "end": 1.169541
+  },
+  {
+   "text": "convierte",
+   "start": 1.223916,
+   "end": 1.647832
+  },
+  {
+   "text": "en",
+   "start": 1.713041,
+   "end": 1.745666
+  },
+  {
+   "text": "un",
+   "start": 1.767375,
+   "end": 1.886958
+  },
+  {
+   "text": "mapa",
+   "start": 1.930416,
+   "end": 2.234749
+  }
+ ]
+}

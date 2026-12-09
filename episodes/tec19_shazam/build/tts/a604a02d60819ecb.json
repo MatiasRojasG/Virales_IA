@@ -1,0 +1,31 @@
+{
+ "text": "Un bar lleno de ruido...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "bar",
+   "start": 0.256541,
+   "end": 0.365249
+  },
+  {
+   "text": "lleno",
+   "start": 0.419583,
+   "end": 0.636958
+  },
+  {
+   "text": "de",
+   "start": 0.658708,
+   "end": 0.734791
+  },
+  {
+   "text": "ruido",
+   "start": 0.756541,
+   "end": 1.071749
+  }
+ ]
+}

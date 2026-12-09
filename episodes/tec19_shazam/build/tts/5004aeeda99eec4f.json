@@ -1,0 +1,21 @@
+{
+ "text": "busca su constelación.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "busca",
+   "start": 0.09675,
+   "end": 0.422833
+  },
+  {
+   "text": "su",
+   "start": 0.433708,
+   "end": 0.520666
+  },
+  {
+   "text": "constelación",
+   "start": 0.575,
+   "end": 1.183708
+  }
+ ]
+}

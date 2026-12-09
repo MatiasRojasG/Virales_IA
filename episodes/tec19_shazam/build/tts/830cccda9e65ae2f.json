@@ -1,0 +1,26 @@
+{
+ "text": "No la escucha entera...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "la",
+   "start": 0.267375,
+   "end": 0.332583
+  },
+  {
+   "text": "escucha",
+   "start": 0.343458,
+   "end": 0.669541
+  },
+  {
+   "text": "entera",
+   "start": 0.691291,
+   "end": 1.039124
+  }
+ ]
+}

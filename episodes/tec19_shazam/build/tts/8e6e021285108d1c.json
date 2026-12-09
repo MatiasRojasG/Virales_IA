@@ -1,0 +1,21 @@
+{
+ "text": "¿Muchos se pierden?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Muchos",
+   "start": 0.093458,
+   "end": 0.386916
+  },
+  {
+   "text": "se",
+   "start": 0.386958,
+   "end": 0.452166
+  },
+  {
+   "text": "pierden",
+   "start": 0.52825,
+   "end": 0.876083
+  }
+ ]
+}

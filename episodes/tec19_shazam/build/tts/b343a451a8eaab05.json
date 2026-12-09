@@ -1,0 +1,56 @@
+{
+ "text": "El micrófono graba la música mezclada con voces y vasos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "micrófono",
+   "start": 0.234791,
+   "end": 0.658707
+  },
+  {
+   "text": "graba",
+   "start": 0.702166,
+   "end": 0.908707
+  },
+  {
+   "text": "la",
+   "start": 0.919583,
+   "end": 0.984791
+  },
+  {
+   "text": "música",
+   "start": 1.006541,
+   "end": 1.354374
+  },
+  {
+   "text": "mezclada",
+   "start": 1.376083,
+   "end": 1.778249
+  },
+  {
+   "text": "con",
+   "start": 1.843458,
+   "end": 1.952166
+  },
+  {
+   "text": "voces",
+   "start": 2.006541,
+   "end": 2.321749
+  },
+  {
+   "text": "y",
+   "start": 2.332625,
+   "end": 2.354375
+  },
+  {
+   "text": "vasos",
+   "start": 2.397833,
+   "end": 2.832624
+  }
+ ]
+}

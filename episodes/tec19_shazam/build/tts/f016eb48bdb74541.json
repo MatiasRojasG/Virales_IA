@@ -1,0 +1,56 @@
+{
+ "text": "pero los que calzan caen todos alineados en el tiempo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "los",
+   "start": 0.267375,
+   "end": 0.386958
+  },
+  {
+   "text": "que",
+   "start": 0.419583,
+   "end": 0.473916
+  },
+  {
+   "text": "calzan",
+   "start": 0.539125,
+   "end": 0.897833
+  },
+  {
+   "text": "caen",
+   "start": 0.908708,
+   "end": 1.169583
+  },
+  {
+   "text": "todos",
+   "start": 1.202166,
+   "end": 1.463041
+  },
+  {
+   "text": "alineados",
+   "start": 1.463041,
+   "end": 1.995666
+  },
+  {
+   "text": "en",
+   "start": 1.995666,
+   "end": 2.049999
+  },
+  {
+   "text": "el",
+   "start": 2.07175,
+   "end": 2.180458
+  },
+  {
+   "text": "tiempo",
+   "start": 2.213041,
+   "end": 2.528249
+  }
+ ]
+}

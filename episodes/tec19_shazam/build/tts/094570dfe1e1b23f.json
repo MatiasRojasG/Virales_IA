@@ -1,0 +1,26 @@
+{
+ "text": "El ruido tapa muchos...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "ruido",
+   "start": 0.245666,
+   "end": 0.506541
+  },
+  {
+   "text": "tapa",
+   "start": 0.582625,
+   "end": 0.767416
+  },
+  {
+   "text": "muchos",
+   "start": 0.8,
+   "end": 1.256541
+  }
+ ]
+}

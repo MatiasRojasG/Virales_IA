@@ -1,0 +1,61 @@
+{
+ "text": "El ruido tapa muchos, pero los de la canción suelen sobrevivir.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "ruido",
+   "start": 0.245666,
+   "end": 0.484791
+  },
+  {
+   "text": "tapa",
+   "start": 0.55,
+   "end": 0.723916
+  },
+  {
+   "text": "muchos",
+   "start": 0.756541,
+   "end": 1.147832
+  },
+  {
+   "text": "pero",
+   "start": 1.441291,
+   "end": 1.560874
+  },
+  {
+   "text": "los",
+   "start": 1.582625,
+   "end": 1.702208
+  },
+  {
+   "text": "de",
+   "start": 1.723916,
+   "end": 1.778249
+  },
+  {
+   "text": "la",
+   "start": 1.8,
+   "end": 1.854333
+  },
+  {
+   "text": "canción",
+   "start": 1.908708,
+   "end": 2.245666
+  },
+  {
+   "text": "suelen",
+   "start": 2.267375,
+   "end": 2.55
+  },
+  {
+   "text": "sobrevivir",
+   "start": 2.57175,
+   "end": 3.115208
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "y cuatro veces más ruido que música.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.156124
+  },
+  {
+   "text": "cuatro",
+   "start": 0.238666,
+   "end": 0.509874
+  },
+  {
+   "text": "veces",
+   "start": 0.5335,
+   "end": 0.851916
+  },
+  {
+   "text": "más",
+   "start": 0.875458,
+   "end": 1.040541
+  },
+  {
+   "text": "ruido",
+   "start": 1.052375,
+   "end": 1.347166
+  },
+  {
+   "text": "que",
+   "start": 1.406125,
+   "end": 1.476875
+  },
+  {
+   "text": "música",
+   "start": 1.51225,
+   "end": 1.972166
+  }
+ ]
+}

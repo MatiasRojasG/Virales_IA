@@ -1,0 +1,51 @@
+{
+ "text": "Entonces, ¿cómo encuentra la canción en medio del ruido?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.636916
+  },
+  {
+   "text": "cómo",
+   "start": 0.886958,
+   "end": 1.028249
+  },
+  {
+   "text": "encuentra",
+   "start": 1.039125,
+   "end": 1.397833
+  },
+  {
+   "text": "la",
+   "start": 1.419583,
+   "end": 1.484791
+  },
+  {
+   "text": "canción",
+   "start": 1.539125,
+   "end": 1.865208
+  },
+  {
+   "text": "en",
+   "start": 1.876083,
+   "end": 1.973916
+  },
+  {
+   "text": "medio",
+   "start": 2.006541,
+   "end": 2.234791
+  },
+  {
+   "text": "del",
+   "start": 2.256541,
+   "end": 2.376124
+  },
+  {
+   "text": "ruido",
+   "start": 2.386958,
+   "end": 2.713041
+  }
+ ]
+}

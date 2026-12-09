@@ -1,0 +1,41 @@
+{
+ "text": "sería lentísimo, y el ruido lo arruinaría.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "sería",
+   "start": 0.093458,
+   "end": 0.408666
+  },
+  {
+   "text": "lentísimo",
+   "start": 0.430416,
+   "end": 0.984749
+  },
+  {
+   "text": "y",
+   "start": 1.213041,
+   "end": 1.289124
+  },
+  {
+   "text": "el",
+   "start": 1.3,
+   "end": 1.419583
+  },
+  {
+   "text": "ruido",
+   "start": 1.430416,
+   "end": 1.713041
+  },
+  {
+   "text": "lo",
+   "start": 1.734791,
+   "end": 1.810874
+  },
+  {
+   "text": "arruinaría",
+   "start": 1.810875,
+   "end": 2.376083
+  }
+ ]
+}

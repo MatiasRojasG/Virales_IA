@@ -1,0 +1,41 @@
+{
+ "text": "Luego une las estrellas de a pares:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Luego",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "une",
+   "start": 0.386958,
+   "end": 0.539124
+  },
+  {
+   "text": "las",
+   "start": 0.57175,
+   "end": 0.723916
+  },
+  {
+   "text": "estrellas",
+   "start": 0.723916,
+   "end": 1.169582
+  },
+  {
+   "text": "de",
+   "start": 1.191291,
+   "end": 1.234749
+  },
+  {
+   "text": "a",
+   "start": 1.267375,
+   "end": 1.310833
+  },
+  {
+   "text": "pares",
+   "start": 1.386958,
+   "end": 1.745666
+  }
+ ]
+}

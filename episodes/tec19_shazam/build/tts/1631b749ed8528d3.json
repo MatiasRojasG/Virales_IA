@@ -1,0 +1,41 @@
+{
+ "text": "¿Cómo encuentra la canción en el ruido?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "encuentra",
+   "start": 0.27825,
+   "end": 0.658666
+  },
+  {
+   "text": "la",
+   "start": 0.669583,
+   "end": 0.734791
+  },
+  {
+   "text": "canción",
+   "start": 0.789125,
+   "end": 1.115208
+  },
+  {
+   "text": "en",
+   "start": 1.126083,
+   "end": 1.213041
+  },
+  {
+   "text": "el",
+   "start": 1.223916,
+   "end": 1.332624
+  },
+  {
+   "text": "ruido",
+   "start": 1.343458,
+   "end": 1.636916
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "el tiempo hacia el lado, los tonos hacia arriba.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "tiempo",
+   "start": 0.289125,
+   "end": 0.52825
+  },
+  {
+   "text": "hacia",
+   "start": 0.52825,
+   "end": 0.702166
+  },
+  {
+   "text": "el",
+   "start": 0.745666,
+   "end": 0.7673739
+  },
+  {
+   "text": "lado",
+   "start": 0.767375,
+   "end": 1.060833
+  },
+  {
+   "text": "los",
+   "start": 1.3,
+   "end": 1.452166
+  },
+  {
+   "text": "tonos",
+   "start": 1.506541,
+   "end": 1.767374
+  },
+  {
+   "text": "hacia",
+   "start": 1.767375,
+   "end": 1.941291
+  },
+  {
+   "text": "arriba",
+   "start": 1.963041,
+   "end": 2.289124
+  }
+ ]
+}

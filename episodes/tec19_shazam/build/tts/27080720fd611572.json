@@ -1,0 +1,41 @@
+{
+ "text": "Lo probamos con 300 canciones hechas por computador...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "probamos",
+   "start": 0.26225,
+   "end": 0.639625
+  },
+  {
+   "text": "con",
+   "start": 0.686791,
+   "end": 0.840082
+  },
+  {
+   "text": "300 canciones",
+   "start": 0.851875,
+   "end": 1.889625
+  },
+  {
+   "text": "hechas",
+   "start": 1.889625,
+   "end": 2.149041
+  },
+  {
+   "text": "por",
+   "start": 2.219791,
+   "end": 2.314124
+  },
+  {
+   "text": "computador",
+   "start": 2.373125,
+   "end": 2.974541
+  }
+ ]
+}
