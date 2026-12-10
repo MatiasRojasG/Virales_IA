@@ -37,3 +37,15 @@ más chico → respuesta: borra lo que vibra y achica todo lo demás.
 
 ## Créditos
 Voz: Edge TTS es-CL-CatalinaNeural. Música y SFX procedurales (`reelforge/audio.py`). Sin fotos de terceros.
+
+## Publicación (Metricool, marca stheticIA)
+- Commit del video: `4950691af3b5bbbdf731d4089045eceefee51db8`.
+- Instagram Reel: jueves 10-dic-2026, 10:00 (America/Santiago), post 462287293.
+- YouTube Short: jueves 10-dic-2026, 16:00 (America/Santiago), post 462287390. Título: «¿Por qué no tiembla la mano de un robot cirujano? #shorts».
+- Control de calidad: 1080×1920, 60 fps, H.264 + AAC 48 kHz, 58,6 s; −14,5 LUFS, pico −2,7 dBTP; subtítulos alineados por palabra desde la misma línea de tiempo de la voz.
+
+### Texto
+Tu mano está temblando ahora mismo… ¿cómo opera un robot cirujano sin temblar? 🤖🫀 — Dos trucos: un filtro que deja
+pasar lo lento y borra el vaivén rápido del temblor, y la escala (7 a 1). Prasad et al., J Am Coll Surg 2004. —
+¿Te dejarías operar por un robot manejado por un cirujano? — Guárdalo para no olvidarlo. — Fuentes. —
+#stheqia #cirugiarobotica #robotica #medicina #tecnologia #ciencia #salud
