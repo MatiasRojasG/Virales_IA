@@ -1,0 +1,51 @@
+{
+ "text": "Con un robot, el cirujano no toca al paciente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "un",
+   "start": 0.234791,
+   "end": 0.365207
+  },
+  {
+   "text": "robot",
+   "start": 0.376083,
+   "end": 0.680416
+  },
+  {
+   "text": "el",
+   "start": 0.952166,
+   "end": 1.082582
+  },
+  {
+   "text": "cirujano",
+   "start": 1.082625,
+   "end": 1.539166
+  },
+  {
+   "text": "no",
+   "start": 1.560875,
+   "end": 1.691291
+  },
+  {
+   "text": "toca",
+   "start": 1.77825,
+   "end": 1.963041
+  },
+  {
+   "text": "al",
+   "start": 1.984791,
+   "end": 2.039124
+  },
+  {
+   "text": "paciente",
+   "start": 2.093458,
+   "end": 2.539124
+  }
+ ]
+}

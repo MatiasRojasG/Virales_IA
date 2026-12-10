@@ -1,0 +1,56 @@
+{
+ "text": "En un vaso del corazón de pocos milímetros, eso importa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "un",
+   "start": 0.223916,
+   "end": 0.321749
+  },
+  {
+   "text": "vaso",
+   "start": 0.365208,
+   "end": 0.571749
+  },
+  {
+   "text": "del",
+   "start": 0.593458,
+   "end": 0.680416
+  },
+  {
+   "text": "corazón",
+   "start": 0.734791,
+   "end": 1.082624
+  },
+  {
+   "text": "de",
+   "start": 1.115208,
+   "end": 1.158666
+  },
+  {
+   "text": "pocos",
+   "start": 1.234791,
+   "end": 1.473916
+  },
+  {
+   "text": "milímetros",
+   "start": 1.495666,
+   "end": 2.049999
+  },
+  {
+   "text": "eso",
+   "start": 2.267375,
+   "end": 2.430416
+  },
+  {
+   "text": "importa",
+   "start": 2.473916,
+   "end": 2.908707
+  }
+ ]
+}

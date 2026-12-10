@@ -1,0 +1,36 @@
+{
+ "text": "El temblor es un vaivén rápido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "temblor",
+   "start": 0.245666,
+   "end": 0.517416
+  },
+  {
+   "text": "es",
+   "start": 0.52825,
+   "end": 0.647833
+  },
+  {
+   "text": "un",
+   "start": 0.669583,
+   "end": 0.745666
+  },
+  {
+   "text": "vaivén",
+   "start": 0.77825,
+   "end": 1.060875
+  },
+  {
+   "text": "rápido",
+   "start": 1.07175,
+   "end": 1.430458
+  }
+ ]
+}

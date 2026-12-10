@@ -1,0 +1,41 @@
+{
+ "text": "El temblor que queda también se achica.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "temblor",
+   "start": 0.256541,
+   "end": 0.549999
+  },
+  {
+   "text": "que",
+   "start": 0.604333,
+   "end": 0.669541
+  },
+  {
+   "text": "queda",
+   "start": 0.745666,
+   "end": 0.919582
+  },
+  {
+   "text": "también",
+   "start": 0.984791,
+   "end": 1.278249
+  },
+  {
+   "text": "se",
+   "start": 1.3,
+   "end": 1.365208
+  },
+  {
+   "text": "achica",
+   "start": 1.365208,
+   "end": 1.789124
+  }
+ ]
+}

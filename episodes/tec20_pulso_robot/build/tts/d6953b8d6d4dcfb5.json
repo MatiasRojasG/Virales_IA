@@ -1,0 +1,66 @@
+{
+ "text": "Un estudio de 2004 lo probó con una aguja y blancos diminutos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.097875,
+   "end": 0.204
+  },
+  {
+   "text": "estudio",
+   "start": 0.215791,
+   "end": 0.616749
+  },
+  {
+   "text": "de",
+   "start": 0.652125,
+   "end": 0.722875
+  },
+  {
+   "text": "2004",
+   "start": 0.75825,
+   "end": 1.453999
+  },
+  {
+   "text": "lo",
+   "start": 1.477583,
+   "end": 1.548333
+  },
+  {
+   "text": "probó",
+   "start": 1.619083,
+   "end": 1.854916
+  },
+  {
+   "text": "con",
+   "start": 1.925708,
+   "end": 2.043624
+  },
+  {
+   "text": "una",
+   "start": 2.055416,
+   "end": 2.220499
+  },
+  {
+   "text": "aguja",
+   "start": 2.267708,
+   "end": 2.609708
+  },
+  {
+   "text": "y",
+   "start": 2.656833,
+   "end": 2.692208
+  },
+  {
+   "text": "blancos",
+   "start": 2.739375,
+   "end": 3.093166
+  },
+  {
+   "text": "diminutos",
+   "start": 3.104958,
+   "end": 3.718166
+  }
+ ]
+}

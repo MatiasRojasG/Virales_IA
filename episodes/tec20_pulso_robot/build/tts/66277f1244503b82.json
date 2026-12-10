@@ -1,0 +1,61 @@
+{
+ "text": "Solo con el filtro, no mejoraron frente a las pinzas comunes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Solo",
+   "start": 0.095125,
+   "end": 0.345125
+  },
+  {
+   "text": "con",
+   "start": 0.399458,
+   "end": 0.497291
+  },
+  {
+   "text": "el",
+   "start": 0.508166,
+   "end": 0.595124
+  },
+  {
+   "text": "filtro",
+   "start": 0.616833,
+   "end": 0.975541
+  },
+  {
+   "text": "no",
+   "start": 1.225541,
+   "end": 1.334249
+  },
+  {
+   "text": "mejoraron",
+   "start": 1.355958,
+   "end": 1.812499
+  },
+  {
+   "text": "frente",
+   "start": 1.8125,
+   "end": 2.051625
+  },
+  {
+   "text": "a",
+   "start": 2.051625,
+   "end": 2.095083
+  },
+  {
+   "text": "las",
+   "start": 2.105958,
+   "end": 2.247249
+  },
+  {
+   "text": "pinzas",
+   "start": 2.3125,
+   "end": 2.605958
+  },
+  {
+   "text": "comunes",
+   "start": 2.649458,
+   "end": 3.116833
+  }
+ ]
+}

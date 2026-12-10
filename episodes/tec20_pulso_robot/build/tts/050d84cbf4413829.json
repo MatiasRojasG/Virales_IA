@@ -1,0 +1,36 @@
+{
+ "text": "Un filtro deja pasar lo lento...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.236416
+  },
+  {
+   "text": "filtro",
+   "start": 0.247291,
+   "end": 0.584249
+  },
+  {
+   "text": "deja",
+   "start": 0.616833,
+   "end": 0.834208
+  },
+  {
+   "text": "pasar",
+   "start": 0.899458,
+   "end": 1.182083
+  },
+  {
+   "text": "lo",
+   "start": 1.192916,
+   "end": 1.268999
+  },
+  {
+   "text": "lento",
+   "start": 1.29075,
+   "end": 1.584208
+  }
+ ]
+}

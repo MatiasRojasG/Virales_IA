@@ -1,0 +1,66 @@
+{
+ "text": "Lo que el cirujano quiere es lento; el temblor, un vaivén rápido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "que",
+   "start": 0.256541,
+   "end": 0.299999
+  },
+  {
+   "text": "el",
+   "start": 0.310875,
+   "end": 0.408708
+  },
+  {
+   "text": "cirujano",
+   "start": 0.419583,
+   "end": 0.821749
+  },
+  {
+   "text": "quiere",
+   "start": 0.897833,
+   "end": 1.039124
+  },
+  {
+   "text": "es",
+   "start": 1.082625,
+   "end": 1.180458
+  },
+  {
+   "text": "lento",
+   "start": 1.191291,
+   "end": 1.517374
+  },
+  {
+   "text": "el",
+   "start": 1.745666,
+   "end": 1.865249
+  },
+  {
+   "text": "temblor",
+   "start": 1.897833,
+   "end": 2.267416
+  },
+  {
+   "text": "un",
+   "start": 2.484791,
+   "end": 2.593499
+  },
+  {
+   "text": "vaivén",
+   "start": 2.647833,
+   "end": 2.963041
+  },
+  {
+   "text": "rápido",
+   "start": 2.973916,
+   "end": 3.343499
+  }
+ ]
+}

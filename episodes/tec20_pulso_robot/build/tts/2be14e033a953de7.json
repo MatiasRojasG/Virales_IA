@@ -1,0 +1,76 @@
+{
+ "text": "En nuestra simulación, el temblor en la punta quedó unas cuarenta veces más chico.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "nuestra",
+   "start": 0.203291,
+   "end": 0.509874
+  },
+  {
+   "text": "simulación",
+   "start": 0.5335,
+   "end": 1.111333
+  },
+  {
+   "text": "el",
+   "start": 1.37075,
+   "end": 1.488666
+  },
+  {
+   "text": "temblor",
+   "start": 1.535833,
+   "end": 1.830624
+  },
+  {
+   "text": "en",
+   "start": 1.842458,
+   "end": 1.913208
+  },
+  {
+   "text": "la",
+   "start": 1.948583,
+   "end": 2.019333
+  },
+  {
+   "text": "punta",
+   "start": 2.113666,
+   "end": 2.349499
+  },
+  {
+   "text": "quedó",
+   "start": 2.420291,
+   "end": 2.644332
+  },
+  {
+   "text": "unas",
+   "start": 2.656125,
+   "end": 2.891958
+  },
+  {
+   "text": "cuarenta",
+   "start": 2.939166,
+   "end": 3.292957
+  },
+  {
+   "text": "veces",
+   "start": 3.3165,
+   "end": 3.623083
+  },
+  {
+   "text": "más",
+   "start": 3.646708,
+   "end": 3.835374
+  },
+  {
+   "text": "chico",
+   "start": 3.882541,
+   "end": 4.189124
+  }
+ ]
+}

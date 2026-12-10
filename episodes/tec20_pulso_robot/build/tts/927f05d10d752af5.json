@@ -1,0 +1,51 @@
+{
+ "text": "Con siete a uno, la mano avanza siete centímetros...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.262249
+  },
+  {
+   "text": "siete",
+   "start": 0.297625,
+   "end": 0.580625
+  },
+  {
+   "text": "a",
+   "start": 0.580666,
+   "end": 0.639624
+  },
+  {
+   "text": "uno",
+   "start": 0.686791,
+   "end": 0.946207
+  },
+  {
+   "text": "la",
+   "start": 1.193875,
+   "end": 1.311791
+  },
+  {
+   "text": "mano",
+   "start": 1.335375,
+   "end": 1.594791
+  },
+  {
+   "text": "avanza",
+   "start": 1.594791,
+   "end": 1.960374
+  },
+  {
+   "text": "siete",
+   "start": 1.99575,
+   "end": 2.302333
+  },
+  {
+   "text": "centímetros",
+   "start": 2.325958,
+   "end": 3.080666
+  }
+ ]
+}

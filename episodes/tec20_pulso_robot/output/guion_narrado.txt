@@ -1,0 +1,20 @@
+[hook] (  0.1s –   6.7s)
+Tu mano está temblando ahora mismo, aunque no lo notes. Entonces, ¿cómo opera un robot cirujano sin temblar?
+
+[problema] (  6.7s –  14.6s)
+Tiembla unas diez veces por segundo... cerca de una décima de milímetro. En un vaso del corazón de pocos milímetros, eso importa.
+
+[consola] ( 14.6s –  21.4s)
+Con un robot, el cirujano opera desde una consola... y los brazos copian cada movimiento. ¿Incluso el temblor?
+
+[filtro] ( 21.4s –  30.3s)
+La clave es la velocidad. Lo que el cirujano quiere es lento; el temblor, un vaivén rápido. Un filtro deja pasar lo lento... y borra lo rápido.
+
+[escala] ( 30.3s –  39.9s)
+El segundo truco es la escala. Con siete a uno, la mano avanza siete centímetros... y la pinza, solo uno. El temblor que queda también se achica.
+
+[dato] ( 39.9s –  48.9s)
+Un estudio de 2004 lo probó con una aguja y blancos diminutos. Solo el filtro no superó a las pinzas comunes. Con la escala... sí.
+
+[cierre] ( 48.9s –  58.0s)
+En nuestra simulación, el temblor quedó cuarenta veces más chico. ¿Por qué no tiembla el robot? Porque borra lo que vibra... y achica todo lo demás.

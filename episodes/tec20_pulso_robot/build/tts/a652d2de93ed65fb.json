@@ -1,0 +1,36 @@
+{
+ "text": "Es el temblor normal del cuerpo:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "el",
+   "start": 0.234791,
+   "end": 0.310874
+  },
+  {
+   "text": "temblor",
+   "start": 0.354333,
+   "end": 0.658666
+  },
+  {
+   "text": "normal",
+   "start": 0.680416,
+   "end": 1.017374
+  },
+  {
+   "text": "del",
+   "start": 1.05,
+   "end": 1.147833
+  },
+  {
+   "text": "cuerpo",
+   "start": 1.202166,
+   "end": 1.495624
+  }
+ ]
+}

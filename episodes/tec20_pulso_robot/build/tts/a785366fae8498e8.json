@@ -1,0 +1,36 @@
+{
+ "text": "¿Por qué no tiembla el robot?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "qué",
+   "start": 0.245666,
+   "end": 0.310874
+  },
+  {
+   "text": "no",
+   "start": 0.343458,
+   "end": 0.419541
+  },
+  {
+   "text": "tiembla",
+   "start": 0.495666,
+   "end": 0.745666
+  },
+  {
+   "text": "el",
+   "start": 0.77825,
+   "end": 0.843458
+  },
+  {
+   "text": "robot",
+   "start": 0.854333,
+   "end": 1.147791
+  }
+ ]
+}

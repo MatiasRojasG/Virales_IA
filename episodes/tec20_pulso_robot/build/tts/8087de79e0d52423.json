@@ -1,0 +1,46 @@
+{
+ "text": "Entonces, ¿cómo opera un robot cirujano sin temblar?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.658666
+  },
+  {
+   "text": "cómo",
+   "start": 0.908708,
+   "end": 1.082624
+  },
+  {
+   "text": "opera",
+   "start": 1.104333,
+   "end": 1.354333
+  },
+  {
+   "text": "un",
+   "start": 1.386958,
+   "end": 1.495666
+  },
+  {
+   "text": "robot",
+   "start": 1.495666,
+   "end": 1.767416
+  },
+  {
+   "text": "cirujano",
+   "start": 1.8,
+   "end": 2.234791
+  },
+  {
+   "text": "sin",
+   "start": 2.256541,
+   "end": 2.452166
+  },
+  {
+   "text": "temblar",
+   "start": 2.452166,
+   "end": 2.810874
+  }
+ ]
+}

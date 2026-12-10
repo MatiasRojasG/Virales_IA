@@ -1,0 +1,31 @@
+{
+ "text": "y achica todo lo demás.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "achica",
+   "start": 0.180416,
+   "end": 0.582582
+  },
+  {
+   "text": "todo",
+   "start": 0.680416,
+   "end": 0.865207
+  },
+  {
+   "text": "lo",
+   "start": 0.886958,
+   "end": 0.963041
+  },
+  {
+   "text": "demás",
+   "start": 0.995666,
+   "end": 1.365249
+  }
+ ]
+}

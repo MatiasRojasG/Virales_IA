@@ -1,0 +1,21 @@
+{
+ "text": "Con la escala...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "la",
+   "start": 0.213041,
+   "end": 0.256499
+  },
+  {
+   "text": "escala",
+   "start": 0.27825,
+   "end": 0.647833
+  }
+ ]
+}

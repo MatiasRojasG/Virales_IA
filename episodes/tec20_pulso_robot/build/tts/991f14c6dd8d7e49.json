@@ -1,0 +1,31 @@
+{
+ "text": "y la pinza, solo uno.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "la",
+   "start": 0.203291,
+   "end": 0.297624
+  },
+  {
+   "text": "pinza",
+   "start": 0.380208,
+   "end": 0.757583
+  },
+  {
+   "text": "solo",
+   "start": 0.993416,
+   "end": 1.276416
+  },
+  {
+   "text": "uno",
+   "start": 1.311791,
+   "end": 1.571207
+  }
+ ]
+}

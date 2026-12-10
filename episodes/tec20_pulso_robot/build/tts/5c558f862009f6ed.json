@@ -1,0 +1,71 @@
+{
+ "text": "En un estudio de 2004, quince personas apuntaron una aguja a blancos diminutos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "un",
+   "start": 0.238666,
+   "end": 0.332999
+  },
+  {
+   "text": "estudio",
+   "start": 0.344791,
+   "end": 0.745749
+  },
+  {
+   "text": "de",
+   "start": 0.781125,
+   "end": 0.851875
+  },
+  {
+   "text": "2004",
+   "start": 0.88725,
+   "end": 1.606624
+  },
+  {
+   "text": "quince",
+   "start": 1.925,
+   "end": 2.160833
+  },
+  {
+   "text": "personas",
+   "start": 2.231583,
+   "end": 2.656124
+  },
+  {
+   "text": "apuntaron",
+   "start": 2.656125,
+   "end": 3.151416
+  },
+  {
+   "text": "una",
+   "start": 3.175,
+   "end": 3.340083
+  },
+  {
+   "text": "aguja",
+   "start": 3.410833,
+   "end": 3.764624
+  },
+  {
+   "text": "a",
+   "start": 3.811791,
+   "end": 3.8353739
+  },
+  {
+   "text": "blancos",
+   "start": 3.882541,
+   "end": 4.212749
+  },
+  {
+   "text": "diminutos",
+   "start": 4.224541,
+   "end": 4.837749
+  }
+ ]
+}

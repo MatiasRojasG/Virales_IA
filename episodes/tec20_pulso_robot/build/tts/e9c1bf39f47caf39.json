@@ -1,0 +1,51 @@
+{
+ "text": "Solo el filtro no superó a las pinzas comunes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Solo",
+   "start": 0.095125,
+   "end": 0.356
+  },
+  {
+   "text": "el",
+   "start": 0.366833,
+   "end": 0.432041
+  },
+  {
+   "text": "filtro",
+   "start": 0.453791,
+   "end": 0.790749
+  },
+  {
+   "text": "no",
+   "start": 0.823375,
+   "end": 0.942958
+  },
+  {
+   "text": "superó",
+   "start": 0.953791,
+   "end": 1.279874
+  },
+  {
+   "text": "a",
+   "start": 1.279875,
+   "end": 1.345083
+  },
+  {
+   "text": "las",
+   "start": 1.355958,
+   "end": 1.497249
+  },
+  {
+   "text": "pinzas",
+   "start": 1.5625,
+   "end": 1.845125
+  },
+  {
+   "text": "comunes",
+   "start": 1.888583,
+   "end": 2.366833
+  }
+ ]
+}

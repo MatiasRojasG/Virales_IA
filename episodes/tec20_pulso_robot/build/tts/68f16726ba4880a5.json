@@ -1,0 +1,56 @@
+{
+ "text": "Tu mano está temblando ahora mismo, aunque no lo notes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "mano",
+   "start": 0.180416,
+   "end": 0.386957
+  },
+  {
+   "text": "está",
+   "start": 0.397833,
+   "end": 0.593499
+  },
+  {
+   "text": "temblando",
+   "start": 0.658708,
+   "end": 1.017374
+  },
+  {
+   "text": "ahora",
+   "start": 1.017375,
+   "end": 1.2565
+  },
+  {
+   "text": "mismo",
+   "start": 1.27825,
+   "end": 1.604333
+  },
+  {
+   "text": "aunque",
+   "start": 1.832625,
+   "end": 2.07175
+  },
+  {
+   "text": "no",
+   "start": 2.093458,
+   "end": 2.234749
+  },
+  {
+   "text": "lo",
+   "start": 2.256541,
+   "end": 2.343499
+  },
+  {
+   "text": "notes",
+   "start": 2.365208,
+   "end": 2.778249
+  }
+ ]
+}

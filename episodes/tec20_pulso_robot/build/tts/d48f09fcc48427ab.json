@@ -1,0 +1,26 @@
+{
+ "text": "y borra lo rápido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "borra",
+   "start": 0.213041,
+   "end": 0.473916
+  },
+  {
+   "text": "lo",
+   "start": 0.495666,
+   "end": 0.582624
+  },
+  {
+   "text": "rápido",
+   "start": 0.604333,
+   "end": 0.984749
+  }
+ ]
+}

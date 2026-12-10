@@ -1,0 +1,7 @@
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/05-reset-dirs-sample.conf", line 6: unknown element "reset-dirs"
+duración: 58.57 s
+render 68.0 s -> /home/user/Virales_IA/episodes/tec20_pulso_robot/output/tec20_pulso_robot.mp4
+stream|codec_name=h264|width=1080|height=1920|r_frame_rate=60/1
+stream|codec_name=aac|sample_rate=48000|channels=2|r_frame_rate=0/0
+format|duration=58.566667
+

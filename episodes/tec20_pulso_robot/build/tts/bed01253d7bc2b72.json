@@ -1,0 +1,21 @@
+{
+ "text": "¿Incluso el temblor?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Incluso",
+   "start": 0.093458,
+   "end": 0.506499
+  },
+  {
+   "text": "el",
+   "start": 0.52825,
+   "end": 0.593458
+  },
+  {
+   "text": "temblor",
+   "start": 0.636958,
+   "end": 0.995666
+  }
+ ]
+}

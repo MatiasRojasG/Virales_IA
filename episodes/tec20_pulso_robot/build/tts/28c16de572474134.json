@@ -1,0 +1,31 @@
+{
+ "text": "La clave es la velocidad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "clave",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "es",
+   "start": 0.604333,
+   "end": 0.680416
+  },
+  {
+   "text": "la",
+   "start": 0.702166,
+   "end": 0.778249
+  },
+  {
+   "text": "velocidad",
+   "start": 0.8,
+   "end": 1.343458
+  }
+ ]
+}

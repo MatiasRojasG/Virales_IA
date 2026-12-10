@@ -1,0 +1,41 @@
+{
+ "text": "Y hay un segundo truco: la escala.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "hay",
+   "start": 0.191291,
+   "end": 0.310874
+  },
+  {
+   "text": "un",
+   "start": 0.343458,
+   "end": 0.430416
+  },
+  {
+   "text": "segundo",
+   "start": 0.463041,
+   "end": 0.810874
+  },
+  {
+   "text": "truco",
+   "start": 0.886958,
+   "end": 1.180416
+  },
+  {
+   "text": "la",
+   "start": 1.408708,
+   "end": 1.484791
+  },
+  {
+   "text": "escala",
+   "start": 1.52825,
+   "end": 1.908666
+  }
+ ]
+}

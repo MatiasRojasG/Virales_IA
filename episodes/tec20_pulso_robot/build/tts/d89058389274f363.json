@@ -1,0 +1,41 @@
+{
+ "text": "de cerca de una décima de milímetro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "de",
+   "start": 0.097875,
+   "end": 0.215791
+  },
+  {
+   "text": "cerca",
+   "start": 0.251166,
+   "end": 0.581374
+  },
+  {
+   "text": "de",
+   "start": 0.604958,
+   "end": 0.699291
+  },
+  {
+   "text": "una",
+   "start": 0.734666,
+   "end": 0.911541
+  },
+  {
+   "text": "décima",
+   "start": 0.935125,
+   "end": 1.300708
+  },
+  {
+   "text": "de",
+   "start": 1.324291,
+   "end": 1.406832
+  },
+  {
+   "text": "milímetro",
+   "start": 1.430416,
+   "end": 1.972874
+  }
+ ]
+}

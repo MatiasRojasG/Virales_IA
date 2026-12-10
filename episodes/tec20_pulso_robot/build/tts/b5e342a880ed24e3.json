@@ -1,0 +1,36 @@
+{
+ "text": "y los brazos copian cada movimiento.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "los",
+   "start": 0.169583,
+   "end": 0.310874
+  },
+  {
+   "text": "brazos",
+   "start": 0.343458,
+   "end": 0.658666
+  },
+  {
+   "text": "copian",
+   "start": 0.713041,
+   "end": 1.060874
+  },
+  {
+   "text": "cada",
+   "start": 1.07175,
+   "end": 1.245666
+  },
+  {
+   "text": "movimiento",
+   "start": 1.27825,
+   "end": 1.810875
+  }
+ ]
+}

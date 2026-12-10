@@ -1,0 +1,56 @@
+{
+ "text": "En nuestra simulación, el temblor quedó cuarenta veces más chico.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.191499
+  },
+  {
+   "text": "nuestra",
+   "start": 0.203291,
+   "end": 0.498082
+  },
+  {
+   "text": "simulación",
+   "start": 0.521708,
+   "end": 1.134916
+  },
+  {
+   "text": "el",
+   "start": 1.406125,
+   "end": 1.524041
+  },
+  {
+   "text": "temblor",
+   "start": 1.571208,
+   "end": 1.865999
+  },
+  {
+   "text": "quedó",
+   "start": 1.936791,
+   "end": 2.125457
+  },
+  {
+   "text": "cuarenta",
+   "start": 2.208,
+   "end": 2.55
+  },
+  {
+   "text": "veces",
+   "start": 2.573583,
+   "end": 2.880166
+  },
+  {
+   "text": "más",
+   "start": 2.903791,
+   "end": 3.080666
+  },
+  {
+   "text": "chico",
+   "start": 3.127833,
+   "end": 3.434416
+  }
+ ]
+}

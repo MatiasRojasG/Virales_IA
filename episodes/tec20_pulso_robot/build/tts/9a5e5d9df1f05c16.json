@@ -1,0 +1,31 @@
+{
+ "text": "unas diez veces por segundo...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "unas",
+   "start": 0.097166,
+   "end": 0.344791
+  },
+  {
+   "text": "diez",
+   "start": 0.380208,
+   "end": 0.592458
+  },
+  {
+   "text": "veces",
+   "start": 0.616041,
+   "end": 0.887249
+  },
+  {
+   "text": "por",
+   "start": 0.958,
+   "end": 1.040541
+  },
+  {
+   "text": "segundo",
+   "start": 1.075958,
+   "end": 1.500499
+  }
+ ]
+}

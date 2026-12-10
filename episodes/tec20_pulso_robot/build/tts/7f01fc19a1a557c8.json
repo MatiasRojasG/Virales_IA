@@ -1,0 +1,46 @@
+{
+ "text": "Lo que el cirujano quiere hacer es lento.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "que",
+   "start": 0.245666,
+   "end": 0.289124
+  },
+  {
+   "text": "el",
+   "start": 0.3,
+   "end": 0.386958
+  },
+  {
+   "text": "cirujano",
+   "start": 0.397833,
+   "end": 0.821749
+  },
+  {
+   "text": "quiere",
+   "start": 0.897833,
+   "end": 1.049999
+  },
+  {
+   "text": "hacer",
+   "start": 1.05,
+   "end": 1.289125
+  },
+  {
+   "text": "es",
+   "start": 1.289125,
+   "end": 1.386958
+  },
+  {
+   "text": "lento",
+   "start": 1.408708,
+   "end": 1.713041
+  }
+ ]
+}
