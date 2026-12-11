@@ -1,0 +1,36 @@
+{
+ "text": "A comienzos de 2022, en Texas,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "comienzos",
+   "start": 0.238666,
+   "end": 0.722166
+  },
+  {
+   "text": "de",
+   "start": 0.733958,
+   "end": 0.792916
+  },
+  {
+   "text": "2022",
+   "start": 0.828291,
+   "end": 1.736333
+  },
+  {
+   "text": "en",
+   "start": 1.936791,
+   "end": 2.113666
+  },
+  {
+   "text": "Texas",
+   "start": 2.13725,
+   "end": 2.573583
+  }
+ ]
+}

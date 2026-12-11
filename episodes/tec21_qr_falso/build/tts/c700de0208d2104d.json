@@ -1,0 +1,21 @@
+{
+ "text": "con otra dirección.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "con",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "otra",
+   "start": 0.245666,
+   "end": 0.473916
+  },
+  {
+   "text": "dirección",
+   "start": 0.495666,
+   "end": 0.973916
+  }
+ ]
+}

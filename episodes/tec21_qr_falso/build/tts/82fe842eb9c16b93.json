@@ -1,0 +1,36 @@
+{
+ "text": "La pregunta es quién lo pegó.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "pregunta",
+   "start": 0.245666,
+   "end": 0.658707
+  },
+  {
+   "text": "es",
+   "start": 0.691291,
+   "end": 0.789124
+  },
+  {
+   "text": "quién",
+   "start": 0.832625,
+   "end": 0.919583
+  },
+  {
+   "text": "lo",
+   "start": 0.941291,
+   "end": 0.995624
+  },
+  {
+   "text": "pegó",
+   "start": 1.05,
+   "end": 1.256541
+  }
+ ]
+}

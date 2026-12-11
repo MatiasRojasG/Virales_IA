@@ -1,0 +1,51 @@
+{
+ "text": "El QR no mintió: leyó lo que tenía delante.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "QR",
+   "start": 0.27825,
+   "end": 0.582583
+  },
+  {
+   "text": "no",
+   "start": 0.615208,
+   "end": 0.723916
+  },
+  {
+   "text": "mintió",
+   "start": 0.745666,
+   "end": 1.126082
+  },
+  {
+   "text": "leyó",
+   "start": 1.365208,
+   "end": 1.647833
+  },
+  {
+   "text": "lo",
+   "start": 1.669583,
+   "end": 1.734791
+  },
+  {
+   "text": "que",
+   "start": 1.789125,
+   "end": 1.843458
+  },
+  {
+   "text": "tenía",
+   "start": 1.908708,
+   "end": 2.169583
+  },
+  {
+   "text": "delante",
+   "start": 2.191291,
+   "end": 2.604332
+  }
+ ]
+}

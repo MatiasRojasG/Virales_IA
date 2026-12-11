@@ -1,0 +1,16 @@
+{
+ "text": "¿Qué pasó?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Qué",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "pasó",
+   "start": 0.234791,
+   "end": 0.484791
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "text": "Y pasó de verdad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "pasó",
+   "start": 0.223916,
+   "end": 0.441291
+  },
+  {
+   "text": "de",
+   "start": 0.463041,
+   "end": 0.528249
+  },
+  {
+   "text": "verdad",
+   "start": 0.55,
+   "end": 0.919583
+  }
+ ]
+}

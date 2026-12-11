@@ -1,0 +1,66 @@
+{
+ "text": "Si es rara, o el código está pegado encima, no pagues ahí:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "es",
+   "start": 0.3,
+   "end": 0.408708
+  },
+  {
+   "text": "rara",
+   "start": 0.419583,
+   "end": 0.734791
+  },
+  {
+   "text": "o",
+   "start": 0.963041,
+   "end": 1.017374
+  },
+  {
+   "text": "el",
+   "start": 1.039125,
+   "end": 1.115208
+  },
+  {
+   "text": "código",
+   "start": 1.180416,
+   "end": 1.463041
+  },
+  {
+   "text": "está",
+   "start": 1.473916,
+   "end": 1.669582
+  },
+  {
+   "text": "pegado",
+   "start": 1.745666,
+   "end": 1.995666
+  },
+  {
+   "text": "encima",
+   "start": 2.017375,
+   "end": 2.430416
+  },
+  {
+   "text": "no",
+   "start": 2.636958,
+   "end": 2.789124
+  },
+  {
+   "text": "pagues",
+   "start": 2.876083,
+   "end": 3.169541
+  },
+  {
+   "text": "ahí",
+   "start": 3.169583,
+   "end": 3.354374
+  }
+ ]
+}

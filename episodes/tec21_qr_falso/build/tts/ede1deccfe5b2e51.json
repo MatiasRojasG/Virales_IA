@@ -1,0 +1,36 @@
+{
+ "text": "El sticker es un código perfecto...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "sticker",
+   "start": 0.234791,
+   "end": 0.539124
+  },
+  {
+   "text": "es",
+   "start": 0.539125,
+   "end": 0.658708
+  },
+  {
+   "text": "un",
+   "start": 0.680416,
+   "end": 0.832582
+  },
+  {
+   "text": "código",
+   "start": 0.843458,
+   "end": 1.126083
+  },
+  {
+   "text": "perfecto",
+   "start": 1.180416,
+   "end": 1.593457
+  }
+ ]
+}

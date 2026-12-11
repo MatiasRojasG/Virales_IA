@@ -1,0 +1,66 @@
+{
+ "text": "Tu celular lee lo que tiene delante; no sabe quién lo puso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "celular",
+   "start": 0.223916,
+   "end": 0.604332
+  },
+  {
+   "text": "lee",
+   "start": 0.615208,
+   "end": 0.799999
+  },
+  {
+   "text": "lo",
+   "start": 0.82175,
+   "end": 0.886958
+  },
+  {
+   "text": "que",
+   "start": 0.941291,
+   "end": 0.995624
+  },
+  {
+   "text": "tiene",
+   "start": 1.07175,
+   "end": 1.256541
+  },
+  {
+   "text": "delante",
+   "start": 1.27825,
+   "end": 1.702166
+  },
+  {
+   "text": "no",
+   "start": 1.908708,
+   "end": 2.060874
+  },
+  {
+   "text": "sabe",
+   "start": 2.093458,
+   "end": 2.310833
+  },
+  {
+   "text": "quién",
+   "start": 2.386958,
+   "end": 2.484791
+  },
+  {
+   "text": "lo",
+   "start": 2.517375,
+   "end": 2.571708
+  },
+  {
+   "text": "puso",
+   "start": 2.636958,
+   "end": 2.908708
+  }
+ ]
+}

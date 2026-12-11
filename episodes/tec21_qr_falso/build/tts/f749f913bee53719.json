@@ -1,0 +1,21 @@
+{
+ "text": "¿Cómo te cuidas?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "te",
+   "start": 0.343458,
+   "end": 0.397791
+  },
+  {
+   "text": "cuidas",
+   "start": 0.463041,
+   "end": 0.865207
+  }
+ ]
+}

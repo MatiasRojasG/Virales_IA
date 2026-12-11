@@ -1,0 +1,46 @@
+{
+ "text": "Y pasó de verdad: en 2022, en Texas,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "pasó",
+   "start": 0.250458,
+   "end": 0.474499
+  },
+  {
+   "text": "de",
+   "start": 0.498125,
+   "end": 0.568875
+  },
+  {
+   "text": "verdad",
+   "start": 0.592458,
+   "end": 0.993416
+  },
+  {
+   "text": "en",
+   "start": 1.22925,
+   "end": 1.323583
+  },
+  {
+   "text": "2022",
+   "start": 1.37075,
+   "end": 2.314166
+  },
+  {
+   "text": "en",
+   "start": 2.47925,
+   "end": 2.656125
+  },
+  {
+   "text": "Texas",
+   "start": 2.679708,
+   "end": 3.116041
+  }
+ ]
+}

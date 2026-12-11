@@ -1,0 +1,36 @@
+{
+ "text": "¿Entonces qué pasó con tu pago?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.549999
+  },
+  {
+   "text": "qué",
+   "start": 0.593458,
+   "end": 0.647791
+  },
+  {
+   "text": "pasó",
+   "start": 0.702166,
+   "end": 0.886957
+  },
+  {
+   "text": "con",
+   "start": 0.941291,
+   "end": 1.082582
+  },
+  {
+   "text": "tu",
+   "start": 1.082625,
+   "end": 1.136958
+  },
+  {
+   "text": "pago",
+   "start": 1.202166,
+   "end": 1.430416
+  }
+ ]
+}

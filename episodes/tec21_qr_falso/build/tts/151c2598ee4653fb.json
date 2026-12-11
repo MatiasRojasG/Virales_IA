@@ -1,0 +1,56 @@
+{
+ "text": "Te lleva a una página que copia a la verdadera...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Te",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "lleva",
+   "start": 0.223916,
+   "end": 0.463041
+  },
+  {
+   "text": "a",
+   "start": 0.473916,
+   "end": 0.506541
+  },
+  {
+   "text": "una",
+   "start": 0.55,
+   "end": 0.691291
+  },
+  {
+   "text": "página",
+   "start": 0.767375,
+   "end": 1.071708
+  },
+  {
+   "text": "que",
+   "start": 1.126083,
+   "end": 1.191291
+  },
+  {
+   "text": "copia",
+   "start": 1.267375,
+   "end": 1.517375
+  },
+  {
+   "text": "a",
+   "start": 1.57175,
+   "end": 1.582625
+  },
+  {
+   "text": "la",
+   "start": 1.593458,
+   "end": 1.669541
+  },
+  {
+   "text": "verdadera",
+   "start": 1.691291,
+   "end": 2.180416
+  }
+ ]
+}

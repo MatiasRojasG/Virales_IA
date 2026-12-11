@@ -1,0 +1,51 @@
+{
+ "text": "Ese mismo mes, el FBI advirtió sobre esta trampa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ese",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "mismo",
+   "start": 0.3,
+   "end": 0.55
+  },
+  {
+   "text": "mes",
+   "start": 0.57175,
+   "end": 0.82175
+  },
+  {
+   "text": "el",
+   "start": 1.07175,
+   "end": 1.202166
+  },
+  {
+   "text": "FBI",
+   "start": 1.213041,
+   "end": 1.604332
+  },
+  {
+   "text": "advirtió",
+   "start": 1.615208,
+   "end": 2.082583
+  },
+  {
+   "text": "sobre",
+   "start": 2.104333,
+   "end": 2.321708
+  },
+  {
+   "text": "esta",
+   "start": 2.408708,
+   "end": 2.593499
+  },
+  {
+   "text": "trampa",
+   "start": 2.658708,
+   "end": 3.006541
+  }
+ ]
+}

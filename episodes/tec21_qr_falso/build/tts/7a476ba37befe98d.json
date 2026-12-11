@@ -1,0 +1,36 @@
+{
+ "text": "Y tu celular ni lo notó.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.095125,
+   "end": 0.149458
+  },
+  {
+   "text": "tu",
+   "start": 0.214666,
+   "end": 0.279874
+  },
+  {
+   "text": "celular",
+   "start": 0.323375,
+   "end": 0.736416
+  },
+  {
+   "text": "ni",
+   "start": 0.758166,
+   "end": 0.877749
+  },
+  {
+   "text": "lo",
+   "start": 0.899458,
+   "end": 0.986416
+  },
+  {
+   "text": "notó",
+   "start": 1.019041,
+   "end": 1.279916
+  }
+ ]
+}

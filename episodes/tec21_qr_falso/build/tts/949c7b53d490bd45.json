@@ -1,0 +1,56 @@
+{
+ "text": "Las tres esquinas le dicen a la cámara dónde mirar,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "tres",
+   "start": 0.332625,
+   "end": 0.506541
+  },
+  {
+   "text": "esquinas",
+   "start": 0.506541,
+   "end": 0.886957
+  },
+  {
+   "text": "le",
+   "start": 0.908708,
+   "end": 0.995666
+  },
+  {
+   "text": "dicen",
+   "start": 1.02825,
+   "end": 1.27825
+  },
+  {
+   "text": "a",
+   "start": 1.289125,
+   "end": 1.343458
+  },
+  {
+   "text": "la",
+   "start": 1.354333,
+   "end": 1.430416
+  },
+  {
+   "text": "cámara",
+   "start": 1.495666,
+   "end": 1.767416
+  },
+  {
+   "text": "dónde",
+   "start": 1.789125,
+   "end": 1.995666
+  },
+  {
+   "text": "mirar",
+   "start": 2.02825,
+   "end": 2.343458
+  }
+ ]
+}

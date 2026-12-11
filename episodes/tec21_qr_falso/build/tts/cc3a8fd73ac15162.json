@@ -1,0 +1,41 @@
+{
+ "text": "Imagina: escaneas el QR del parquímetro, pagas...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Imagina",
+   "start": 0.093458,
+   "end": 0.636916
+  },
+  {
+   "text": "escaneas",
+   "start": 0.865208,
+   "end": 1.354333
+  },
+  {
+   "text": "el",
+   "start": 1.354333,
+   "end": 1.419541
+  },
+  {
+   "text": "QR",
+   "start": 1.484791,
+   "end": 1.778249
+  },
+  {
+   "text": "del",
+   "start": 1.810875,
+   "end": 1.919583
+  },
+  {
+   "text": "parquímetro",
+   "start": 1.973916,
+   "end": 2.506541
+  },
+  {
+   "text": "pagas",
+   "start": 2.745666,
+   "end": 3.147832
+  }
+ ]
+}

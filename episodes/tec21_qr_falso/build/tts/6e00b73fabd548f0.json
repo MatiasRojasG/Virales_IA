@@ -1,0 +1,41 @@
+{
+ "text": "Y el FBI advirtió sobre esta trampa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "el",
+   "start": 0.191291,
+   "end": 0.310874
+  },
+  {
+   "text": "FBI",
+   "start": 0.310875,
+   "end": 0.713041
+  },
+  {
+   "text": "advirtió",
+   "start": 0.723916,
+   "end": 1.213041
+  },
+  {
+   "text": "sobre",
+   "start": 1.234791,
+   "end": 1.463041
+  },
+  {
+   "text": "esta",
+   "start": 1.539125,
+   "end": 1.723916
+  },
+  {
+   "text": "trampa",
+   "start": 1.789125,
+   "end": 2.136958
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "text": "no sabe quién lo puso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "no",
+   "start": 0.09675,
+   "end": 0.248916
+  },
+  {
+   "text": "sabe",
+   "start": 0.281541,
+   "end": 0.488082
+  },
+  {
+   "text": "quién",
+   "start": 0.564125,
+   "end": 0.672833
+  },
+  {
+   "text": "lo",
+   "start": 0.705416,
+   "end": 0.759749
+  },
+  {
+   "text": "puso",
+   "start": 0.825,
+   "end": 1.09675
+  }
+ ]
+}

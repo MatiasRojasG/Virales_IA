@@ -1,0 +1,41 @@
+{
+ "text": "Tu celular lee lo que tiene delante...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "celular",
+   "start": 0.223916,
+   "end": 0.604332
+  },
+  {
+   "text": "lee",
+   "start": 0.615208,
+   "end": 0.821749
+  },
+  {
+   "text": "lo",
+   "start": 0.843458,
+   "end": 0.919541
+  },
+  {
+   "text": "que",
+   "start": 0.973916,
+   "end": 1.039124
+  },
+  {
+   "text": "tiene",
+   "start": 1.115208,
+   "end": 1.299999
+  },
+  {
+   "text": "delante",
+   "start": 1.32175,
+   "end": 1.734791
+  }
+ ]
+}

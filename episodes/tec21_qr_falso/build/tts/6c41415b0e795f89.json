@@ -1,0 +1,46 @@
+{
+ "text": "y el resto se lee como una palabra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "el",
+   "start": 0.180416,
+   "end": 0.299999
+  },
+  {
+   "text": "resto",
+   "start": 0.310875,
+   "end": 0.57175
+  },
+  {
+   "text": "se",
+   "start": 0.593458,
+   "end": 0.691291
+  },
+  {
+   "text": "lee",
+   "start": 0.713041,
+   "end": 0.886957
+  },
+  {
+   "text": "como",
+   "start": 0.952166,
+   "end": 1.147832
+  },
+  {
+   "text": "una",
+   "start": 1.169583,
+   "end": 1.332624
+  },
+  {
+   "text": "palabra",
+   "start": 1.397833,
+   "end": 1.745666
+  }
+ ]
+}

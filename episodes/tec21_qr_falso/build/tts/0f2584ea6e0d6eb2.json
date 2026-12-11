@@ -1,0 +1,91 @@
+{
+ "text": "Las tres esquinas le dicen a la cámara dónde mirar; el resto se lee como una palabra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "tres",
+   "start": 0.32175,
+   "end": 0.495666
+  },
+  {
+   "text": "esquinas",
+   "start": 0.495666,
+   "end": 0.865249
+  },
+  {
+   "text": "le",
+   "start": 0.886958,
+   "end": 0.952166
+  },
+  {
+   "text": "dicen",
+   "start": 0.984791,
+   "end": 1.234791
+  },
+  {
+   "text": "a",
+   "start": 1.245666,
+   "end": 1.299999
+  },
+  {
+   "text": "la",
+   "start": 1.310875,
+   "end": 1.386958
+  },
+  {
+   "text": "cámara",
+   "start": 1.452166,
+   "end": 1.713041
+  },
+  {
+   "text": "dónde",
+   "start": 1.734791,
+   "end": 1.930457
+  },
+  {
+   "text": "mirar",
+   "start": 1.963041,
+   "end": 2.234791
+  },
+  {
+   "text": "el",
+   "start": 2.495666,
+   "end": 2.626082
+  },
+  {
+   "text": "resto",
+   "start": 2.636958,
+   "end": 2.886958
+  },
+  {
+   "text": "se",
+   "start": 2.908708,
+   "end": 3.006541
+  },
+  {
+   "text": "lee",
+   "start": 3.02825,
+   "end": 3.202166
+  },
+  {
+   "text": "como",
+   "start": 3.267375,
+   "end": 3.473916
+  },
+  {
+   "text": "una",
+   "start": 3.495666,
+   "end": 3.658707
+  },
+  {
+   "text": "palabra",
+   "start": 3.723916,
+   "end": 4.082624
+  }
+ ]
+}

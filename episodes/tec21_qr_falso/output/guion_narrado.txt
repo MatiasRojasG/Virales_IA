@@ -1,0 +1,23 @@
+[hook] (  0.1s –   6.5s)
+Imagina: escaneas el QR del parquímetro, pagas... y aun así te llega la multa. ¿Qué pasó?
+
+[sticker] (  6.5s –  11.9s)
+Alguien pegó un sticker encima del código original. Y tu celular ni lo notó. ¿Por qué?
+
+[lectura] ( 11.9s –  21.3s)
+Un QR es solo un texto escrito en cuadritos: casi siempre, una dirección web. Las tres esquinas le dicen a la cámara dónde mirar; el resto se lee como una palabra.
+
+[trampa] ( 21.3s –  28.3s)
+Tu celular lee lo que tiene delante; no sabe quién lo puso. El sticker es un código perfecto... con otra dirección.
+
+[pagina] ( 28.3s –  33.0s)
+Te lleva a una página que copia a la verdadera... y te pide los datos de tu tarjeta.
+
+[real] ( 33.0s –  43.5s)
+Y pasó de verdad: en 2022, en Texas, la ciudad de Austin encontró stickers falsos en veintinueve parquímetros. El FBI también advirtió sobre esta trampa.
+
+[defensa] ( 43.5s –  52.7s)
+¿Cómo te cuidas? Antes de abrir, tu celular te muestra la dirección. Léela. Si es rara, o el código está pegado encima, usa la app oficial.
+
+[cierre] ( 52.7s –  59.4s)
+¿Entonces qué pasó con tu pago? El QR no mintió: leyó lo que tenía delante. La pregunta es quién lo pegó.

@@ -1,0 +1,46 @@
+{
+ "text": "y te pide los datos de tu tarjeta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.095125,
+   "end": 0.149458
+  },
+  {
+   "text": "te",
+   "start": 0.214666,
+   "end": 0.279874
+  },
+  {
+   "text": "pide",
+   "start": 0.366833,
+   "end": 0.540749
+  },
+  {
+   "text": "los",
+   "start": 0.5625,
+   "end": 0.692916
+  },
+  {
+   "text": "datos",
+   "start": 0.725541,
+   "end": 0.997291
+  },
+  {
+   "text": "de",
+   "start": 1.019041,
+   "end": 1.073374
+  },
+  {
+   "text": "tu",
+   "start": 1.127708,
+   "end": 1.182041
+  },
+  {
+   "text": "tarjeta",
+   "start": 1.236416,
+   "end": 1.671207
+  }
+ ]
+}
