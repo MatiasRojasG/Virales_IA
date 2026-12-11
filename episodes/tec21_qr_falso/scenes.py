@@ -433,11 +433,11 @@ def guard_scene(P, t, a):
                 by = lerp(y0 - 140, y0 + 50, out_cubic(ban))
                 P.rect(x0 + 14, by, x1 - 14, by + 116, L.FG, 0.96, radius=22)
                 P.text("Abrir en el navegador", x0 + 36, by + 40, 21, L.DIM, 1, align="left")
-                P.text(FAKE_URL, x0 + 36, by + 84, 27, L.RED if lee > 0.5 else L.BG, 1, face=C.FONT_BOLD,
+                P.text(FAKE_URL, x0 + 30, by + 84, 23, L.RED if lee > 0.5 else L.BG, 1, face=C.FONT_BOLD,
                        align="left")
                 if lee > 0:
-                    w = P.text_width(FAKE_URL, 27, C.FONT_BOLD)
-                    P.line(x0 + 36, by + 96, x0 + 36 + w * lee, by + 96, L.RED, 1, w=4)
+                    w = P.text_width(FAKE_URL, 23, C.FONT_BOLD)
+                    P.line(x0 + 30, by + 96, x0 + 30 + w * lee, by + 96, L.RED, 1, w=4)
         phone(P, lerp(1300, PX, ent), 900, W, H, 1, content=scr)
         cross(P, PX + W / 2 - 10, 600, 40, rara)
         # app oficial
