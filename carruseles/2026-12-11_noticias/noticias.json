@@ -1,0 +1,147 @@
+{
+ "fecha": "11 DIC 2026",
+ "hora_publicacion": "2026-12-11 11:00 America/Santiago (14:00 UTC); ventana de noticias desde 2026-12-10 14:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/gta.jpg",
+   "img/cybercab.jpg",
+   "img/cohete.jpg",
+   "img/nvidia.jpg"
+  ],
+  "focos": [
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.6,
+    0.4
+   ],
+   [
+    0.5,
+    0.35
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "VIDEOJUEGOS",
+   "titulo": "GTA VI gana el premio a juego del año en The Game Awards",
+   "texto": "El juego de Rockstar, lanzado el 19 de noviembre, ganó el premio mayor de la gala de anoche en Los Ángeles, además de mejor dirección, mejor narrativa y mejor actuación.",
+   "importa": "Le ganó a 007 First Light y Resident Evil Requiem, entre otros. Los medios difieren en el total de premios, pero todos coinciden: fue la gran ganadora de la noche.",
+   "fuente": "NPR, Variety y GameSpot · 10 y 11 dic 2026",
+   "publicada": "2026-12-11 (gala del jueves 10 dic por la noche en Los Ángeles, ≈ 01:00–04:00 UTC del 11 dic)",
+   "img": "img/gta.jpg",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "pie": "The Game Awards (edición 2022)",
+   "credito": "Phillip Pessar · CC BY 4.0 · Wikimedia Commons",
+   "url_fuente": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/ ; https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+  },
+  {
+   "cat": "AUTOS Y MOVILIDAD",
+   "titulo": "Tesla lanza en Miami sus taxis sin volante ni pedales",
+   "texto": "Desde el jueves, cualquiera puede pedir por app un Cybercab, el taxi autónomo de dos asientos de Tesla, en Miami. Es la tercera ciudad, después de Austin y Dallas.",
+   "importa": "Es la primera vez que el Cybercab sale de Texas (en Miami ya operaban sus robotaxis Model Y) y compite de frente con Waymo. Tesla no ha informado cuántos autos tiene.",
+   "fuente": "CBS Miami y NBC 6 Miami · 10 dic 2026",
+   "publicada": "2026-12-10 (servicio desde las 11:00 ET = 16:00 UTC)",
+   "img": "img/cybercab.jpg",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "pie": "Tesla Cybercab en una carretera de California",
+   "credito": "Daniel Lu (User:dllu) · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/ ; https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "Nvidia ya no venderá sus equipos de IA a nubes regionales",
+   "texto": "Jensen Huang dijo ante el Comité de Inteligencia de la Cámara de EE. UU. que Nvidia seguirá siendo dueña de los equipos que entregue a estas nubes, con inspecciones físicas para saber dónde están.",
+   "importa": "Busca frenar el desvío de chips de IA a China. Sus chips Vera Rubin solo llegarán a esas nubes bajo este esquema. Nvidia no precisó qué empresas cuentan como «nube regional».",
+   "fuente": "Bloomberg, Forbes y The Register · 10 y 11 dic 2026",
+   "publicada": "2026-12-10 (testimonio del jueves 10 dic; Bloomberg y Forbes 10 dic, The Register 11 dic)",
+   "img": "img/nvidia.jpg",
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "pie": "Rack de servidores de IA de Nvidia (DGX GB200)",
+   "credito": "Pokiiri · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership ; https://www.forbes.com/sites/saradorn/2026/12/10/huang-will-tell-house-intel-committee-im-sorry-for-serious-mistakes/ ; https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "EE. UU. investiga ataques con IA a sitios de seguro de cesantía",
+   "texto": "El Departamento del Trabajo abrió una investigación penal por ataques que, según una fuente oficial citada por AP, afectaron a al menos 17 estados en seis días. Varios cerraron sus portales.",
+   "importa": "Hubo solicitudes a nombre de personas fallecidas y cambios de cuentas bancarias. Aún no se sabe quién está detrás ni qué IA se usó, y no todas las caídas están ligadas a un ataque.",
+   "fuente": "AP, vía CBS News, NBC News y CNBC · 10 dic 2026",
+   "publicada": "2026-12-10 (CNBC 2026/12/10; «aún no está claro» quién está detrás, al jueves por la mañana)",
+   "img": "img/cesantia.jpg",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "pie": "Depto. del Trabajo de EE. UU.",
+   "credito": "US Department of Labor · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html ; https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/ ; https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Australia prepara leyes de privacidad tras una ola de hackeos",
+   "texto": "Tras ataques a Woolworths, Australia Post, el banco NAB y ahora al Ministerio de Justicia, el primer ministro Anthony Albanese anunció leyes para reducir los datos que guardan las empresas.",
+   "importa": "En el ataque al ministerio se expusieron domicilios de unos 2.500 mediadores familiares, a quienes se pidió revisar su seguridad. Las leyes se presentarán el próximo año.",
+   "fuente": "ABC News (Australia) y SBS · 11 dic 2026",
+   "publicada": "2026-12-11 (conferencia del viernes 11 dic en Sídney; ABC y SBS 11 dic)",
+   "img": "img/albanese.jpg",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "pie": "Anthony Albanese, primer ministro de Australia",
+   "credito": "Number 10 · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054 ; https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0 ; https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Restos de un cohete chino iluminan el cielo de Galicia",
+   "texto": "El jueves cerca de las 23:00, vecinos de Vigo, Pontevedra y Santiago grabaron bolas de fuego y llamaron al 112. Era la etapa de un cohete Larga Marcha 2F que volvía a la atmósfera.",
+   "importa": "La Fuerza Aérea de Portugal y la red española de bólidos (SPMN) lo atribuyen a esa reentrada. Según Portugal, no se esperaba que cayeran restos en tierra.",
+   "fuente": "EFE/Europa Press, El Correo Gallego y Telecinco · 11 dic 2026",
+   "publicada": "2026-12-11 (hecho del 10 dic a las 22:55 hora peninsular = 21:55 UTC)",
+   "img": "img/cohete.jpg",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "pie": "Larga Marcha 2F, mismo modelo",
+   "credito": "ForrestXYC · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.infobae.com/espana/agencias/2026/12/11/la-reentrada-de-un-cohete-chino-en-la-atmosfera-ilumina-el-cielo-de-galicia/ ; https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-11/un-cohete-chino-provoca-alarma-en-galicia-al-desintegrarse-en-forma-de-bolas-de-fuego-7504220/ ; https://www.elcorreogallego.es/santiago/2026/12/11/reentrada-cohete-chino-galicia-portugal-137385155.html"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
