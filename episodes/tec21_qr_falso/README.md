@@ -55,3 +55,10 @@ Fuentes: FBI IC3, PSA I-011822-PSA (18 ene 2022) · Ciudad de Austin, vía Fox 7
 Animación propia de stheq.ia.
 
 #stheqia #ciberseguridad #codigoqr #estafas #tecnologia #seguridaddigital #qr
+
+## Publicación (Metricool, marca stheticIA)
+- Commit del video: `ff8850e7d93abfc91f4eaec53187c92ffbddf1b3`.
+- Instagram Reel: viernes 11-dic-2026, 10:00 (America/Santiago), post 463813938.
+- YouTube Short: viernes 11-dic-2026, 16:00 (America/Santiago), post 463814043. Título: «¿Quién pegó ese QR? La estafa del parquímetro 📱 #shorts».
+- Carrusel de noticias del día: 11:00, post 463833231 (`carruseles/2026-12-11_noticias/`).
+- Aviso: desde el 9-dic Metricool rechaza las publicaciones con «You have reached your Metricool account limit».
