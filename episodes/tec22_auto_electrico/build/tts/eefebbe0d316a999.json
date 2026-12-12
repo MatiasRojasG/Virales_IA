@@ -1,0 +1,36 @@
+{
+ "text": "No espera, no cambia: empuja parejo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "espera",
+   "start": 0.267375,
+   "end": 0.680416
+  },
+  {
+   "text": "no",
+   "start": 0.897833,
+   "end": 1.028249
+  },
+  {
+   "text": "cambia",
+   "start": 1.093458,
+   "end": 1.419541
+  },
+  {
+   "text": "empuja",
+   "start": 1.615208,
+   "end": 1.984791
+  },
+  {
+   "text": "parejo",
+   "start": 2.05,
+   "end": 2.397833
+  }
+ ]
+}

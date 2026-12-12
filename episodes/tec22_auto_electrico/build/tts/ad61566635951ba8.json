@@ -1,0 +1,46 @@
+{
+ "text": "Un auto eléctrico, sin un ruido, sale primero.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "auto",
+   "start": 0.213041,
+   "end": 0.452166
+  },
+  {
+   "text": "eléctrico",
+   "start": 0.463041,
+   "end": 0.919582
+  },
+  {
+   "text": "sin",
+   "start": 1.158708,
+   "end": 1.332624
+  },
+  {
+   "text": "un",
+   "start": 1.354333,
+   "end": 1.484749
+  },
+  {
+   "text": "ruido",
+   "start": 1.495666,
+   "end": 1.832624
+  },
+  {
+   "text": "sale",
+   "start": 2.05,
+   "end": 2.343458
+  },
+  {
+   "text": "primero",
+   "start": 2.419583,
+   "end": 2.767416
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "Apenas pasa la corriente, aparece la fuerza...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Apenas",
+   "start": 0.093458,
+   "end": 0.452166
+  },
+  {
+   "text": "pasa",
+   "start": 0.506541,
+   "end": 0.691332
+  },
+  {
+   "text": "la",
+   "start": 0.702166,
+   "end": 0.767374
+  },
+  {
+   "text": "corriente",
+   "start": 0.832625,
+   "end": 1.278291
+  },
+  {
+   "text": "aparece",
+   "start": 1.517375,
+   "end": 1.919541
+  },
+  {
+   "text": "la",
+   "start": 1.941291,
+   "end": 2.017374
+  },
+  {
+   "text": "fuerza",
+   "start": 2.039125,
+   "end": 2.408708
+  }
+ ]
+}

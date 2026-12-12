@@ -1,0 +1,41 @@
+{
+ "text": "Un motor a bencina empuja con explosiones.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.192958
+  },
+  {
+   "text": "motor",
+   "start": 0.225541,
+   "end": 0.486416
+  },
+  {
+   "text": "a",
+   "start": 0.486416,
+   "end": 0.540749
+  },
+  {
+   "text": "bencina",
+   "start": 0.5625,
+   "end": 0.910333
+  },
+  {
+   "text": "empuja",
+   "start": 0.953791,
+   "end": 1.279874
+  },
+  {
+   "text": "con",
+   "start": 1.33425,
+   "end": 1.432083
+  },
+  {
+   "text": "explosiones",
+   "start": 1.442916,
+   "end": 2.171166
+  }
+ ]
+}

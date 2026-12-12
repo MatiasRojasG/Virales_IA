@@ -1,0 +1,31 @@
+{
+ "text": "¿Entonces por qué salió primero?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.549999
+  },
+  {
+   "text": "por",
+   "start": 0.615208,
+   "end": 0.702166
+  },
+  {
+   "text": "qué",
+   "start": 0.767375,
+   "end": 0.832583
+  },
+  {
+   "text": "salió",
+   "start": 0.854333,
+   "end": 1.104333
+  },
+  {
+   "text": "primero",
+   "start": 1.169583,
+   "end": 1.528291
+  }
+ ]
+}

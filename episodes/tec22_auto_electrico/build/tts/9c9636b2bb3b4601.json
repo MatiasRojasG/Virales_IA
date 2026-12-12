@@ -1,0 +1,41 @@
+{
+ "text": "Empujó con todo desde el primer instante.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Empujó",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "con",
+   "start": 0.506541,
+   "end": 0.669582
+  },
+  {
+   "text": "todo",
+   "start": 0.713041,
+   "end": 0.919582
+  },
+  {
+   "text": "desde",
+   "start": 0.941291,
+   "end": 1.126082
+  },
+  {
+   "text": "el",
+   "start": 1.136958,
+   "end": 1.191291
+  },
+  {
+   "text": "primer",
+   "start": 1.256541,
+   "end": 1.495666
+  },
+  {
+   "text": "instante",
+   "start": 1.52825,
+   "end": 1.984791
+  }
+ ]
+}

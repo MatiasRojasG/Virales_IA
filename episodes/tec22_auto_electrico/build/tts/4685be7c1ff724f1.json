@@ -1,0 +1,21 @@
+{
+ "text": "Semáforo en verde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Semáforo",
+   "start": 0.093458,
+   "end": 0.615208
+  },
+  {
+   "text": "en",
+   "start": 0.647833,
+   "end": 0.713041
+  },
+  {
+   "text": "verde",
+   "start": 0.745666,
+   "end": 1.017416
+  }
+ ]
+}

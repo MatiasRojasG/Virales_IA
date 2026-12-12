@@ -1,0 +1,26 @@
+{
+ "text": "No era más fuerte.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.095125,
+   "end": 0.290791
+  },
+  {
+   "text": "era",
+   "start": 0.323375,
+   "end": 0.475541
+  },
+  {
+   "text": "más",
+   "start": 0.497291,
+   "end": 0.682082
+  },
+  {
+   "text": "fuerte",
+   "start": 0.714666,
+   "end": 1.051624
+  }
+ ]
+}

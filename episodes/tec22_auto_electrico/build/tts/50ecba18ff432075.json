@@ -1,0 +1,31 @@
+{
+ "text": "El eléctrico empuja con imanes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "eléctrico",
+   "start": 0.234791,
+   "end": 0.669582
+  },
+  {
+   "text": "empuja",
+   "start": 0.691291,
+   "end": 1.028249
+  },
+  {
+   "text": "con",
+   "start": 1.082625,
+   "end": 1.180458
+  },
+  {
+   "text": "imanes",
+   "start": 1.202166,
+   "end": 1.669541
+  }
+ ]
+}

@@ -405,7 +405,7 @@ def race_scene(P, t, a):
         ra = prog(t, t0 - 0.4, t0)
         for kind, cx, curve, tf in (("ev", 330, EVC, T_EV), ("ice", 750, ICC, T_IC)):
             done = rt >= tf
-            v = float(np.interp(min(rt, tf), curve[:, 0], curve[:, 1]))
+            v = 100.0 if done else float(np.interp(min(rt, tf), curve[:, 0], curve[:, 1]))
             tt = min(rt, tf)
             col = (L.RED if kind == "ev" else L.FG) if done else L.FG
             R = 130

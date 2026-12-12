@@ -1,0 +1,61 @@
+{
+ "text": "A más velocidad, la ventaja se achica: ahí manda la potencia.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "más",
+   "start": 0.191291,
+   "end": 0.376082
+  },
+  {
+   "text": "velocidad",
+   "start": 0.397833,
+   "end": 0.886958
+  },
+  {
+   "text": "la",
+   "start": 1.126083,
+   "end": 1.223916
+  },
+  {
+   "text": "ventaja",
+   "start": 1.245666,
+   "end": 1.615249
+  },
+  {
+   "text": "se",
+   "start": 1.636958,
+   "end": 1.702166
+  },
+  {
+   "text": "achica",
+   "start": 1.702166,
+   "end": 2.136957
+  },
+  {
+   "text": "ahí",
+   "start": 2.354333,
+   "end": 2.528249
+  },
+  {
+   "text": "manda",
+   "start": 2.560875,
+   "end": 2.8435
+  },
+  {
+   "text": "la",
+   "start": 2.854333,
+   "end": 2.919541
+  },
+  {
+   "text": "potencia",
+   "start": 2.973916,
+   "end": 3.397832
+  }
+ ]
+}

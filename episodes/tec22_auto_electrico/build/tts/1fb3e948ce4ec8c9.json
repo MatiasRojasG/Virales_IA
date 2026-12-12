@@ -1,0 +1,66 @@
+{
+ "text": "De cero a cien, el de bencina tardó siete coma seis segundos...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "De",
+   "start": 0.097875,
+   "end": 0.215791
+  },
+  {
+   "text": "cero",
+   "start": 0.239375,
+   "end": 0.463416
+  },
+  {
+   "text": "a",
+   "start": 0.463458,
+   "end": 0.522416
+  },
+  {
+   "text": "cien",
+   "start": 0.546,
+   "end": 0.829
+  },
+  {
+   "text": "el",
+   "start": 1.076666,
+   "end": 1.194582
+  },
+  {
+   "text": "de",
+   "start": 1.229958,
+   "end": 1.2771239
+  },
+  {
+   "text": "bencina",
+   "start": 1.288916,
+   "end": 1.701666
+  },
+  {
+   "text": "tardó",
+   "start": 1.784208,
+   "end": 2.043624
+  },
+  {
+   "text": "siete",
+   "start": 2.079,
+   "end": 2.385583
+  },
+  {
+   "text": "coma",
+   "start": 2.456375,
+   "end": 2.692208
+  },
+  {
+   "text": "seis",
+   "start": 2.704,
+   "end": 2.963416
+  },
+  {
+   "text": "segundos",
+   "start": 2.963458,
+   "end": 3.505916
+  }
+ ]
+}

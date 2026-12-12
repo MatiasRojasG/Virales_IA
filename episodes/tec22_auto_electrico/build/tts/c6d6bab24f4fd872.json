@@ -1,0 +1,41 @@
+{
+ "text": "Por eso le basta una sola marcha.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.397832
+  },
+  {
+   "text": "le",
+   "start": 0.419583,
+   "end": 0.495666
+  },
+  {
+   "text": "basta",
+   "start": 0.517375,
+   "end": 0.8
+  },
+  {
+   "text": "una",
+   "start": 0.843458,
+   "end": 1.006499
+  },
+  {
+   "text": "sola",
+   "start": 1.017375,
+   "end": 1.23475
+  },
+  {
+   "text": "marcha",
+   "start": 1.256541,
+   "end": 1.626124
+  }
+ ]
+}

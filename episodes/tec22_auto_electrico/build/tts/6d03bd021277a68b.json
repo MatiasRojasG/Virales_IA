@@ -1,0 +1,76 @@
+{
+ "text": "Hicimos la prueba con dos autos de la misma potencia y el mismo peso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hicimos",
+   "start": 0.097166,
+   "end": 0.498124
+  },
+  {
+   "text": "la",
+   "start": 0.509916,
+   "end": 0.580666
+  },
+  {
+   "text": "prueba",
+   "start": 0.663208,
+   "end": 0.910833
+  },
+  {
+   "text": "con",
+   "start": 0.981583,
+   "end": 1.087708
+  },
+  {
+   "text": "dos",
+   "start": 1.1585,
+   "end": 1.347166
+  },
+  {
+   "text": "autos",
+   "start": 1.347166,
+   "end": 1.641957
+  },
+  {
+   "text": "de",
+   "start": 1.653791,
+   "end": 1.724541
+  },
+  {
+   "text": "la",
+   "start": 1.748125,
+   "end": 1.830666
+  },
+  {
+   "text": "misma",
+   "start": 1.85425,
+   "end": 2.13725
+  },
+  {
+   "text": "potencia",
+   "start": 2.208,
+   "end": 2.667916
+  },
+  {
+   "text": "y",
+   "start": 2.715083,
+   "end": 2.785833
+  },
+  {
+   "text": "el",
+   "start": 2.797625,
+   "end": 2.915541
+  },
+  {
+   "text": "mismo",
+   "start": 2.939166,
+   "end": 3.222166
+  },
+  {
+   "text": "peso",
+   "start": 3.292916,
+   "end": 3.575916
+  }
+ ]
+}

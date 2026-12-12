@@ -1,0 +1,23 @@
+[hook] (  0.1s –   6.7s)
+Semáforo en verde. Un auto eléctrico, sin un ruido, sale primero. ¿Cómo, si ni siquiera ruge?
+
+[bencina] (  6.7s –  13.1s)
+Un motor a bencina empuja con explosiones. Detenido, casi no tiene fuerza: necesita tomar vueltas.
+
+[marchas] ( 13.1s –  18.1s)
+Y cuando llega arriba, tiene que cambiar de marcha... un instante en que nadie empuja.
+
+[imanes] ( 18.1s –  24.7s)
+El eléctrico empuja con imanes. Apenas pasa la corriente, aparece la fuerza... toda, desde cero.
+
+[curva] ( 24.7s –  29.7s)
+Por eso le basta una sola marcha. No espera, no cambia: empuja parejo.
+
+[carrera] ( 29.7s –  40.2s)
+Hicimos la prueba con dos autos de la misma potencia y el mismo peso. De cero a cien, el de bencina tardó siete coma seis segundos... el eléctrico, seis coma dos.
+
+[limite] ( 40.2s –  45.4s)
+¿Y en la carretera? A más velocidad, la ventaja se achica: ahí manda la potencia.
+
+[cierre] ( 45.4s –  51.4s)
+¿Entonces por qué salió primero? No era más fuerte. Empujó con todo desde el primer instante.

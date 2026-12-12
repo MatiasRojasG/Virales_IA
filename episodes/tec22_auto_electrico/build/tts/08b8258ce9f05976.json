@@ -1,0 +1,51 @@
+{
+ "text": "Y cuando llega arriba, tiene que cambiar de marcha...",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "cuando",
+   "start": 0.213041,
+   "end": 0.430416
+  },
+  {
+   "text": "llega",
+   "start": 0.484791,
+   "end": 0.691332
+  },
+  {
+   "text": "arriba",
+   "start": 0.734791,
+   "end": 1.060874
+  },
+  {
+   "text": "tiene",
+   "start": 1.376083,
+   "end": 1.560874
+  },
+  {
+   "text": "que",
+   "start": 1.615208,
+   "end": 1.680416
+  },
+  {
+   "text": "cambiar",
+   "start": 1.734791,
+   "end": 2.028249
+  },
+  {
+   "text": "de",
+   "start": 2.060875,
+   "end": 2.126083
+  },
+  {
+   "text": "marcha",
+   "start": 2.147833,
+   "end": 2.528249
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "Detenido, casi no tiene fuerza: necesita tomar vueltas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Detenido",
+   "start": 0.095125,
+   "end": 0.616875
+  },
+  {
+   "text": "casi",
+   "start": 0.910333,
+   "end": 1.149458
+  },
+  {
+   "text": "no",
+   "start": 1.182083,
+   "end": 1.290791
+  },
+  {
+   "text": "tiene",
+   "start": 1.366833,
+   "end": 1.551624
+  },
+  {
+   "text": "fuerza",
+   "start": 1.573375,
+   "end": 1.975541
+  },
+  {
+   "text": "necesita",
+   "start": 2.182083,
+   "end": 2.692958
+  },
+  {
+   "text": "tomar",
+   "start": 2.758166,
+   "end": 2.975541
+  },
+  {
+   "text": "vueltas",
+   "start": 3.008166,
+   "end": 3.486416
+  }
+ ]
+}

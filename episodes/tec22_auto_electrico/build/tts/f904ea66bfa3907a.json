@@ -1,0 +1,31 @@
+{
+ "text": "el eléctrico, seis coma dos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "el",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "eléctrico",
+   "start": 0.238666,
+   "end": 0.804707
+  },
+  {
+   "text": "seis",
+   "start": 1.040583,
+   "end": 1.335374
+  },
+  {
+   "text": "coma",
+   "start": 1.382541,
+   "end": 1.571207
+  },
+  {
+   "text": "dos",
+   "start": 1.606583,
+   "end": 1.913166
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "text": "¿Cómo, si ni siquiera ruge?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "si",
+   "start": 0.57175,
+   "end": 0.702166
+  },
+  {
+   "text": "ni",
+   "start": 0.723916,
+   "end": 0.810874
+  },
+  {
+   "text": "siquiera",
+   "start": 0.843458,
+   "end": 1.180416
+  },
+  {
+   "text": "ruge",
+   "start": 1.202166,
+   "end": 1.506499
+  }
+ ]
+}

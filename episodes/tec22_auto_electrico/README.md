@@ -52,3 +52,7 @@ Volkswagen UK, «Electric motors explained» · simulación propia de stheq.ia.
 Animación propia de stheq.ia.
 
 #stheqia #autoselectricos #electromovilidad #autos #tecnologia #motor #ciencia
+
+## Control de calidad
+1080×1920, 60 fps, H.264 + AAC 48 kHz, 52,05 s; −14,5 LUFS, pico −2,4 dBTP; subtítulos alineados por palabra desde
+la misma línea de tiempo de la voz. Hoja cada 3 s: `build/qc/hoja_3s.png`. Cifras en pantalla = `sim.json`.

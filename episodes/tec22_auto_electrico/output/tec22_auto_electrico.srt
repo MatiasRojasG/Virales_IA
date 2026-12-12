@@ -1,0 +1,154 @@
+1
+00:00:00,150 --> 00:00:01,464
+Semáforo en verde.
+
+2
+00:00:01,464 --> 00:00:02,529
+Un auto eléctrico,
+
+3
+00:00:02,529 --> 00:00:03,421
+sin un ruido,
+
+4
+00:00:03,421 --> 00:00:04,678
+sale primero.
+
+5
+00:00:04,678 --> 00:00:06,731
+¿Cómo, si ni
+siquiera ruge?
+
+6
+00:00:06,731 --> 00:00:07,590
+Un motor a bencina
+
+7
+00:00:07,590 --> 00:00:09,247
+empuja con explosiones.
+
+8
+00:00:09,247 --> 00:00:11,334
+Detenido, casi
+no tiene fuerza:
+
+9
+00:00:11,334 --> 00:00:13,178
+necesita tomar vueltas.
+
+10
+00:00:13,178 --> 00:00:14,461
+Y cuando llega arriba,
+
+11
+00:00:14,461 --> 00:00:16,003
+tiene que cambiar
+de marcha...
+
+12
+00:00:16,003 --> 00:00:16,829
+un instante en que
+
+13
+00:00:16,829 --> 00:00:18,132
+nadie empuja.
+
+14
+00:00:18,132 --> 00:00:20,148
+El eléctrico empuja
+con imanes.
+
+15
+00:00:20,148 --> 00:00:21,572
+Apenas pasa la corriente,
+
+16
+00:00:21,572 --> 00:00:22,954
+aparece la fuerza...
+
+17
+00:00:22,954 --> 00:00:24,686
+toda, desde cero.
+
+18
+00:00:24,776 --> 00:00:25,526
+Por eso le basta
+
+19
+00:00:25,526 --> 00:00:26,799
+una sola marcha.
+
+20
+00:00:26,799 --> 00:00:28,321
+No espera, no cambia:
+
+21
+00:00:28,321 --> 00:00:29,743
+empuja parejo.
+
+22
+00:00:29,743 --> 00:00:30,805
+Hicimos la prueba con
+
+23
+00:00:30,805 --> 00:00:31,500
+dos autos de la
+
+24
+00:00:31,500 --> 00:00:32,585
+misma potencia y el
+
+25
+00:00:32,585 --> 00:00:33,712
+mismo peso.
+
+26
+00:00:33,712 --> 00:00:34,691
+De cero a cien,
+
+27
+00:00:34,691 --> 00:00:35,693
+el de bencina tardó
+
+28
+00:00:35,693 --> 00:00:37,660
+siete coma seis
+segundos...
+
+29
+00:00:37,660 --> 00:00:40,176
+el eléctrico,
+seis coma dos.
+
+30
+00:00:40,266 --> 00:00:41,549
+¿Y en la carretera?
+
+31
+00:00:41,549 --> 00:00:42,582
+A más velocidad,
+
+32
+00:00:42,582 --> 00:00:43,810
+la ventaja se achica:
+
+33
+00:00:43,810 --> 00:00:45,494
+ahí manda la potencia.
+
+34
+00:00:45,494 --> 00:00:47,419
+¿Entonces por
+qué salió primero?
+
+35
+00:00:47,419 --> 00:00:48,815
+No era más fuerte.
+
+36
+00:00:48,815 --> 00:00:49,859
+Empujó con todo desde
+
+37
+00:00:49,859 --> 00:00:51,306
+el primer instante.

@@ -1,0 +1,36 @@
+{
+ "text": "un instante en que nadie empuja.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "un",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "instante",
+   "start": 0.213041,
+   "end": 0.680416
+  },
+  {
+   "text": "en",
+   "start": 0.691291,
+   "end": 0.821707
+  },
+  {
+   "text": "que",
+   "start": 0.82175,
+   "end": 0.886958
+  },
+  {
+   "text": "nadie",
+   "start": 0.919583,
+   "end": 1.158708
+  },
+  {
+   "text": "empuja",
+   "start": 1.191291,
+   "end": 1.582582
+  }
+ ]
+}
