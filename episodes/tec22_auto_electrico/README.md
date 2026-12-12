@@ -56,3 +56,9 @@ Animación propia de stheq.ia.
 ## Control de calidad
 1080×1920, 60 fps, H.264 + AAC 48 kHz, 52,05 s; −14,5 LUFS, pico −2,4 dBTP; subtítulos alineados por palabra desde
 la misma línea de tiempo de la voz. Hoja cada 3 s: `build/qc/hoja_3s.png`. Cifras en pantalla = `sim.json`.
+
+## Publicación (Metricool, marca stheticIA)
+- Commit del video: `16c7727fc0c5eb444428eb5ccbfb1f943f8a8621`.
+- Instagram Reel: sábado 12-dic-2026, 10:00 (America/Santiago), post 465106175.
+- YouTube Short: sábado 12-dic-2026, 16:00 (America/Santiago), post 465106230. Título: «¿Por qué un auto eléctrico sale tan rápido del semáforo? ⚡ #shorts».
+- Sin carrusel de noticias hoy (el último es del 11-dic; día por medio).
