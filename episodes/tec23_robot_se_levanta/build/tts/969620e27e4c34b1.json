@@ -1,0 +1,46 @@
+{
+ "text": "y lo va soltando a medida que aprende.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "lo",
+   "start": 0.180416,
+   "end": 0.267374
+  },
+  {
+   "text": "va",
+   "start": 0.289125,
+   "end": 0.397833
+  },
+  {
+   "text": "soltando",
+   "start": 0.408708,
+   "end": 0.821749
+  },
+  {
+   "text": "a",
+   "start": 0.82175,
+   "end": 0.865208
+  },
+  {
+   "text": "medida",
+   "start": 0.897833,
+   "end": 1.223916
+  },
+  {
+   "text": "que",
+   "start": 1.289125,
+   "end": 1.32175
+  },
+  {
+   "text": "aprende",
+   "start": 1.32175,
+   "end": 1.691333
+  }
+ ]
+}

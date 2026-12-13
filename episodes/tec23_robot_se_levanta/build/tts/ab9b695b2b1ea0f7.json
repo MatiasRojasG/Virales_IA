@@ -1,0 +1,66 @@
+{
+ "text": "Un equipo le dio una mano invisible que lo tira hacia arriba…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.182083
+  },
+  {
+   "text": "equipo",
+   "start": 0.192916,
+   "end": 0.508124
+  },
+  {
+   "text": "le",
+   "start": 0.529875,
+   "end": 0.595083
+  },
+  {
+   "text": "dio",
+   "start": 0.627708,
+   "end": 0.758124
+  },
+  {
+   "text": "una",
+   "start": 0.779875,
+   "end": 0.921166
+  },
+  {
+   "text": "mano",
+   "start": 0.942916,
+   "end": 1.116832
+  },
+  {
+   "text": "invisible",
+   "start": 1.149458,
+   "end": 1.573374
+  },
+  {
+   "text": "que",
+   "start": 1.638583,
+   "end": 1.692916
+  },
+  {
+   "text": "lo",
+   "start": 1.714666,
+   "end": 1.790749
+  },
+  {
+   "text": "tira",
+   "start": 1.866833,
+   "end": 2.051624
+  },
+  {
+   "text": "hacia",
+   "start": 2.08425,
+   "end": 2.258166
+  },
+  {
+   "text": "arriba",
+   "start": 2.29075,
+   "end": 2.627708
+  }
+ ]
+}

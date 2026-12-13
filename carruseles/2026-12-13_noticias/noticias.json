@@ -1,0 +1,131 @@
+{
+ "fecha": "13 DIC 2026",
+ "hora_publicacion": "2026-12-13 12:00 America/Santiago (15:00 UTC); ventana de noticias desde 2026-12-12 15:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/servidores.jpg",
+   "img/hbm.jpg",
+   "img/jet.jpg",
+   "img/doral.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "El Seguro Social de EE. UU. se desconecta de los estados atacados",
+   "texto": "Por la ola de ciberataques a los sistemas estatales de seguro de cesantía, la agencia cortó por ahora sus enlaces con ellos. Kansas, Maryland, Missouri y Texas siguen sin servicio.",
+   "importa": "Busca que ningún ataque llegue a sus datos. Puede frenar la verificación de nuevas solicitudes; los pagos en curso se verían menos afectados. No dio un plazo para reconectarse.",
+   "fuente": "AP (vía PBS y U.S. News) · 12 dic 2026",
+   "publicada": "2026-12-12 (sábado por la tarde hora de EE. UU., ≈ 20:00–01:00 UTC; AP vía PBS, U.S. News, HuffPost)",
+   "img": "img/servidores.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Servidores (imagen de referencia)",
+   "credito": "BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons",
+   "url_fuente": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "Samsung le acorta distancia a SK hynix en memorias para IA",
+   "texto": "Entre julio y septiembre, Samsung llegó al 35 % de los ingresos mundiales de memoria HBM, la que usan los chips de IA. SK hynix bajó a 44 % y Micron quedó en 21 %.",
+   "importa": "Hace un año la diferencia entre los dos primeros era de 33 puntos; ahora es de 9. Más competencia en esta pieza clave puede influir en precios y suministro.",
+   "fuente": "Counterpoint, vía The Korea Times · 13 dic 2026",
+   "publicada": "2026-12-13 06:56 UTC (Aju Press 15:56 KST; Korea Times y Seoul Economic Daily del 13 dic)",
+   "img": "img/hbm.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Chip con memorias HBM",
+   "credito": "C. Spille/pcgameshardware.de · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Vance pide a grandes empresas compartir lo que ganen con la IA",
+   "texto": "En Miami, el vicepresidente de EE. UU. pidió a los jefes de las mayores empresas del país dar acciones y mejores sueldos a sus trabajadores a medida que la IA sube la productividad.",
+   "importa": "Según su discurso preparado, advirtió que si la productividad crece sin que suban los sueldos habrá «una revolución». Rechazó la renta básica universal.",
+   "fuente": "Axios · 12 dic 2026",
+   "publicada": "2026-12-12 (exclusiva de Axios del sábado; copia en Yahoo ≈ 17:56 UTC; discurso ante la Business Roundtable)",
+   "img": "img/vance.jpg",
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "pie": "JD Vance (retrato oficial)",
+   "credito": "Daniel Torok · Dominio público · Wikimedia Commons",
+   "url_fuente": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "La agencia nuclear británica contiene un ciberataque",
+   "texto": "La Autoridad de Energía Atómica del Reino Unido, que investiga la fusión nuclear, dijo que el incidente está contenido y que vuelve por etapas a la normalidad. Había apagado parte de sus servicios de Microsoft.",
+   "importa": "Asegura que todas sus instalaciones siguen seguras. No ha dicho quién está detrás ni si se robaron datos; la agencia nacional de ciberseguridad la está apoyando.",
+   "fuente": "PA (vía ITV) y Al Jazeera · 12 dic 2026",
+   "publicada": "2026-12-12 (actualización del sábado por la tarde, hora del Reino Unido; Yahoo UK/PA 18:59 UTC)",
+   "img": "img/jet.jpg",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "pie": "Reactor de fusión JET, Reino Unido",
+   "credito": "Kevan from London, England · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "La IA encabeza los temas de innovación del G20 en Miami",
+   "texto": "Los líderes del G20 se reúnen este lunes 14 y martes 15 en Doral, Miami. EE. UU. ordenó la agenda en crecimiento, energía e innovación, con la inteligencia artificial como primer punto de innovación.",
+   "importa": "La IA está en la agenda del G20 desde 2018; ahora las mayores economías discuten cómo aprovecharla y qué reglas ponerle. Los acuerdos se conocerán al cierre.",
+   "fuente": "Al Jazeera y EFE · 12 y 13 dic 2026",
+   "publicada": "2026-12-13 (Al Jazeera) y 2026-12-12 (EFE Washington)",
+   "img": "img/doral.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Trump National Doral, Miami",
+   "credito": "Albert Boneta · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}

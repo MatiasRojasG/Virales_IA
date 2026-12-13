@@ -1,0 +1,41 @@
+{
+ "text": "Espalda, codos, manos: todo toca el suelo…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Espalda",
+   "start": 0.093458,
+   "end": 0.604333
+  },
+  {
+   "text": "codos",
+   "start": 0.832625,
+   "end": 1.158708
+  },
+  {
+   "text": "manos",
+   "start": 1.386958,
+   "end": 1.821749
+  },
+  {
+   "text": "todo",
+   "start": 2.104333,
+   "end": 2.299999
+  },
+  {
+   "text": "toca",
+   "start": 2.386958,
+   "end": 2.549999
+  },
+  {
+   "text": "el",
+   "start": 2.57175,
+   "end": 2.636958
+  },
+  {
+   "text": "suelo",
+   "start": 2.669583,
+   "end": 2.963041
+  }
+ ]
+}

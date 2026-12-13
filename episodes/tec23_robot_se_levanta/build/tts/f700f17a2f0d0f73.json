@@ -1,0 +1,36 @@
+{
+ "text": "Al principio, casi nunca lo logra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Al",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "principio",
+   "start": 0.267375,
+   "end": 0.767375
+  },
+  {
+   "text": "casi",
+   "start": 1.07175,
+   "end": 1.310875
+  },
+  {
+   "text": "nunca",
+   "start": 1.332625,
+   "end": 1.604375
+  },
+  {
+   "text": "lo",
+   "start": 1.626083,
+   "end": 1.702166
+  },
+  {
+   "text": "logra",
+   "start": 1.723916,
+   "end": 2.017374
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "se cae, lo intenta… y cada avance se premia.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "se",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "cae",
+   "start": 0.32175,
+   "end": 0.539125
+  },
+  {
+   "text": "lo",
+   "start": 0.8,
+   "end": 0.876083
+  },
+  {
+   "text": "intenta",
+   "start": 0.908708,
+   "end": 1.354374
+  },
+  {
+   "text": "y",
+   "start": 1.593458,
+   "end": 1.658666
+  },
+  {
+   "text": "cada",
+   "start": 1.734791,
+   "end": 1.930457
+  },
+  {
+   "text": "avance",
+   "start": 1.973916,
+   "end": 2.299999
+  },
+  {
+   "text": "se",
+   "start": 2.32175,
+   "end": 2.419583
+  },
+  {
+   "text": "premia",
+   "start": 2.495666,
+   "end": 2.799999
+  }
+ ]
+}

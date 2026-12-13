@@ -1,0 +1,26 @@
+[hook] (  0.1s –   5.4s)
+Un robot humanoide se cae de espaldas. Nadie lo ayuda. ¿Cómo se levanta solo?
+
+[cuerpo] (  5.4s –  11.1s)
+Espalda, codos, manos: todo toca el suelo… y cada roce empuja hacia otro lado.
+
+[receta] ( 11.1s –  15.7s)
+Una receta fija, paso a paso… falla apenas cae un poco distinto.
+
+[simula] ( 15.7s –  21.9s)
+Por eso aprende a prueba y error, en una simulación: se cae, lo intenta… y cada avance se premia.
+
+[mano] ( 21.9s –  29.5s)
+Al principio, casi nunca lo logra. Un equipo le dio una mano invisible que lo tira hacia arriba… y lo va soltando a medida que aprende.
+
+[etapas] ( 29.5s –  37.6s)
+Otro equipo, en dos pasos. Primero, cualquier forma de pararse, aunque sea brusca. Después, repetirla más lento y suave.
+
+[dato] ( 37.6s –  44.9s)
+Con un robot real, se levantó en 78 de cada 100 intentos. El control de fábrica, en 42.
+
+[importa] ( 44.9s –  52.4s)
+¿Por qué importa? Un robot que trabaje con nosotros, tarde o temprano, se va a caer. Lo clave es que no se quede en el suelo.
+
+[cierre] ( 52.4s –  59.0s)
+¿Cómo se levanta solo? Porque antes se cayó muchísimas veces… donde no duele: en una simulación.

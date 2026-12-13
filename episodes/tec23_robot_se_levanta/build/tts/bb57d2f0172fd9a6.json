@@ -1,0 +1,21 @@
+{
+ "text": "¿Por qué importa?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "qué",
+   "start": 0.27825,
+   "end": 0.343458
+  },
+  {
+   "text": "importa",
+   "start": 0.376083,
+   "end": 0.843458
+  }
+ ]
+}

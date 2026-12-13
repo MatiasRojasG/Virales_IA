@@ -1,0 +1,21 @@
+{
+ "text": "Nadie lo ayuda.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Nadie",
+   "start": 0.093458,
+   "end": 0.408666
+  },
+  {
+   "text": "lo",
+   "start": 0.430416,
+   "end": 0.484749
+  },
+  {
+   "text": "ayuda",
+   "start": 0.484791,
+   "end": 0.876082
+  }
+ ]
+}

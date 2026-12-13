@@ -1,0 +1,41 @@
+{
+ "text": "y cada roce empuja hacia otro lado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "cada",
+   "start": 0.234791,
+   "end": 0.441332
+  },
+  {
+   "text": "roce",
+   "start": 0.473916,
+   "end": 0.702166
+  },
+  {
+   "text": "empuja",
+   "start": 0.723916,
+   "end": 1.115207
+  },
+  {
+   "text": "hacia",
+   "start": 1.147833,
+   "end": 1.376083
+  },
+  {
+   "text": "otro",
+   "start": 1.419583,
+   "end": 1.626124
+  },
+  {
+   "text": "lado",
+   "start": 1.647833,
+   "end": 1.908708
+  }
+ ]
+}

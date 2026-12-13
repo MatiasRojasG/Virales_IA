@@ -1,0 +1,41 @@
+{
+ "text": "Para ti es fácil. Para él, no.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "ti",
+   "start": 0.343458,
+   "end": 0.419541
+  },
+  {
+   "text": "es",
+   "start": 0.441291,
+   "end": 0.549999
+  },
+  {
+   "text": "fácil",
+   "start": 0.57175,
+   "end": 0.908708
+  },
+  {
+   "text": "Para",
+   "start": 1.663041,
+   "end": 1.847832
+  },
+  {
+   "text": "él",
+   "start": 1.913041,
+   "end": 2.097832
+  },
+  {
+   "text": "no.",
+   "start": 2.315208,
+   "end": 2.532583
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "text": "¿Cómo se levanta solo?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "se",
+   "start": 0.332625,
+   "end": 0.430458
+  },
+  {
+   "text": "levanta",
+   "start": 0.452166,
+   "end": 0.799999
+  },
+  {
+   "text": "solo",
+   "start": 0.810875,
+   "end": 1.082625
+  }
+ ]
+}

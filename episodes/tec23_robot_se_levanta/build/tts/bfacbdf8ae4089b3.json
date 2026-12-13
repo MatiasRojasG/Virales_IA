@@ -1,0 +1,56 @@
+{
+ "text": "Por eso aprende a prueba y error, en una simulación:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.223916,
+   "end": 0.386957
+  },
+  {
+   "text": "aprende",
+   "start": 0.386958,
+   "end": 0.680416
+  },
+  {
+   "text": "a",
+   "start": 0.680416,
+   "end": 0.734749
+  },
+  {
+   "text": "prueba",
+   "start": 0.810875,
+   "end": 1.039125
+  },
+  {
+   "text": "y",
+   "start": 1.07175,
+   "end": 1.126083
+  },
+  {
+   "text": "error",
+   "start": 1.147833,
+   "end": 1.408708
+  },
+  {
+   "text": "en",
+   "start": 1.691291,
+   "end": 1.789124
+  },
+  {
+   "text": "una",
+   "start": 1.82175,
+   "end": 1.963041
+  },
+  {
+   "text": "simulación",
+   "start": 1.984791,
+   "end": 2.549999
+  }
+ ]
+}

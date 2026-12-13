@@ -1,0 +1,36 @@
+{
+ "text": "Después, repetirla más lento y suave.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Después",
+   "start": 0.095125,
+   "end": 0.5625
+  },
+  {
+   "text": "repetirla",
+   "start": 0.823375,
+   "end": 1.29075
+  },
+  {
+   "text": "más",
+   "start": 1.3125,
+   "end": 1.529875
+  },
+  {
+   "text": "lento",
+   "start": 1.551625,
+   "end": 1.8125
+  },
+  {
+   "text": "y",
+   "start": 1.855958,
+   "end": 1.866833
+  },
+  {
+   "text": "suave",
+   "start": 1.910333,
+   "end": 2.236416
+  }
+ ]
+}

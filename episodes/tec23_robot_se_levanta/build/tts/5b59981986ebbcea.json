@@ -1,0 +1,56 @@
+{
+ "text": "Lo clave es que no se quede en el suelo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.095125,
+   "end": 0.192958
+  },
+  {
+   "text": "clave",
+   "start": 0.258166,
+   "end": 0.497291
+  },
+  {
+   "text": "es",
+   "start": 0.551625,
+   "end": 0.649458
+  },
+  {
+   "text": "que",
+   "start": 0.692916,
+   "end": 0.758124
+  },
+  {
+   "text": "no",
+   "start": 0.779875,
+   "end": 0.899458
+  },
+  {
+   "text": "se",
+   "start": 0.921208,
+   "end": 1.019041
+  },
+  {
+   "text": "quede",
+   "start": 1.08425,
+   "end": 1.247291
+  },
+  {
+   "text": "en",
+   "start": 1.3125,
+   "end": 1.345125
+  },
+  {
+   "text": "el",
+   "start": 1.366833,
+   "end": 1.464666
+  },
+  {
+   "text": "suelo",
+   "start": 1.486416,
+   "end": 1.769041
+  }
+ ]
+}

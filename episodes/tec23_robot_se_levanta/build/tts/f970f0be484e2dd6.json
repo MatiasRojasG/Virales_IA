@@ -1,0 +1,36 @@
+{
+ "text": "Porque antes se cayó muchísimas veces…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "antes",
+   "start": 0.354333,
+   "end": 0.604333
+  },
+  {
+   "text": "se",
+   "start": 0.604333,
+   "end": 0.691291
+  },
+  {
+   "text": "cayó",
+   "start": 0.745666,
+   "end": 0.952207
+  },
+  {
+   "text": "muchísimas",
+   "start": 0.984791,
+   "end": 1.506541
+  },
+  {
+   "text": "veces",
+   "start": 1.52825,
+   "end": 1.908666
+  }
+ ]
+}

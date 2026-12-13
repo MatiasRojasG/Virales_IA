@@ -1,0 +1,36 @@
+{
+ "text": "falla apenas cae un poco distinto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "falla",
+   "start": 0.093458,
+   "end": 0.376083
+  },
+  {
+   "text": "apenas",
+   "start": 0.430416,
+   "end": 0.778249
+  },
+  {
+   "text": "cae",
+   "start": 0.82175,
+   "end": 0.984791
+  },
+  {
+   "text": "un",
+   "start": 1.02825,
+   "end": 1.191291
+  },
+  {
+   "text": "poco",
+   "start": 1.202166,
+   "end": 1.386957
+  },
+  {
+   "text": "distinto",
+   "start": 1.419583,
+   "end": 1.876124
+  }
+ ]
+}

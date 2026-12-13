@@ -1,0 +1,41 @@
+{
+ "text": "Un robot humanoide se cae de espaldas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.214708
+  },
+  {
+   "text": "robot",
+   "start": 0.225541,
+   "end": 0.508166
+  },
+  {
+   "text": "humanoide",
+   "start": 0.529875,
+   "end": 0.975541
+  },
+  {
+   "text": "se",
+   "start": 0.997291,
+   "end": 1.105999
+  },
+  {
+   "text": "cae",
+   "start": 1.192916,
+   "end": 1.377707
+  },
+  {
+   "text": "de",
+   "start": 1.410333,
+   "end": 1.453791
+  },
+  {
+   "text": "espaldas",
+   "start": 1.497291,
+   "end": 2.029916
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "donde no duele: en una simulación.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "donde",
+   "start": 0.093458,
+   "end": 0.376083
+  },
+  {
+   "text": "no",
+   "start": 0.408708,
+   "end": 0.517416
+  },
+  {
+   "text": "duele",
+   "start": 0.539125,
+   "end": 0.854333
+  },
+  {
+   "text": "en",
+   "start": 1.104333,
+   "end": 1.202166
+  },
+  {
+   "text": "una",
+   "start": 1.223916,
+   "end": 1.386957
+  },
+  {
+   "text": "simulación",
+   "start": 1.408708,
+   "end": 1.973916
+  }
+ ]
+}

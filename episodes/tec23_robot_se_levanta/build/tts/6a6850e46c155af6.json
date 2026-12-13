@@ -1,0 +1,36 @@
+{
+ "text": "El control de fábrica, en 42.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.097166,
+   "end": 0.226874
+  },
+  {
+   "text": "control",
+   "start": 0.285833,
+   "end": 0.627833
+  },
+  {
+   "text": "de",
+   "start": 0.663208,
+   "end": 0.7103739
+  },
+  {
+   "text": "fábrica",
+   "start": 0.733958,
+   "end": 1.193874
+  },
+  {
+   "text": "en",
+   "start": 1.4415,
+   "end": 1.606583
+  },
+  {
+   "text": "42",
+   "start": 1.618416,
+   "end": 2.349499
+  }
+ ]
+}

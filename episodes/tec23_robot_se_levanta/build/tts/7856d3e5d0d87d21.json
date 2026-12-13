@@ -1,0 +1,36 @@
+{
+ "text": "Una receta fija, paso a paso…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "receta",
+   "start": 0.289125,
+   "end": 0.626083
+  },
+  {
+   "text": "fija",
+   "start": 0.647833,
+   "end": 0.984791
+  },
+  {
+   "text": "paso",
+   "start": 1.223916,
+   "end": 1.430416
+  },
+  {
+   "text": "a",
+   "start": 1.430416,
+   "end": 1.463041
+  },
+  {
+   "text": "paso",
+   "start": 1.539125,
+   "end": 1.8
+  }
+ ]
+}

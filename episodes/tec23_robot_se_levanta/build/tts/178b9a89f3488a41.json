@@ -1,0 +1,61 @@
+{
+ "text": "Con un robot real, se levantó en 78 de cada 100 intentos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "un",
+   "start": 0.250458,
+   "end": 0.380166
+  },
+  {
+   "text": "robot",
+   "start": 0.392,
+   "end": 0.675
+  },
+  {
+   "text": "real",
+   "start": 0.698583,
+   "end": 1.005166
+  },
+  {
+   "text": "se",
+   "start": 1.252833,
+   "end": 1.382541
+  },
+  {
+   "text": "levantó",
+   "start": 1.406125,
+   "end": 1.795291
+  },
+  {
+   "text": "en",
+   "start": 1.818875,
+   "end": 1.901416
+  },
+  {
+   "text": "78",
+   "start": 1.913208,
+   "end": 2.632541
+  },
+  {
+   "text": "de",
+   "start": 2.667916,
+   "end": 2.750457
+  },
+  {
+   "text": "cada",
+   "start": 2.833,
+   "end": 3.04525
+  },
+  {
+   "text": "100 intentos",
+   "start": 3.068875,
+   "end": 3.882541
+  }
+ ]
+}

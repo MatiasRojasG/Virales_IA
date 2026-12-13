@@ -1,0 +1,71 @@
+{
+ "text": "Un robot que trabaje con nosotros, tarde o temprano, se va a caer.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "robot",
+   "start": 0.223916,
+   "end": 0.484791
+  },
+  {
+   "text": "que",
+   "start": 0.55,
+   "end": 0.604333
+  },
+  {
+   "text": "trabaje",
+   "start": 0.658708,
+   "end": 0.963041
+  },
+  {
+   "text": "con",
+   "start": 1.017375,
+   "end": 1.104333
+  },
+  {
+   "text": "nosotros",
+   "start": 1.104333,
+   "end": 1.604333
+  },
+  {
+   "text": "tarde",
+   "start": 1.876083,
+   "end": 2.126083
+  },
+  {
+   "text": "o",
+   "start": 2.169583,
+   "end": 2.202208
+  },
+  {
+   "text": "temprano",
+   "start": 2.267375,
+   "end": 2.702166
+  },
+  {
+   "text": "se",
+   "start": 2.930416,
+   "end": 3.071707
+  },
+  {
+   "text": "va",
+   "start": 3.104333,
+   "end": 3.234749
+  },
+  {
+   "text": "a",
+   "start": 3.256541,
+   "end": 3.267416
+  },
+  {
+   "text": "caer",
+   "start": 3.343458,
+   "end": 3.636916
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+1
+00:00:00,150 --> 00:00:01,248
+Un robot humanoide se
+
+2
+00:00:01,248 --> 00:00:02,575
+cae de espaldas.
+
+3
+00:00:02,575 --> 00:00:03,797
+Nadie lo ayuda.
+
+4
+00:00:03,797 --> 00:00:05,477
+¿Cómo se levanta solo?
+
+5
+00:00:05,477 --> 00:00:07,487
+Espalda, codos, manos:
+
+6
+00:00:07,487 --> 00:00:08,736
+todo toca el suelo…
+
+7
+00:00:08,736 --> 00:00:09,791
+y cada roce empuja
+
+8
+00:00:09,791 --> 00:00:11,141
+hacia otro lado.
+
+9
+00:00:11,141 --> 00:00:12,272
+Una receta fija,
+
+10
+00:00:12,272 --> 00:00:13,575
+paso a paso… falla
+
+11
+00:00:13,575 --> 00:00:15,711
+apenas cae un
+poco distinto.
+
+12
+00:00:15,711 --> 00:00:16,428
+Por eso aprende a
+
+13
+00:00:16,428 --> 00:00:17,308
+prueba y error,
+
+14
+00:00:17,308 --> 00:00:18,557
+en una simulación:
+
+15
+00:00:18,557 --> 00:00:20,057
+se cae, lo intenta…
+
+16
+00:00:20,057 --> 00:00:21,904
+y cada avance se premia.
+
+17
+00:00:21,904 --> 00:00:23,436
+Al principio, casi nunca
+
+18
+00:00:23,436 --> 00:00:24,268
+lo logra.
+
+19
+00:00:24,268 --> 00:00:24,952
+Un equipo le dio
+
+20
+00:00:24,952 --> 00:00:25,887
+una mano invisible que
+
+21
+00:00:25,887 --> 00:00:27,240
+lo tira hacia arriba…
+
+22
+00:00:27,240 --> 00:00:27,968
+y lo va soltando
+
+23
+00:00:27,968 --> 00:00:29,528
+a medida que aprende.
+
+24
+00:00:29,528 --> 00:00:31,472
+Otro equipo,
+en dos pasos.
+
+25
+00:00:31,472 --> 00:00:33,494
+Primero, cualquier
+forma de pararse,
+
+26
+00:00:33,494 --> 00:00:34,832
+aunque sea brusca.
+
+27
+00:00:34,832 --> 00:00:36,593
+Después, repetirla
+más lento
+
+28
+00:00:36,593 --> 00:00:37,613
+y suave.
+
+29
+00:00:37,613 --> 00:00:38,769
+Con un robot real,
+
+30
+00:00:38,769 --> 00:00:40,184
+se levantó en 78
+
+31
+00:00:40,184 --> 00:00:41,939
+de cada 100 intentos.
+
+32
+00:00:41,939 --> 00:00:43,283
+El control de fábrica,
+
+33
+00:00:43,283 --> 00:00:44,891
+en 42.
+
+34
+00:00:44,981 --> 00:00:46,171
+¿Por qué importa?
+
+35
+00:00:46,171 --> 00:00:47,095
+Un robot que trabaje
+
+36
+00:00:47,095 --> 00:00:49,008
+con nosotros,
+tarde o temprano,
+
+37
+00:00:49,008 --> 00:00:50,154
+se va a caer.
+
+38
+00:00:50,154 --> 00:00:50,839
+Lo clave es que
+
+39
+00:00:50,839 --> 00:00:51,426
+no se quede en
+
+40
+00:00:51,426 --> 00:00:52,468
+el suelo.
+
+41
+00:00:52,468 --> 00:00:53,948
+¿Cómo se levanta solo?
+
+42
+00:00:53,948 --> 00:00:54,839
+Porque antes se cayó
+
+43
+00:00:54,839 --> 00:00:57,214
+muchísimas veces…
+donde no duele:
+
+44
+00:00:57,214 --> 00:00:58,683
+en una simulación.

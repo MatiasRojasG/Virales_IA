@@ -1,0 +1,41 @@
+{
+ "text": "Otro equipo lo hizo en dos pasos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Otro",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "equipo",
+   "start": 0.310875,
+   "end": 0.615208
+  },
+  {
+   "text": "lo",
+   "start": 0.647833,
+   "end": 0.723916
+  },
+  {
+   "text": "hizo",
+   "start": 0.77825,
+   "end": 0.984791
+  },
+  {
+   "text": "en",
+   "start": 1.006541,
+   "end": 1.071749
+  },
+  {
+   "text": "dos",
+   "start": 1.115208,
+   "end": 1.256499
+  },
+  {
+   "text": "pasos",
+   "start": 1.310875,
+   "end": 1.702166
+  }
+ ]
+}
