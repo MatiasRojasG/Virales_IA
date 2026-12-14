@@ -1,0 +1,46 @@
+{
+ "text": "que anota con qué se hizo la imagen.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "que",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "anota",
+   "start": 0.180416,
+   "end": 0.495624
+  },
+  {
+   "text": "con",
+   "start": 0.55,
+   "end": 0.713041
+  },
+  {
+   "text": "qué",
+   "start": 0.723916,
+   "end": 0.789124
+  },
+  {
+   "text": "se",
+   "start": 0.810875,
+   "end": 0.908708
+  },
+  {
+   "text": "hizo",
+   "start": 0.963041,
+   "end": 1.147832
+  },
+  {
+   "text": "la",
+   "start": 1.169583,
+   "end": 1.213041
+  },
+  {
+   "text": "imagen",
+   "start": 1.256541,
+   "end": 1.647832
+  }
+ ]
+}

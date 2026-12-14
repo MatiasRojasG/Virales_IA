@@ -1,0 +1,41 @@
+{
+ "text": "Si los ojos no alcanzan… ¿dónde buscar?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "los",
+   "start": 0.27825,
+   "end": 0.452166
+  },
+  {
+   "text": "ojos",
+   "start": 0.452166,
+   "end": 0.713041
+  },
+  {
+   "text": "no",
+   "start": 0.745666,
+   "end": 0.854374
+  },
+  {
+   "text": "alcanzan",
+   "start": 0.865208,
+   "end": 1.408666
+  },
+  {
+   "text": "dónde",
+   "start": 1.658708,
+   "end": 1.843499
+  },
+  {
+   "text": "buscar",
+   "start": 1.865208,
+   "end": 2.245624
+  }
+ ]
+}

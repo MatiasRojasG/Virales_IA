@@ -1,0 +1,46 @@
+{
+ "text": "La de Google, SynthID, resiste filtros y compresión.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "de",
+   "start": 0.234791,
+   "end": 0.310874
+  },
+  {
+   "text": "Google",
+   "start": 0.343458,
+   "end": 0.680416
+  },
+  {
+   "text": "SynthID",
+   "start": 0.930416,
+   "end": 2.397791
+  },
+  {
+   "text": "resiste",
+   "start": 2.647833,
+   "end": 3.028249
+  },
+  {
+   "text": "filtros",
+   "start": 3.060875,
+   "end": 3.463041
+  },
+  {
+   "text": "y",
+   "start": 3.484791,
+   "end": 3.495666
+  },
+  {
+   "text": "compresión",
+   "start": 3.55,
+   "end": 4.02825
+  }
+ ]
+}

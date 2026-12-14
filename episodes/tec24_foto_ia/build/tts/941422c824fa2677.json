@@ -1,0 +1,31 @@
+{
+ "text": "Antes, la IA se delataba:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Antes",
+   "start": 0.093458,
+   "end": 0.506499
+  },
+  {
+   "text": "la",
+   "start": 0.745666,
+   "end": 0.876082
+  },
+  {
+   "text": "IA",
+   "start": 0.908708,
+   "end": 1.093499
+  },
+  {
+   "text": "se",
+   "start": 1.115208,
+   "end": 1.213041
+  },
+  {
+   "text": "delataba",
+   "start": 1.223916,
+   "end": 1.723916
+  }
+ ]
+}

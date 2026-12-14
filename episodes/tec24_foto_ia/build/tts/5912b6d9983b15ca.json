@@ -1,0 +1,51 @@
+{
+ "text": "Que no encuentres nada no prueba que sea real.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Que",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "no",
+   "start": 0.223916,
+   "end": 0.321749
+  },
+  {
+   "text": "encuentres",
+   "start": 0.332625,
+   "end": 0.810875
+  },
+  {
+   "text": "nada",
+   "start": 0.832625,
+   "end": 1.07175
+  },
+  {
+   "text": "no",
+   "start": 1.104333,
+   "end": 1.213041
+  },
+  {
+   "text": "prueba",
+   "start": 1.289125,
+   "end": 1.517375
+  },
+  {
+   "text": "que",
+   "start": 1.582625,
+   "end": 1.647833
+  },
+  {
+   "text": "sea",
+   "start": 1.669583,
+   "end": 1.897833
+  },
+  {
+   "text": "real",
+   "start": 1.919583,
+   "end": 2.191333
+  }
+ ]
+}

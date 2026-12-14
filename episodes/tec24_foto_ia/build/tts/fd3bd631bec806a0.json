@@ -1,0 +1,51 @@
+{
+ "text": "Una de estas dos fotos la hizo una IA.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.095125,
+   "end": 0.279916
+  },
+  {
+   "text": "de",
+   "start": 0.301625,
+   "end": 0.366833
+  },
+  {
+   "text": "estas",
+   "start": 0.388583,
+   "end": 0.649458
+  },
+  {
+   "text": "dos",
+   "start": 0.692916,
+   "end": 0.855957
+  },
+  {
+   "text": "fotos",
+   "start": 0.877708,
+   "end": 1.182041
+  },
+  {
+   "text": "la",
+   "start": 1.203791,
+   "end": 1.279874
+  },
+  {
+   "text": "hizo",
+   "start": 1.33425,
+   "end": 1.551625
+  },
+  {
+   "text": "una",
+   "start": 1.58425,
+   "end": 1.747291
+  },
+  {
+   "text": "IA",
+   "start": 1.79075,
+   "end": 1.986416
+  }
+ ]
+}

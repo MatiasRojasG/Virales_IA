@@ -1,0 +1,26 @@
+{
+ "text": "En la propia foto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "la",
+   "start": 0.202166,
+   "end": 0.267374
+  },
+  {
+   "text": "propia",
+   "start": 0.343458,
+   "end": 0.582583
+  },
+  {
+   "text": "foto",
+   "start": 0.604333,
+   "end": 0.908666
+  }
+ ]
+}

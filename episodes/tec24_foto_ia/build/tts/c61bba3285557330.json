@@ -1,0 +1,51 @@
+{
+ "text": "Otra pista viaja dentro del archivo: un sello firmado,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Otra",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "pista",
+   "start": 0.386958,
+   "end": 0.615208
+  },
+  {
+   "text": "viaja",
+   "start": 0.647833,
+   "end": 0.930458
+  },
+  {
+   "text": "dentro",
+   "start": 0.952166,
+   "end": 1.213041
+  },
+  {
+   "text": "del",
+   "start": 1.234791,
+   "end": 1.332624
+  },
+  {
+   "text": "archivo",
+   "start": 1.343458,
+   "end": 1.799999
+  },
+  {
+   "text": "un",
+   "start": 1.984791,
+   "end": 2.115207
+  },
+  {
+   "text": "sello",
+   "start": 2.147833,
+   "end": 2.386958
+  },
+  {
+   "text": "firmado",
+   "start": 2.408708,
+   "end": 2.843499
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "pero la foto puede llevar la respuesta escondida.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "pero",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "la",
+   "start": 0.256541,
+   "end": 0.343499
+  },
+  {
+   "text": "foto",
+   "start": 0.365208,
+   "end": 0.593458
+  },
+  {
+   "text": "puede",
+   "start": 0.680416,
+   "end": 0.854332
+  },
+  {
+   "text": "llevar",
+   "start": 0.908708,
+   "end": 1.158708
+  },
+  {
+   "text": "la",
+   "start": 1.169583,
+   "end": 1.245666
+  },
+  {
+   "text": "respuesta",
+   "start": 1.256541,
+   "end": 1.647832
+  },
+  {
+   "text": "escondida",
+   "start": 1.658708,
+   "end": 2.158708
+  }
+ ]
+}

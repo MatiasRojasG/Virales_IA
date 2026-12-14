@@ -1,0 +1,41 @@
+{
+ "text": "Muchas veces, tus ojos no lo saben…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Muchas",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "veces",
+   "start": 0.419583,
+   "end": 0.767416
+  },
+  {
+   "text": "tus",
+   "start": 1.017375,
+   "end": 1.180416
+  },
+  {
+   "text": "ojos",
+   "start": 1.180416,
+   "end": 1.473874
+  },
+  {
+   "text": "no",
+   "start": 1.495666,
+   "end": 1.626082
+  },
+  {
+   "text": "lo",
+   "start": 1.647833,
+   "end": 1.723916
+  },
+  {
+   "text": "saben",
+   "start": 1.756541,
+   "end": 2.071749
+  }
+ ]
+}

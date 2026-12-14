@@ -1,0 +1,51 @@
+{
+ "text": "Pero ojo: una captura de pantalla borra el sello,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "ojo",
+   "start": 0.310875,
+   "end": 0.604333
+  },
+  {
+   "text": "una",
+   "start": 0.832625,
+   "end": 0.973916
+  },
+  {
+   "text": "captura",
+   "start": 1.02825,
+   "end": 1.386958
+  },
+  {
+   "text": "de",
+   "start": 1.397833,
+   "end": 1.463041
+  },
+  {
+   "text": "pantalla",
+   "start": 1.52825,
+   "end": 1.908666
+  },
+  {
+   "text": "borra",
+   "start": 1.941291,
+   "end": 2.126082
+  },
+  {
+   "text": "el",
+   "start": 2.169583,
+   "end": 2.245666
+  },
+  {
+   "text": "sello",
+   "start": 2.27825,
+   "end": 2.571708
+  }
+ ]
+}

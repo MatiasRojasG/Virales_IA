@@ -1,0 +1,31 @@
+{
+ "text": "¿Cuál la hizo la IA?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cuál",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "la",
+   "start": 0.289125,
+   "end": 0.376083
+  },
+  {
+   "text": "hizo",
+   "start": 0.419583,
+   "end": 0.626124
+  },
+  {
+   "text": "la",
+   "start": 0.658708,
+   "end": 0.745666
+  },
+  {
+   "text": "IA",
+   "start": 0.789125,
+   "end": 1.0065
+  }
+ ]
+}

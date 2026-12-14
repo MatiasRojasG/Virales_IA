@@ -1,0 +1,51 @@
+{
+ "text": "La de Google, SynthID, está pensada para resistir filtros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "de",
+   "start": 0.234791,
+   "end": 0.310874
+  },
+  {
+   "text": "Google",
+   "start": 0.343458,
+   "end": 0.680416
+  },
+  {
+   "text": "SynthID",
+   "start": 0.941291,
+   "end": 2.397832
+  },
+  {
+   "text": "está",
+   "start": 2.636958,
+   "end": 2.854333
+  },
+  {
+   "text": "pensada",
+   "start": 2.919583,
+   "end": 3.310874
+  },
+  {
+   "text": "para",
+   "start": 3.386958,
+   "end": 3.517374
+  },
+  {
+   "text": "resistir",
+   "start": 3.539125,
+   "end": 3.941291
+  },
+  {
+   "text": "filtros",
+   "start": 3.973916,
+   "end": 4.473916
+  }
+ ]
+}

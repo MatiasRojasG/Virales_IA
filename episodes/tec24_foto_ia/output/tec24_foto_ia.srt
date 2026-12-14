@@ -1,0 +1,183 @@
+1
+00:00:00,150 --> 00:00:00,933
+Una de estas dos
+
+2
+00:00:00,933 --> 00:00:02,531
+fotos la hizo una IA.
+
+3
+00:00:02,531 --> 00:00:03,493
+¿Cuál?
+
+4
+00:00:03,493 --> 00:00:05,513
+Antes, la IA se delataba:
+
+5
+00:00:05,513 --> 00:00:06,829
+manos con seis dedos,
+
+6
+00:00:06,829 --> 00:00:08,325
+letras sin sentido.
+
+7
+00:00:08,325 --> 00:00:09,641
+Hoy, esos errores son
+
+8
+00:00:09,641 --> 00:00:11,248
+cada vez más raros.
+
+9
+00:00:11,248 --> 00:00:12,415
+Microsoft puso a más
+
+10
+00:00:12,415 --> 00:00:13,547
+de doce mil personas
+
+11
+00:00:13,547 --> 00:00:14,615
+a adivinar.
+
+12
+00:00:14,615 --> 00:00:16,290
+Acertaron 62 de cada
+
+13
+00:00:16,290 --> 00:00:17,526
+100 veces.
+
+14
+00:00:17,526 --> 00:00:18,504
+Con una moneda,
+
+15
+00:00:18,504 --> 00:00:20,254
+aciertas 50.
+
+16
+00:00:20,444 --> 00:00:21,216
+Si los ojos no
+
+17
+00:00:21,216 --> 00:00:23,136
+alcanzan…
+¿dónde buscar?
+
+18
+00:00:23,136 --> 00:00:24,641
+En la propia foto.
+
+19
+00:00:24,641 --> 00:00:26,141
+Algunos generadores
+esconden una
+
+20
+00:00:26,141 --> 00:00:27,662
+marca de agua invisible:
+
+21
+00:00:27,662 --> 00:00:29,368
+cambios mínimos
+en los píxeles,
+
+22
+00:00:29,368 --> 00:00:30,389
+que tú no ves…
+
+23
+00:00:30,389 --> 00:00:31,972
+pero un programa sí lee.
+
+24
+00:00:31,972 --> 00:00:32,820
+La de Google,
+
+25
+00:00:32,820 --> 00:00:35,418
+SynthID, está
+pensada para
+
+26
+00:00:35,418 --> 00:00:36,993
+resistir filtros.
+
+27
+00:00:36,993 --> 00:00:37,971
+Otra pista va dentro
+
+28
+00:00:37,971 --> 00:00:38,732
+del archivo:
+
+29
+00:00:38,732 --> 00:00:39,981
+un sello firmado,
+
+30
+00:00:39,981 --> 00:00:40,698
+que anota con qué
+
+31
+00:00:40,698 --> 00:00:41,975
+se hizo la imagen.
+
+32
+00:00:41,975 --> 00:00:43,105
+Si alguien la altera,
+
+33
+00:00:43,105 --> 00:00:44,930
+el sello deja de calzar.
+
+34
+00:00:44,930 --> 00:00:45,669
+Pero ojo:
+
+35
+00:00:45,669 --> 00:00:46,778
+una captura de pantalla
+
+36
+00:00:46,778 --> 00:00:47,798
+borra el sello,
+
+37
+00:00:47,798 --> 00:00:48,559
+y no todas las
+
+38
+00:00:48,559 --> 00:00:49,832
+IA dejan marca.
+
+39
+00:00:49,832 --> 00:00:50,843
+Que no encuentres nada
+
+40
+00:00:50,843 --> 00:00:52,620
+no prueba que sea real.
+
+41
+00:00:52,620 --> 00:00:54,023
+¿Cuál la hizo la IA?
+
+42
+00:00:54,023 --> 00:00:55,425
+Muchas veces, tus ojos
+
+43
+00:00:55,425 --> 00:00:56,604
+no lo saben… pero
+
+44
+00:00:56,604 --> 00:00:57,517
+la foto puede llevar
+
+45
+00:00:57,517 --> 00:00:59,106
+la respuesta escondida.

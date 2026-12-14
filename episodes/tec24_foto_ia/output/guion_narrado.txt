@@ -1,0 +1,23 @@
+[hook] (  0.1s –   3.4s)
+Una de estas dos fotos la hizo una IA. ¿Cuál?
+
+[ojo] (  3.4s –  11.2s)
+Antes, la IA se delataba: manos con seis dedos, letras sin sentido. Hoy, esos errores son cada vez más raros.
+
+[dato] ( 11.2s –  20.4s)
+Microsoft puso a más de doce mil personas a adivinar. Acertaron 62 de cada 100 veces. Con una moneda, aciertas 50.
+
+[giro] ( 20.4s –  24.6s)
+Si los ojos no alcanzan… ¿dónde buscar? En la propia foto.
+
+[marca] ( 24.6s –  36.9s)
+Algunos generadores esconden una marca de agua invisible: cambios mínimos en los píxeles, que tú no ves… pero un programa sí lee. La de Google, SynthID, está pensada para resistir filtros.
+
+[sello] ( 36.9s –  44.9s)
+Otra pista va dentro del archivo: un sello firmado, que anota con qué se hizo la imagen. Si alguien la altera, el sello deja de calzar.
+
+[limite] ( 44.9s –  52.6s)
+Pero ojo: una captura de pantalla borra el sello, y no todas las IA dejan marca. Que no encuentres nada no prueba que sea real.
+
+[cierre] ( 52.6s –  59.2s)
+¿Cuál la hizo la IA? Muchas veces, tus ojos no lo saben… pero la foto puede llevar la respuesta escondida.

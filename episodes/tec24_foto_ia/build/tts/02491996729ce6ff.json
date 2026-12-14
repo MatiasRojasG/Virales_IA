@@ -1,0 +1,51 @@
+{
+ "text": "Si alguien la altera, el sello deja de calzar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "alguien",
+   "start": 0.27825,
+   "end": 0.517375
+  },
+  {
+   "text": "la",
+   "start": 0.55,
+   "end": 0.593458
+  },
+  {
+   "text": "altera",
+   "start": 0.593458,
+   "end": 0.984749
+  },
+  {
+   "text": "el",
+   "start": 1.223916,
+   "end": 1.365207
+  },
+  {
+   "text": "sello",
+   "start": 1.376083,
+   "end": 1.636958
+  },
+  {
+   "text": "deja",
+   "start": 1.669583,
+   "end": 1.908708
+  },
+  {
+   "text": "de",
+   "start": 1.930416,
+   "end": 1.995624
+  },
+  {
+   "text": "calzar",
+   "start": 2.05,
+   "end": 2.408708
+  }
+ ]
+}

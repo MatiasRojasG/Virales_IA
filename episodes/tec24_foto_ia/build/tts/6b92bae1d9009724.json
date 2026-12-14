@@ -1,0 +1,56 @@
+{
+ "text": "Microsoft puso a más de doce mil personas a adivinar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Microsoft",
+   "start": 0.097166,
+   "end": 0.627832
+  },
+  {
+   "text": "puso",
+   "start": 0.733958,
+   "end": 0.969791
+  },
+  {
+   "text": "a",
+   "start": 0.969791,
+   "end": 1.005166
+  },
+  {
+   "text": "más",
+   "start": 1.028791,
+   "end": 1.241041
+  },
+  {
+   "text": "de",
+   "start": 1.264625,
+   "end": 1.335375
+  },
+  {
+   "text": "doce",
+   "start": 1.37075,
+   "end": 1.618375
+  },
+  {
+   "text": "mil",
+   "start": 1.653791,
+   "end": 1.842457
+  },
+  {
+   "text": "personas",
+   "start": 1.913208,
+   "end": 2.396708
+  },
+  {
+   "text": "a",
+   "start": 2.396708,
+   "end": 2.4202909
+  },
+  {
+   "text": "adivinar",
+   "start": 2.467458,
+   "end": 2.974541
+  }
+ ]
+}

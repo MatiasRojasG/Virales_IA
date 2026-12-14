@@ -1,0 +1,31 @@
+{
+ "text": "Lanzando una moneda, aciertas 50.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lanzando",
+   "start": 0.097166,
+   "end": 0.604249
+  },
+  {
+   "text": "una",
+   "start": 0.627833,
+   "end": 0.781124
+  },
+  {
+   "text": "moneda",
+   "start": 0.8165,
+   "end": 1.241041
+  },
+  {
+   "text": "aciertas",
+   "start": 1.429708,
+   "end": 1.924999
+  },
+  {
+   "text": "50",
+   "start": 1.925,
+   "end": 2.47925
+  }
+ ]
+}

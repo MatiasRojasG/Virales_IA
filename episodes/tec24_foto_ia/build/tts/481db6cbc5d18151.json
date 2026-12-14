@@ -1,0 +1,46 @@
+{
+ "text": "Algunos generadores esconden una marca de agua invisible:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Algunos",
+   "start": 0.093458,
+   "end": 0.452166
+  },
+  {
+   "text": "generadores",
+   "start": 0.463041,
+   "end": 1.017374
+  },
+  {
+   "text": "esconden",
+   "start": 1.017375,
+   "end": 1.397791
+  },
+  {
+   "text": "una",
+   "start": 1.408708,
+   "end": 1.571749
+  },
+  {
+   "text": "marca",
+   "start": 1.593458,
+   "end": 1.908666
+  },
+  {
+   "text": "de",
+   "start": 1.930416,
+   "end": 2.017374
+  },
+  {
+   "text": "agua",
+   "start": 2.060875,
+   "end": 2.256541
+  },
+  {
+   "text": "invisible",
+   "start": 2.3,
+   "end": 2.723916
+  }
+ ]
+}

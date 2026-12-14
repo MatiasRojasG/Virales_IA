@@ -1,0 +1,36 @@
+{
+ "text": "Antes, la IA se delataba sola:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Antes",
+   "start": 0.093458,
+   "end": 0.484749
+  },
+  {
+   "text": "la",
+   "start": 0.713041,
+   "end": 0.843457
+  },
+  {
+   "text": "IA",
+   "start": 0.876083,
+   "end": 1.060874
+  },
+  {
+   "text": "se",
+   "start": 1.082625,
+   "end": 1.180458
+  },
+  {
+   "text": "delataba",
+   "start": 1.191291,
+   "end": 1.647832
+  },
+  {
+   "text": "sola",
+   "start": 1.658708,
+   "end": 1.963041
+  }
+ ]
+}

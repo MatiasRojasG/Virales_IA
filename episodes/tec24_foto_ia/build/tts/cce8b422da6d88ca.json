@@ -1,0 +1,41 @@
+{
+ "text": "manos con seis dedos, letras sin sentido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "manos",
+   "start": 0.093458,
+   "end": 0.430416
+  },
+  {
+   "text": "con",
+   "start": 0.473916,
+   "end": 0.593499
+  },
+  {
+   "text": "seis",
+   "start": 0.604333,
+   "end": 0.832583
+  },
+  {
+   "text": "dedos",
+   "start": 0.854333,
+   "end": 1.169541
+  },
+  {
+   "text": "letras",
+   "start": 1.408708,
+   "end": 1.745666
+  },
+  {
+   "text": "sin",
+   "start": 1.745666,
+   "end": 1.908707
+  },
+  {
+   "text": "sentido",
+   "start": 1.919583,
+   "end": 2.365249
+  }
+ ]
+}

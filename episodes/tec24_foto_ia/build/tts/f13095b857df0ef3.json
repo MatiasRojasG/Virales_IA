@@ -1,0 +1,46 @@
+{
+ "text": "Hoy, esos errores son cada vez más raros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hoy",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "esos",
+   "start": 0.57175,
+   "end": 0.854333
+  },
+  {
+   "text": "errores",
+   "start": 0.854333,
+   "end": 1.180416
+  },
+  {
+   "text": "son",
+   "start": 1.180416,
+   "end": 1.397791
+  },
+  {
+   "text": "cada",
+   "start": 1.408708,
+   "end": 1.593499
+  },
+  {
+   "text": "vez",
+   "start": 1.615208,
+   "end": 1.778249
+  },
+  {
+   "text": "más",
+   "start": 1.8,
+   "end": 1.952166
+  },
+  {
+   "text": "raros",
+   "start": 1.984791,
+   "end": 2.376082
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "y no todas las IA dejan marca.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "no",
+   "start": 0.191291,
+   "end": 0.321707
+  },
+  {
+   "text": "todas",
+   "start": 0.408708,
+   "end": 0.636958
+  },
+  {
+   "text": "las",
+   "start": 0.658708,
+   "end": 0.821749
+  },
+  {
+   "text": "IA",
+   "start": 0.854333,
+   "end": 0.973916
+  },
+  {
+   "text": "dejan",
+   "start": 1.006541,
+   "end": 1.278291
+  },
+  {
+   "text": "marca",
+   "start": 1.3,
+   "end": 1.636958
+  }
+ ]
+}

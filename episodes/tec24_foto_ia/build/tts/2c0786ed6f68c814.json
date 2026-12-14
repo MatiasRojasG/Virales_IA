@@ -1,0 +1,66 @@
+{
+ "text": "Google la llama SynthID, y está hecha para aguantar filtros y compresión.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Google",
+   "start": 0.095125,
+   "end": 0.421208
+  },
+  {
+   "text": "la",
+   "start": 0.432083,
+   "end": 0.508166
+  },
+  {
+   "text": "llama",
+   "start": 0.5625,
+   "end": 0.769041
+  },
+  {
+   "text": "SynthID",
+   "start": 0.83425,
+   "end": 2.214666
+  },
+  {
+   "text": "y",
+   "start": 2.464666,
+   "end": 2.518999
+  },
+  {
+   "text": "está",
+   "start": 2.54075,
+   "end": 2.769
+  },
+  {
+   "text": "hecha",
+   "start": 2.8125,
+   "end": 2.986416
+  },
+  {
+   "text": "para",
+   "start": 3.0625,
+   "end": 3.182083
+  },
+  {
+   "text": "aguantar",
+   "start": 3.269041,
+   "end": 3.616874
+  },
+  {
+   "text": "filtros",
+   "start": 3.649458,
+   "end": 4.073374
+  },
+  {
+   "text": "y",
+   "start": 4.095125,
+   "end": 4.106
+  },
+  {
+   "text": "compresión",
+   "start": 4.160333,
+   "end": 4.649458
+  }
+ ]
+}
