@@ -47,3 +47,8 @@ Fuentes: Microsoft AI for Good Lab, «How good are humans at detecting AI-genera
 Animación original de stheq.ia.
 
 #stheqia #inteligenciaartificial #IA #deepfake #tecnologia #fotografia #ciberseguridad
+
+## Publicación (Metricool, stheticIA)
+- Instagram Reel: 14-dic-2026 10:00 (America/Santiago), id 467545216, con portada.
+- YouTube Short: 14-dic-2026 16:00 (America/Santiago), id 467545332, título «¿Cómo se sabe si una foto la hizo una IA? #shorts».
+- Media: commit e63a09ea7e524890eedd008bda30c18110d9a26e.
