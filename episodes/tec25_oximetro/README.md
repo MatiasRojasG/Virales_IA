@@ -42,4 +42,7 @@ Animación original de stheq.ia.
 - Ritmo: ≈ 165 palabras en 59,9 s con pausas diseñadas (≈ 3,3 palabras/s al hablar). No puedo escuchar el audio: verificado con métricas.
 
 ## Publicación
-(se completa al programar)
+Programado en Metricool (stheticIA, blogId 8154202) con el commit 8d77702:
+- YouTube Short: 15 dic 2026, 16:00 (America/Santiago) — id 469359820.
+- Instagram Reel: 15 dic 2026, 18:00 (America/Santiago) — id 469359929, con portada.
+- Carrusel de noticias del día: 12:00 — id 469359693.
