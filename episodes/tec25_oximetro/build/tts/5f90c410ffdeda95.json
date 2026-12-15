@@ -1,0 +1,81 @@
+{
+ "text": "Pones el dedo en esta pinza… y en segundos sabe cuánto oxígeno lleva tu sangre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pones",
+   "start": 0.093458,
+   "end": 0.386916
+  },
+  {
+   "text": "el",
+   "start": 0.386958,
+   "end": 0.473916
+  },
+  {
+   "text": "dedo",
+   "start": 0.517375,
+   "end": 0.691291
+  },
+  {
+   "text": "en",
+   "start": 0.713041,
+   "end": 0.767374
+  },
+  {
+   "text": "esta",
+   "start": 0.77825,
+   "end": 0.963041
+  },
+  {
+   "text": "pinza",
+   "start": 1.02825,
+   "end": 1.332583
+  },
+  {
+   "text": "y",
+   "start": 1.593458,
+   "end": 1.647791
+  },
+  {
+   "text": "en",
+   "start": 1.647833,
+   "end": 1.734791
+  },
+  {
+   "text": "segundos",
+   "start": 1.756541,
+   "end": 2.147832
+  },
+  {
+   "text": "sabe",
+   "start": 2.147833,
+   "end": 2.332624
+  },
+  {
+   "text": "cuánto",
+   "start": 2.397833,
+   "end": 2.593458
+  },
+  {
+   "text": "oxígeno",
+   "start": 2.593458,
+   "end": 3.039124
+  },
+  {
+   "text": "lleva",
+   "start": 3.093458,
+   "end": 3.289124
+  },
+  {
+   "text": "tu",
+   "start": 3.354333,
+   "end": 3.408666
+  },
+  {
+   "text": "sangre",
+   "start": 3.452166,
+   "end": 3.778249
+  }
+ ]
+}

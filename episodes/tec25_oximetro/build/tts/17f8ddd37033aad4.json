@@ -1,0 +1,61 @@
+{
+ "text": "En cada latido, la arteria se llena… y pasa menos luz.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "cada",
+   "start": 0.27825,
+   "end": 0.463041
+  },
+  {
+   "text": "latido",
+   "start": 0.473916,
+   "end": 0.876082
+  },
+  {
+   "text": "la",
+   "start": 1.115208,
+   "end": 1.191291
+  },
+  {
+   "text": "arteria",
+   "start": 1.202166,
+   "end": 1.582582
+  },
+  {
+   "text": "se",
+   "start": 1.604333,
+   "end": 1.702166
+  },
+  {
+   "text": "llena",
+   "start": 1.756541,
+   "end": 2.049999
+  },
+  {
+   "text": "y",
+   "start": 2.267375,
+   "end": 2.321708
+  },
+  {
+   "text": "pasa",
+   "start": 2.408708,
+   "end": 2.615249
+  },
+  {
+   "text": "menos",
+   "start": 2.636958,
+   "end": 2.919583
+  },
+  {
+   "text": "luz",
+   "start": 2.941291,
+   "end": 3.213041
+  }
+ ]
+}

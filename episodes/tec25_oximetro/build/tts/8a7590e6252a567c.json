@@ -1,0 +1,76 @@
+{
+ "text": "La pinza enciende una luz roja, y otra infrarroja, que tus ojos no ven.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "pinza",
+   "start": 0.310875,
+   "end": 0.52825
+  },
+  {
+   "text": "enciende",
+   "start": 0.539125,
+   "end": 0.897833
+  },
+  {
+   "text": "una",
+   "start": 0.941291,
+   "end": 1.093457
+  },
+  {
+   "text": "luz",
+   "start": 1.115208,
+   "end": 1.245624
+  },
+  {
+   "text": "roja",
+   "start": 1.256541,
+   "end": 1.604374
+  },
+  {
+   "text": "y",
+   "start": 1.843458,
+   "end": 1.919541
+  },
+  {
+   "text": "otra",
+   "start": 1.930416,
+   "end": 2.115207
+  },
+  {
+   "text": "infrarroja",
+   "start": 2.147833,
+   "end": 2.691291
+  },
+  {
+   "text": "que",
+   "start": 2.930416,
+   "end": 2.984749
+  },
+  {
+   "text": "tus",
+   "start": 3.05,
+   "end": 3.213041
+  },
+  {
+   "text": "ojos",
+   "start": 3.213041,
+   "end": 3.506499
+  },
+  {
+   "text": "no",
+   "start": 3.52825,
+   "end": 3.647833
+  },
+  {
+   "text": "ven",
+   "start": 3.669583,
+   "end": 3.876124
+  }
+ ]
+}

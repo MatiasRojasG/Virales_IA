@@ -1,0 +1,51 @@
+{
+ "text": "La sangre sin oxígeno se traga más luz roja.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "sangre",
+   "start": 0.234791,
+   "end": 0.528249
+  },
+  {
+   "text": "sin",
+   "start": 0.55,
+   "end": 0.680416
+  },
+  {
+   "text": "oxígeno",
+   "start": 0.691291,
+   "end": 1.126082
+  },
+  {
+   "text": "se",
+   "start": 1.147833,
+   "end": 1.245666
+  },
+  {
+   "text": "traga",
+   "start": 1.32175,
+   "end": 1.539125
+  },
+  {
+   "text": "más",
+   "start": 1.560875,
+   "end": 1.767416
+  },
+  {
+   "text": "luz",
+   "start": 1.8,
+   "end": 1.919583
+  },
+  {
+   "text": "roja",
+   "start": 1.930416,
+   "end": 2.256499
+  }
+ ]
+}

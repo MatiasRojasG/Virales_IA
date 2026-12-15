@@ -1,0 +1,36 @@
+{
+ "text": "La sangre con oxígeno, más infrarroja.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "sangre",
+   "start": 0.234791,
+   "end": 0.528249
+  },
+  {
+   "text": "con",
+   "start": 0.582625,
+   "end": 0.680458
+  },
+  {
+   "text": "oxígeno",
+   "start": 0.691291,
+   "end": 1.158666
+  },
+  {
+   "text": "más",
+   "start": 1.386958,
+   "end": 1.626083
+  },
+  {
+   "text": "infrarroja",
+   "start": 1.658708,
+   "end": 2.191333
+  }
+ ]
+}

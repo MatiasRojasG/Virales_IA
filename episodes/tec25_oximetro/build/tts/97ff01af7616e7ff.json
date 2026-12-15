@@ -1,0 +1,106 @@
+{
+ "text": "En Estados Unidos, un estudio vio que en pacientes negros se le escapaba el oxígeno bajo unas tres veces más.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "Estados",
+   "start": 0.215083,
+   "end": 0.616041
+  },
+  {
+   "text": "Unidos",
+   "start": 0.639625,
+   "end": 1.040583
+  },
+  {
+   "text": "un",
+   "start": 1.335375,
+   "end": 1.417916
+  },
+  {
+   "text": "estudio",
+   "start": 1.429708,
+   "end": 1.807083
+  },
+  {
+   "text": "vio",
+   "start": 1.842458,
+   "end": 2.031124
+  },
+  {
+   "text": "que",
+   "start": 2.101875,
+   "end": 2.160833
+  },
+  {
+   "text": "en",
+   "start": 2.196208,
+   "end": 2.314124
+  },
+  {
+   "text": "pacientes",
+   "start": 2.314166,
+   "end": 2.797666
+  },
+  {
+   "text": "negros",
+   "start": 2.821208,
+   "end": 3.104208
+  },
+  {
+   "text": "se",
+   "start": 3.10425,
+   "end": 3.210375
+  },
+  {
+   "text": "le",
+   "start": 3.233958,
+   "end": 3.269333
+  },
+  {
+   "text": "escapaba",
+   "start": 3.292916,
+   "end": 3.741041
+  },
+  {
+   "text": "el",
+   "start": 3.8,
+   "end": 3.8471659
+  },
+  {
+   "text": "oxígeno",
+   "start": 3.858958,
+   "end": 4.354249
+  },
+  {
+   "text": "bajo",
+   "start": 4.377833,
+   "end": 4.649041
+  },
+  {
+   "text": "unas",
+   "start": 4.660833,
+   "end": 4.920249
+  },
+  {
+   "text": "tres",
+   "start": 4.97925,
+   "end": 5.1915
+  },
+  {
+   "text": "veces",
+   "start": 5.215083,
+   "end": 5.509874
+  },
+  {
+   "text": "más",
+   "start": 5.5335,
+   "end": 5.840083
+  }
+ ]
+}

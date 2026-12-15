@@ -1,0 +1,46 @@
+{
+ "text": "Ese vaivén es sangre que llega del corazón.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ese",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "vaivén",
+   "start": 0.32175,
+   "end": 0.615208
+  },
+  {
+   "text": "es",
+   "start": 0.626083,
+   "end": 0.723916
+  },
+  {
+   "text": "sangre",
+   "start": 0.723916,
+   "end": 1.017374
+  },
+  {
+   "text": "que",
+   "start": 1.082625,
+   "end": 1.147833
+  },
+  {
+   "text": "llega",
+   "start": 1.213041,
+   "end": 1.430416
+  },
+  {
+   "text": "del",
+   "start": 1.452166,
+   "end": 1.549999
+  },
+  {
+   "text": "corazón",
+   "start": 1.604333,
+   "end": 2.006499
+  }
+ ]
+}

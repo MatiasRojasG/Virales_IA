@@ -1,0 +1,41 @@
+{
+ "text": "Abajo, un sensor mide cuánta luz cruza.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Abajo",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "un",
+   "start": 0.767375,
+   "end": 0.886958
+  },
+  {
+   "text": "sensor",
+   "start": 0.908708,
+   "end": 1.234791
+  },
+  {
+   "text": "mide",
+   "start": 1.267375,
+   "end": 1.48475
+  },
+  {
+   "text": "cuánta",
+   "start": 1.55,
+   "end": 1.789125
+  },
+  {
+   "text": "luz",
+   "start": 1.810875,
+   "end": 1.963041
+  },
+  {
+   "text": "cruza",
+   "start": 2.006541,
+   "end": 2.310874
+  }
+ ]
+}

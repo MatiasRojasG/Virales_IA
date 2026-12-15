@@ -1,0 +1,81 @@
+{
+ "text": "No es infalible: el frío, las uñas pintadas o una piel más oscura pueden confundirlo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "es",
+   "start": 0.289125,
+   "end": 0.408708
+  },
+  {
+   "text": "infalible",
+   "start": 0.430416,
+   "end": 0.930416
+  },
+  {
+   "text": "el",
+   "start": 1.158708,
+   "end": 1.267416
+  },
+  {
+   "text": "frío",
+   "start": 1.27825,
+   "end": 1.593458
+  },
+  {
+   "text": "las",
+   "start": 1.854333,
+   "end": 2.017374
+  },
+  {
+   "text": "uñas",
+   "start": 2.05,
+   "end": 2.234791
+  },
+  {
+   "text": "pintadas",
+   "start": 2.289125,
+   "end": 2.734791
+  },
+  {
+   "text": "o",
+   "start": 2.756541,
+   "end": 2.799999
+  },
+  {
+   "text": "una",
+   "start": 2.82175,
+   "end": 2.984791
+  },
+  {
+   "text": "piel",
+   "start": 3.060875,
+   "end": 3.213041
+  },
+  {
+   "text": "más",
+   "start": 3.234791,
+   "end": 3.441332
+  },
+  {
+   "text": "oscura",
+   "start": 3.452166,
+   "end": 3.810874
+  },
+  {
+   "text": "pueden",
+   "start": 3.897833,
+   "end": 4.147833
+  },
+  {
+   "text": "confundirlo",
+   "start": 4.147833,
+   "end": 4.691291
+  }
+ ]
+}

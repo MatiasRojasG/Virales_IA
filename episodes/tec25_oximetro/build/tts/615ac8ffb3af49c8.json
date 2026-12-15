@@ -1,0 +1,31 @@
+{
+ "text": "desde afuera, no se ve.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "desde",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "afuera",
+   "start": 0.3,
+   "end": 0.702166
+  },
+  {
+   "text": "no",
+   "start": 0.919583,
+   "end": 1.082624
+  },
+  {
+   "text": "se",
+   "start": 1.115208,
+   "end": 1.213041
+  },
+  {
+   "text": "ve",
+   "start": 1.234791,
+   "end": 1.376082
+  }
+ ]
+}

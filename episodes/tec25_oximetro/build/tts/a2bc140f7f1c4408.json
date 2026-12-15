@@ -1,0 +1,51 @@
+{
+ "text": "Mirando cómo late la luz que cruza tu dedo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Mirando",
+   "start": 0.093458,
+   "end": 0.430416
+  },
+  {
+   "text": "cómo",
+   "start": 0.484791,
+   "end": 0.647832
+  },
+  {
+   "text": "late",
+   "start": 0.669583,
+   "end": 0.908708
+  },
+  {
+   "text": "la",
+   "start": 0.930416,
+   "end": 1.006499
+  },
+  {
+   "text": "luz",
+   "start": 1.017375,
+   "end": 1.191291
+  },
+  {
+   "text": "que",
+   "start": 1.223916,
+   "end": 1.289124
+  },
+  {
+   "text": "cruza",
+   "start": 1.343458,
+   "end": 1.593458
+  },
+  {
+   "text": "tu",
+   "start": 1.658708,
+   "end": 1.713041
+  },
+  {
+   "text": "dedo",
+   "start": 1.745666,
+   "end": 1.984791
+  }
+ ]
+}

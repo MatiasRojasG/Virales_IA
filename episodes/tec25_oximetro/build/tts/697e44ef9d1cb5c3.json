@@ -1,0 +1,31 @@
+{
+ "text": "Sin sacarte una gota. ¿Cómo?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sin",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "sacarte",
+   "start": 0.310875,
+   "end": 0.723916
+  },
+  {
+   "text": "una",
+   "start": 0.756541,
+   "end": 0.908707
+  },
+  {
+   "text": "gota",
+   "start": 0.941291,
+   "end": 1.223916
+  },
+  {
+   "text": "Cómo",
+   "start": 1.97825,
+   "end": 2.282583
+  }
+ ]
+}

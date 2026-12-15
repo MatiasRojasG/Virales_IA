@@ -1,0 +1,56 @@
+{
+ "text": "En una persona sana, suele marcar entre 95 y 100.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.226874
+  },
+  {
+   "text": "una",
+   "start": 0.26225,
+   "end": 0.40375
+  },
+  {
+   "text": "persona",
+   "start": 0.474541,
+   "end": 0.816541
+  },
+  {
+   "text": "sana",
+   "start": 0.840083,
+   "end": 1.158499
+  },
+  {
+   "text": "suele",
+   "start": 1.417916,
+   "end": 1.677332
+  },
+  {
+   "text": "marcar",
+   "start": 1.71275,
+   "end": 2.031125
+  },
+  {
+   "text": "entre",
+   "start": 2.031125,
+   "end": 2.27875
+  },
+  {
+   "text": "95",
+   "start": 2.302375,
+   "end": 3.0216659
+  },
+  {
+   "text": "y",
+   "start": 3.068875,
+   "end": 3.10425
+  },
+  {
+   "text": "100",
+   "start": 3.151416,
+   "end": 3.422624
+  }
+ ]
+}

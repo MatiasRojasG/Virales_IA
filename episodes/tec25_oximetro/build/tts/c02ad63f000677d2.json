@@ -1,0 +1,21 @@
+{
+ "text": "Con tu pulso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "tu",
+   "start": 0.27825,
+   "end": 0.332583
+  },
+  {
+   "text": "pulso",
+   "start": 0.397833,
+   "end": 0.691291
+  }
+ ]
+}

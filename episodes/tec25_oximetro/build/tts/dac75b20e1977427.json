@@ -1,0 +1,31 @@
+{
+ "text": "El truco es la luz.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "truco",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "es",
+   "start": 0.57175,
+   "end": 0.658708
+  },
+  {
+   "text": "la",
+   "start": 0.680416,
+   "end": 0.767374
+  },
+  {
+   "text": "luz",
+   "start": 0.77825,
+   "end": 1.060875
+  }
+ ]
+}

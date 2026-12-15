@@ -1,0 +1,66 @@
+{
+ "text": "Pero la luz también cruza piel y hueso… ¿cómo separar la sangre?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "la",
+   "start": 0.267375,
+   "end": 0.354333
+  },
+  {
+   "text": "luz",
+   "start": 0.376083,
+   "end": 0.506499
+  },
+  {
+   "text": "también",
+   "start": 0.539125,
+   "end": 0.886958
+  },
+  {
+   "text": "cruza",
+   "start": 0.886958,
+   "end": 1.104333
+  },
+  {
+   "text": "piel",
+   "start": 1.180416,
+   "end": 1.343457
+  },
+  {
+   "text": "y",
+   "start": 1.354333,
+   "end": 1.397791
+  },
+  {
+   "text": "hueso",
+   "start": 1.430416,
+   "end": 1.723874
+  },
+  {
+   "text": "cómo",
+   "start": 1.973916,
+   "end": 2.126082
+  },
+  {
+   "text": "separar",
+   "start": 2.136958,
+   "end": 2.539124
+  },
+  {
+   "text": "la",
+   "start": 2.55,
+   "end": 2.647833
+  },
+  {
+   "text": "sangre",
+   "start": 2.658708,
+   "end": 2.995666
+  }
+ ]
+}

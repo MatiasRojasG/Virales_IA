@@ -1,0 +1,41 @@
+{
+ "text": "Abajo, un sensor mide cuánta logra cruzar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Abajo",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "un",
+   "start": 0.767375,
+   "end": 0.876083
+  },
+  {
+   "text": "sensor",
+   "start": 0.897833,
+   "end": 1.223916
+  },
+  {
+   "text": "mide",
+   "start": 1.256541,
+   "end": 1.463082
+  },
+  {
+   "text": "cuánta",
+   "start": 1.52825,
+   "end": 1.7565
+  },
+  {
+   "text": "logra",
+   "start": 1.77825,
+   "end": 1.995625
+  },
+  {
+   "text": "cruzar",
+   "start": 2.05,
+   "end": 2.386958
+  }
+ ]
+}

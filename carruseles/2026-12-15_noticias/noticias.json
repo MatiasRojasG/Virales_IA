@@ -1,0 +1,83 @@
+{
+ "fecha": "15 DIC 2026",
+ "hora_publicacion": "2026-12-15 12:00 America/Santiago (15:00 UTC); ventana de noticias desde 2026-12-14 15:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/mac.jpg", "img/watch.jpg", "img/meta.jpg", "img/racks.jpg"],
+  "focos": [[0.5, 0.5], [0.5, 0.5], [0.85, 0.7], [0.5, 0.5]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Google lanza un agente de Gemini que compra y llama por ti",
+   "texto": "En una nueva pestaña de la app, el agente vigila precios, compra con un límite de gasto que tú fijas y llama a negocios para preguntar precios o disponibilidad. Es gratis.",
+   "importa": "La IA pasa de responder a hacer trámites. Parte en EE. UU., Canadá, Australia y Corea del Sur; las compras y llamadas, por ahora, solo en EE. UU.",
+   "fuente": "Google y CNBC · 14 dic 2026",
+   "publicada": "2026-12-14 ≈ 17:00 UTC (anuncio de Google/app Gemini; CNBC del 14 dic)",
+   "img": "img/gemini_pad.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Logo de Gemini, la IA de Google",
+   "credito": "Google · Dominio público · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "ChatGPT ya puede manejar tu Mac en tiempo real",
+   "texto": "OpenAI presentó Skydive: le dices o escribes qué quieres y ChatGPT lo hace en el computador mientras mira la pantalla en vivo. Parte en la app de macOS para usuarios Pro y Business Premium.",
+   "importa": "Según las pruebas de OpenAI, una tarea toma unos 2 minutos frente a 11 con su sistema anterior. La versión para Windows llegará más adelante.",
+   "fuente": "OpenAI, MacRumors y SiliconANGLE · 14 dic 2026",
+   "publicada": "2026-12-14 ≈ 19:00 UTC (anuncio de OpenAI; MacRumors y SiliconANGLE del 14 dic)",
+   "img": "img/mac.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Teclado de un MacBook Pro (imagen de referencia)",
+   "credito": "Fletcher · CC BY 4.0 · Wikimedia Commons",
+   "url_fuente": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "cat": "GADGETS",
+   "titulo": "Apple aplaza dos funciones del Watch que escuchan conversaciones",
+   "texto": "Siri Recap y Live Rewind, que resumen o transcriben lo que se habla cerca del reloj, no llegarán por ahora a todos. Seguirán solo en las versiones de prueba de watchOS.",
+   "importa": "Llega tras críticas porque captaban voces de otras personas sin que lo supieran. Apple dice que seguirá mejorándolas y no dio una nueva fecha.",
+   "fuente": "Bloomberg, 9to5Mac y Engadget · 14 dic 2026",
+   "publicada": "2026-12-14 ≈ 19:00 UTC (Bloomberg; 9to5Mac y Engadget del 14 dic)",
+   "img": "img/watch.jpg",
+   "foco": [0.5, 0.45],
+   "pie": "Dos Apple Watch (imagen de referencia)",
+   "credito": "MIKI Yoshihito · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+  },
+  {
+   "cat": "PRIVACIDAD",
+   "titulo": "Florida cita a Meta por su agente de IA Muse",
+   "texto": "El fiscal general de Florida envió una citación a Meta tras reportes de que Muse accedió a mensajes privados sin un permiso claro. Se suma a una investigación de varios estados liderada por Montana.",
+   "importa": "Los agentes de IA piden acceso a chats y cuentas. Es una investigación, no un fallo: Meta dice que reforzó la seguridad de Muse y que colaborará.",
+   "fuente": "Reuters y fiscalía de Florida · 14 dic 2026",
+   "publicada": "2026-12-14 ≈ 23:07 UTC (Reuters; publicación del fiscal James Uthmeier en X del 14 dic)",
+   "img": "img/meta.jpg",
+   "foco": [0.85, 0.7],
+   "pie": "Sede de Meta en Menlo Park, California",
+   "credito": "LPS.1 · CC0 · Wikimedia Commons",
+   "url_fuente": "https://x.com/AGJamesUthmeier/status/2132562620331032744"
+  },
+  {
+   "cat": "EMPRESAS TECNOLÓGICAS",
+   "titulo": "Cloudflare firma un contrato de IA por US$ 8.600 millones",
+   "texto": "Por siete años, Cloudflare dará capacidad de cómputo con procesadores tradicionales y servicios en la nube a una empresa de IA de EE. UU. que no identificó.",
+   "importa": "Muestra que la IA no solo necesita chips gráficos: los agentes también usan CPU comunes. La empresa subió además su previsión de ingresos.",
+   "fuente": "Cloudflare (formulario 8-K ante la SEC) · 14 dic 2026",
+   "publicada": "2026-12-14 ≈ 21:15 UTC (tras el cierre de la bolsa; 8-K del 14 dic)",
+   "img": "img/racks.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Servidores (referencia)",
+   "credito": "Carl Lender · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}

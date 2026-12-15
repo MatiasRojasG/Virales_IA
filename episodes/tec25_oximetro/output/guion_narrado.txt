@@ -1,0 +1,23 @@
+[hook] (  0.1s –   7.3s)
+Pones el dedo en esta pinza… y en segundos sabe cuánto oxígeno llevas en la sangre. Sin sacarte una gota. ¿Cómo?
+
+[piel] (  7.3s –  11.9s)
+Tu sangre va escondida bajo piel, uña y hueso… desde afuera, no se ve.
+
+[luz] ( 11.9s –  19.9s)
+El truco es la luz. La pinza enciende una luz roja, y otra infrarroja, que no ves. Abajo, un sensor mide cuánta luz cruza.
+
+[color] ( 19.9s –  25.2s)
+La sangre sin oxígeno se traga más luz roja. La sangre con oxígeno, más infrarroja.
+
+[pulso] ( 25.2s –  35.7s)
+Pero la luz también cruza piel y hueso… ¿cómo aislar la sangre? Con tu pulso. En cada latido, la arteria se llena… y pasa menos luz. Ese vaivén es sangre que llega del corazón.
+
+[calculo] ( 35.7s –  43.6s)
+Comparando el vaivén en las dos luces, calcula cuánta sangre lleva oxígeno. En una persona sana, suele marcar entre 95 y 100.
+
+[limite] ( 43.6s –  54.6s)
+No es infalible: el frío, las uñas pintadas o una piel más oscura pueden confundirlo. Un estudio vio que, en pacientes negros, se le escapaba el oxígeno bajo unas tres veces más.
+
+[cierre] ( 54.6s –  59.3s)
+¿Cómo sabe tu oxígeno sin pincharte? Mirando cómo late la luz que cruza tu dedo.

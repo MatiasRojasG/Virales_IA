@@ -1,0 +1,66 @@
+{
+ "text": "Tu sangre va escondida bajo la piel, la uña y el hueso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "sangre",
+   "start": 0.213041,
+   "end": 0.506499
+  },
+  {
+   "text": "va",
+   "start": 0.539125,
+   "end": 0.615208
+  },
+  {
+   "text": "escondida",
+   "start": 0.647833,
+   "end": 1.104374
+  },
+  {
+   "text": "bajo",
+   "start": 1.126083,
+   "end": 1.321749
+  },
+  {
+   "text": "la",
+   "start": 1.343458,
+   "end": 1.419541
+  },
+  {
+   "text": "piel",
+   "start": 1.495666,
+   "end": 1.702207
+  },
+  {
+   "text": "la",
+   "start": 1.930416,
+   "end": 2.049999
+  },
+  {
+   "text": "uña",
+   "start": 2.093458,
+   "end": 2.310833
+  },
+  {
+   "text": "y",
+   "start": 2.354333,
+   "end": 2.408666
+  },
+  {
+   "text": "el",
+   "start": 2.419583,
+   "end": 2.506541
+  },
+  {
+   "text": "hueso",
+   "start": 2.539125,
+   "end": 2.82175
+  }
+ ]
+}
