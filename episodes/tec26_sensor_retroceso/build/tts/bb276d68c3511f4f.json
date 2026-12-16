@@ -1,0 +1,36 @@
+{
+ "text": "Retrocedes… y el pitido se acelera.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Retrocedes",
+   "start": 0.093458,
+   "end": 0.767374
+  },
+  {
+   "text": "y",
+   "start": 1.017375,
+   "end": 1.082583
+  },
+  {
+   "text": "el",
+   "start": 1.082625,
+   "end": 1.169583
+  },
+  {
+   "text": "pitido",
+   "start": 1.223916,
+   "end": 1.549999
+  },
+  {
+   "text": "se",
+   "start": 1.57175,
+   "end": 1.647833
+  },
+  {
+   "text": "acelera",
+   "start": 1.647833,
+   "end": 2.104374
+  }
+ ]
+}

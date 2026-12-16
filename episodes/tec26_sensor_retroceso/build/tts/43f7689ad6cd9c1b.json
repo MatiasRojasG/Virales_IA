@@ -1,0 +1,91 @@
+{
+ "text": "Tu oído llega a unas veinte mil vibraciones por segundo; el sensor, a más de cuarenta mil.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "oído",
+   "start": 0.203291,
+   "end": 0.486291
+  },
+  {
+   "text": "llega",
+   "start": 0.545291,
+   "end": 0.804707
+  },
+  {
+   "text": "a",
+   "start": 0.8165,
+   "end": 0.8400829
+  },
+  {
+   "text": "unas",
+   "start": 0.88725,
+   "end": 1.123083
+  },
+  {
+   "text": "veinte",
+   "start": 1.146708,
+   "end": 1.417916
+  },
+  {
+   "text": "mil",
+   "start": 1.453291,
+   "end": 1.641957
+  },
+  {
+   "text": "vibraciones",
+   "start": 1.665583,
+   "end": 2.208041
+  },
+  {
+   "text": "por",
+   "start": 2.267,
+   "end": 2.349541
+  },
+  {
+   "text": "segundo",
+   "start": 2.384916,
+   "end": 2.833041
+  },
+  {
+   "text": "el",
+   "start": 3.10425,
+   "end": 3.24575
+  },
+  {
+   "text": "sensor",
+   "start": 3.257541,
+   "end": 3.682082
+  },
+  {
+   "text": "a",
+   "start": 3.965083,
+   "end": 4.035833
+  },
+  {
+   "text": "más",
+   "start": 4.059416,
+   "end": 4.283457
+  },
+  {
+   "text": "de",
+   "start": 4.295291,
+   "end": 4.354249
+  },
+  {
+   "text": "cuarenta",
+   "start": 4.425,
+   "end": 4.778791
+  },
+  {
+   "text": "mil",
+   "start": 4.802375,
+   "end": 5.026416
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "text": "Lanza un sonido, escucha el eco… y cronometra la vuelta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lanza",
+   "start": 0.093458,
+   "end": 0.430416
+  },
+  {
+   "text": "un",
+   "start": 0.463041,
+   "end": 0.549999
+  },
+  {
+   "text": "sonido",
+   "start": 0.57175,
+   "end": 0.941333
+  },
+  {
+   "text": "escucha",
+   "start": 1.202166,
+   "end": 1.593457
+  },
+  {
+   "text": "el",
+   "start": 1.647833,
+   "end": 1.702166
+  },
+  {
+   "text": "eco",
+   "start": 1.713041,
+   "end": 1.973916
+  },
+  {
+   "text": "y",
+   "start": 2.223916,
+   "end": 2.278249
+  },
+  {
+   "text": "cronometra",
+   "start": 2.343458,
+   "end": 2.843458
+  },
+  {
+   "text": "la",
+   "start": 2.865208,
+   "end": 2.930416
+  },
+  {
+   "text": "vuelta",
+   "start": 2.963041,
+   "end": 3.299999
+  }
+ ]
+}

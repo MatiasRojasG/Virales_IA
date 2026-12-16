@@ -1,0 +1,41 @@
+{
+ "text": "¿Cómo sabe a cuánto está la pared?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "sabe",
+   "start": 0.3,
+   "end": 0.517375
+  },
+  {
+   "text": "a",
+   "start": 0.52825,
+   "end": 0.571708
+  },
+  {
+   "text": "cuánto",
+   "start": 0.647833,
+   "end": 0.854333
+  },
+  {
+   "text": "está",
+   "start": 0.854333,
+   "end": 1.060874
+  },
+  {
+   "text": "la",
+   "start": 1.07175,
+   "end": 1.136958
+  },
+  {
+   "text": "pared",
+   "start": 1.191291,
+   "end": 1.441291
+  }
+ ]
+}

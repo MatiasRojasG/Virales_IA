@@ -1,0 +1,91 @@
+{
+ "text": "Si el eco tarda unas seis milésimas, recorrió dos metros: uno de ida… y uno de vuelta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.097166,
+   "end": 0.285832
+  },
+  {
+   "text": "el",
+   "start": 0.297625,
+   "end": 0.391958
+  },
+  {
+   "text": "eco",
+   "start": 0.392,
+   "end": 0.580666
+  },
+  {
+   "text": "tarda",
+   "start": 0.663208,
+   "end": 0.910833
+  },
+  {
+   "text": "unas",
+   "start": 0.958,
+   "end": 1.17025
+  },
+  {
+   "text": "seis",
+   "start": 1.170291,
+   "end": 1.417916
+  },
+  {
+   "text": "milésimas",
+   "start": 1.4415,
+   "end": 2.019333
+  },
+  {
+   "text": "recorrió",
+   "start": 2.314166,
+   "end": 2.738707
+  },
+  {
+   "text": "dos",
+   "start": 2.76225,
+   "end": 2.950916
+  },
+  {
+   "text": "metros",
+   "start": 2.974541,
+   "end": 3.399082
+  },
+  {
+   "text": "uno",
+   "start": 3.611333,
+   "end": 3.823583
+  },
+  {
+   "text": "de",
+   "start": 3.858958,
+   "end": 3.953291
+  },
+  {
+   "text": "ida",
+   "start": 4.024041,
+   "end": 4.283457
+  },
+  {
+   "text": "y",
+   "start": 4.507541,
+   "end": 4.601874
+  },
+  {
+   "text": "uno",
+   "start": 4.63725,
+   "end": 4.825916
+  },
+  {
+   "text": "de",
+   "start": 4.861333,
+   "end": 4.932083
+  },
+  {
+   "text": "vuelta",
+   "start": 4.967458,
+   "end": 5.344833
+  }
+ ]
+}

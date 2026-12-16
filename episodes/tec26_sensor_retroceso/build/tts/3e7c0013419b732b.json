@@ -1,0 +1,61 @@
+{
+ "text": "Cada uno lanza un sonido… tan agudo que no lo oyes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "uno",
+   "start": 0.343458,
+   "end": 0.517374
+  },
+  {
+   "text": "lanza",
+   "start": 0.539125,
+   "end": 0.810875
+  },
+  {
+   "text": "un",
+   "start": 0.843458,
+   "end": 0.930416
+  },
+  {
+   "text": "sonido",
+   "start": 0.952166,
+   "end": 1.343457
+  },
+  {
+   "text": "tan",
+   "start": 1.604333,
+   "end": 1.713041
+  },
+  {
+   "text": "agudo",
+   "start": 1.723916,
+   "end": 2.039124
+  },
+  {
+   "text": "que",
+   "start": 2.104333,
+   "end": 2.169541
+  },
+  {
+   "text": "no",
+   "start": 2.191291,
+   "end": 2.332582
+  },
+  {
+   "text": "lo",
+   "start": 2.354333,
+   "end": 2.452166
+  },
+  {
+   "text": "oyes",
+   "start": 2.495666,
+   "end": 2.865249
+  }
+ ]
+}

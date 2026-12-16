@@ -1,0 +1,66 @@
+{
+ "text": "Cada uno lanza un sonido cortito… tan agudo que no lo oyes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "uno",
+   "start": 0.343458,
+   "end": 0.517374
+  },
+  {
+   "text": "lanza",
+   "start": 0.539125,
+   "end": 0.82175
+  },
+  {
+   "text": "un",
+   "start": 0.854333,
+   "end": 0.952166
+  },
+  {
+   "text": "sonido",
+   "start": 0.973916,
+   "end": 1.278249
+  },
+  {
+   "text": "cortito",
+   "start": 1.332625,
+   "end": 1.745666
+  },
+  {
+   "text": "tan",
+   "start": 2.006541,
+   "end": 2.115249
+  },
+  {
+   "text": "agudo",
+   "start": 2.126083,
+   "end": 2.441291
+  },
+  {
+   "text": "que",
+   "start": 2.506541,
+   "end": 2.571749
+  },
+  {
+   "text": "no",
+   "start": 2.593458,
+   "end": 2.734749
+  },
+  {
+   "text": "lo",
+   "start": 2.756541,
+   "end": 2.854374
+  },
+  {
+   "text": "oyes",
+   "start": 2.897833,
+   "end": 3.267416
+  }
+ ]
+}

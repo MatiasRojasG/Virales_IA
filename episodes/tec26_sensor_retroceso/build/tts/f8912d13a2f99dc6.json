@@ -1,0 +1,76 @@
+{
+ "text": "¿Cómo sabe el auto cuánto falta para la pared… si atrás no tiene ojos?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "sabe",
+   "start": 0.3,
+   "end": 0.517375
+  },
+  {
+   "text": "el",
+   "start": 0.560875,
+   "end": 0.636958
+  },
+  {
+   "text": "auto",
+   "start": 0.647833,
+   "end": 0.865208
+  },
+  {
+   "text": "cuánto",
+   "start": 0.930416,
+   "end": 1.136957
+  },
+  {
+   "text": "falta",
+   "start": 1.158708,
+   "end": 1.430458
+  },
+  {
+   "text": "para",
+   "start": 1.495666,
+   "end": 1.636957
+  },
+  {
+   "text": "la",
+   "start": 1.647833,
+   "end": 1.713041
+  },
+  {
+   "text": "pared",
+   "start": 1.77825,
+   "end": 2.05
+  },
+  {
+   "text": "si",
+   "start": 2.267375,
+   "end": 2.376083
+  },
+  {
+   "text": "atrás",
+   "start": 2.386958,
+   "end": 2.702166
+  },
+  {
+   "text": "no",
+   "start": 2.723916,
+   "end": 2.832624
+  },
+  {
+   "text": "tiene",
+   "start": 2.908708,
+   "end": 3.093499
+  },
+  {
+   "text": "ojos",
+   "start": 3.126083,
+   "end": 3.528249
+  }
+ ]
+}

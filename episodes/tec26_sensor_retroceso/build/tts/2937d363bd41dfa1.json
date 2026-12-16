@@ -1,0 +1,66 @@
+{
+ "text": "Ojo: un poste delgado o la nieve pueden devolver muy poco eco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ojo",
+   "start": 0.093458,
+   "end": 0.408666
+  },
+  {
+   "text": "un",
+   "start": 0.658708,
+   "end": 0.810874
+  },
+  {
+   "text": "poste",
+   "start": 0.832625,
+   "end": 1.060875
+  },
+  {
+   "text": "delgado",
+   "start": 1.082625,
+   "end": 1.452208
+  },
+  {
+   "text": "o",
+   "start": 1.495666,
+   "end": 1.539124
+  },
+  {
+   "text": "la",
+   "start": 1.560875,
+   "end": 1.647833
+  },
+  {
+   "text": "nieve",
+   "start": 1.680416,
+   "end": 1.919541
+  },
+  {
+   "text": "pueden",
+   "start": 2.006541,
+   "end": 2.202207
+  },
+  {
+   "text": "devolver",
+   "start": 2.245666,
+   "end": 2.615249
+  },
+  {
+   "text": "muy",
+   "start": 2.647833,
+   "end": 2.832624
+  },
+  {
+   "text": "poco",
+   "start": 2.919583,
+   "end": 3.136958
+  },
+  {
+   "text": "eco",
+   "start": 3.191291,
+   "end": 3.430416
+  }
+ ]
+}

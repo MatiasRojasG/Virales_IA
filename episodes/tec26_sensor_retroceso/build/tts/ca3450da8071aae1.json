@@ -1,0 +1,36 @@
+{
+ "text": "La pared está a un metro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "pared",
+   "start": 0.27825,
+   "end": 0.495625
+  },
+  {
+   "text": "está",
+   "start": 0.506541,
+   "end": 0.745666
+  },
+  {
+   "text": "a",
+   "start": 0.767375,
+   "end": 0.77825
+  },
+  {
+   "text": "un",
+   "start": 0.82175,
+   "end": 0.930458
+  },
+  {
+   "text": "metro",
+   "start": 0.963041,
+   "end": 1.256499
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Por eso igual hay que mirar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "eso",
+   "start": 0.234791,
+   "end": 0.408707
+  },
+  {
+   "text": "igual",
+   "start": 0.452166,
+   "end": 0.713041
+  },
+  {
+   "text": "hay",
+   "start": 0.713041,
+   "end": 0.799999
+  },
+  {
+   "text": "que",
+   "start": 0.865208,
+   "end": 0.930416
+  },
+  {
+   "text": "mirar",
+   "start": 0.952166,
+   "end": 1.278249
+  }
+ ]
+}

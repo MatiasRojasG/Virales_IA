@@ -1,0 +1,56 @@
+{
+ "text": "El sonido choca con la pared… y vuelve: un eco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "sonido",
+   "start": 0.245666,
+   "end": 0.560874
+  },
+  {
+   "text": "choca",
+   "start": 0.636958,
+   "end": 0.854333
+  },
+  {
+   "text": "con",
+   "start": 0.908708,
+   "end": 0.984791
+  },
+  {
+   "text": "la",
+   "start": 1.006541,
+   "end": 1.060874
+  },
+  {
+   "text": "pared",
+   "start": 1.126083,
+   "end": 1.386958
+  },
+  {
+   "text": "y",
+   "start": 1.593458,
+   "end": 1.647791
+  },
+  {
+   "text": "vuelve",
+   "start": 1.691291,
+   "end": 2.049999
+  },
+  {
+   "text": "un",
+   "start": 2.223916,
+   "end": 2.332624
+  },
+  {
+   "text": "eco",
+   "start": 2.343458,
+   "end": 2.604333
+  }
+ ]
+}

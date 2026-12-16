@@ -1,0 +1,51 @@
+{
+ "text": "En muchos autos, a unos treinta centímetros, es continuo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "muchos",
+   "start": 0.250458,
+   "end": 0.580666
+  },
+  {
+   "text": "autos",
+   "start": 0.580666,
+   "end": 0.958041
+  },
+  {
+   "text": "a",
+   "start": 1.217458,
+   "end": 1.276416
+  },
+  {
+   "text": "unos",
+   "start": 1.323583,
+   "end": 1.571208
+  },
+  {
+   "text": "treinta",
+   "start": 1.618416,
+   "end": 1.924999
+  },
+  {
+   "text": "centímetros",
+   "start": 1.936791,
+   "end": 2.620749
+  },
+  {
+   "text": "es",
+   "start": 2.844791,
+   "end": 2.974499
+  },
+  {
+   "text": "continuo",
+   "start": 3.021708,
+   "end": 3.505208
+  }
+ ]
+}

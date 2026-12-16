@@ -1,0 +1,41 @@
+{
+ "text": "Y lo mide muchas veces por segundo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "lo",
+   "start": 0.180416,
+   "end": 0.256499
+  },
+  {
+   "text": "mide",
+   "start": 0.27825,
+   "end": 0.463041
+  },
+  {
+   "text": "muchas",
+   "start": 0.495666,
+   "end": 0.821749
+  },
+  {
+   "text": "veces",
+   "start": 0.843458,
+   "end": 1.093458
+  },
+  {
+   "text": "por",
+   "start": 1.158708,
+   "end": 1.245666
+  },
+  {
+   "text": "segundo",
+   "start": 1.27825,
+   "end": 1.658666
+  }
+ ]
+}

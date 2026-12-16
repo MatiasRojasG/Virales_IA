@@ -1,0 +1,56 @@
+{
+ "text": "Lanza un grito, escucha el eco… y cronometra la vuelta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lanza",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "un",
+   "start": 0.484791,
+   "end": 0.582624
+  },
+  {
+   "text": "grito",
+   "start": 0.604333,
+   "end": 0.908666
+  },
+  {
+   "text": "escucha",
+   "start": 1.147833,
+   "end": 1.539124
+  },
+  {
+   "text": "el",
+   "start": 1.593458,
+   "end": 1.647791
+  },
+  {
+   "text": "eco",
+   "start": 1.658708,
+   "end": 1.919583
+  },
+  {
+   "text": "y",
+   "start": 2.169583,
+   "end": 2.223916
+  },
+  {
+   "text": "cronometra",
+   "start": 2.289125,
+   "end": 2.789125
+  },
+  {
+   "text": "la",
+   "start": 2.810875,
+   "end": 2.876083
+  },
+  {
+   "text": "vuelta",
+   "start": 2.908708,
+   "end": 3.245666
+  }
+ ]
+}

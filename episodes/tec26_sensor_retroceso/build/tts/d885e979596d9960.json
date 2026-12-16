@@ -1,0 +1,41 @@
+{
+ "text": "Y el mismo sensor se queda escuchando.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "el",
+   "start": 0.180416,
+   "end": 0.289124
+  },
+  {
+   "text": "mismo",
+   "start": 0.310875,
+   "end": 0.55
+  },
+  {
+   "text": "sensor",
+   "start": 0.582625,
+   "end": 0.908708
+  },
+  {
+   "text": "se",
+   "start": 0.941291,
+   "end": 1.039124
+  },
+  {
+   "text": "queda",
+   "start": 1.115208,
+   "end": 1.267374
+  },
+  {
+   "text": "escuchando",
+   "start": 1.289125,
+   "end": 1.789125
+  }
+ ]
+}

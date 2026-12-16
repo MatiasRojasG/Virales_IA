@@ -1,0 +1,56 @@
+{
+ "text": "Por eso el sensor ayuda… pero igual hay que mirar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.376082
+  },
+  {
+   "text": "el",
+   "start": 0.386958,
+   "end": 0.452166
+  },
+  {
+   "text": "sensor",
+   "start": 0.473916,
+   "end": 0.756541
+  },
+  {
+   "text": "ayuda",
+   "start": 0.756541,
+   "end": 1.147832
+  },
+  {
+   "text": "pero",
+   "start": 1.408708,
+   "end": 1.528291
+  },
+  {
+   "text": "igual",
+   "start": 1.560875,
+   "end": 1.82175
+  },
+  {
+   "text": "hay",
+   "start": 1.82175,
+   "end": 1.908708
+  },
+  {
+   "text": "que",
+   "start": 1.973916,
+   "end": 2.039124
+  },
+  {
+   "text": "mirar",
+   "start": 2.060875,
+   "end": 2.386958
+  }
+ ]
+}

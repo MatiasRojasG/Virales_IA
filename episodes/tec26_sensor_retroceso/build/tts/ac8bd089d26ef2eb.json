@@ -1,0 +1,16 @@
+{
+ "text": "Es ultrasonido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "ultrasonido",
+   "start": 0.245666,
+   "end": 0.854374
+  }
+ ]
+}

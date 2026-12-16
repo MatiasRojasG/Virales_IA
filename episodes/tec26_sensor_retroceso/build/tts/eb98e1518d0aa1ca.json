@@ -1,0 +1,41 @@
+{
+ "text": "Mira el parachoques: esos circulitos son sensores.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Mira",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "el",
+   "start": 0.332625,
+   "end": 0.386958
+  },
+  {
+   "text": "parachoques",
+   "start": 0.441291,
+   "end": 1.006499
+  },
+  {
+   "text": "esos",
+   "start": 1.256541,
+   "end": 1.484791
+  },
+  {
+   "text": "circulitos",
+   "start": 1.484791,
+   "end": 2.028249
+  },
+  {
+   "text": "son",
+   "start": 2.02825,
+   "end": 2.213041
+  },
+  {
+   "text": "sensores",
+   "start": 2.223916,
+   "end": 2.789124
+  }
+ ]
+}

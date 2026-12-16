@@ -1,0 +1,23 @@
+[hook] (  0.1s –   6.7s)
+Retrocedes… y el pitido se acelera. ¿Cómo sabe el auto cuánto falta para la pared… si atrás no tiene ojos?
+
+[sensores] (  6.7s –  10.0s)
+Mira el parachoques: esos circulitos son sensores.
+
+[grito] ( 10.0s –  19.9s)
+Cada uno lanza un sonido… tan agudo que no lo oyes. Tu oído llega a unas veinte mil vibraciones por segundo; el sensor, a más de cuarenta mil. Es ultrasonido.
+
+[eco] ( 19.9s –  23.5s)
+El sonido choca con la pared… y vuelve al sensor: un eco.
+
+[tiempo] ( 23.5s –  38.6s)
+¿Y cómo saca los centímetros? Con un cronómetro. El sonido viaja a unos 343 metros por segundo. Si el eco tarda unas seis milésimas, recorrió dos metros: uno de ida… y uno de vuelta. La pared está a un metro.
+
+[pitido] ( 38.6s –  48.1s)
+Y mide así muchas veces por segundo: más cerca, el eco vuelve antes… y el pitido se acelera. En muchos autos, a unos treinta centímetros, es continuo.
+
+[limite] ( 48.1s –  53.7s)
+Ojo: un poste delgado o la nieve pueden devolver muy poco eco. Por eso igual hay que mirar.
+
+[cierre] ( 53.7s –  59.3s)
+¿Cómo sabe a cuánto está la pared? Lanza un sonido, escucha el eco… y cronometra la vuelta.

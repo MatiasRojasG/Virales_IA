@@ -1,0 +1,31 @@
+{
+ "text": "¿Y cómo saca los centímetros?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "cómo",
+   "start": 0.223916,
+   "end": 0.419582
+  },
+  {
+   "text": "saca",
+   "start": 0.441291,
+   "end": 0.702166
+  },
+  {
+   "text": "los",
+   "start": 0.723916,
+   "end": 0.832624
+  },
+  {
+   "text": "centímetros",
+   "start": 0.832625,
+   "end": 1.484791
+  }
+ ]
+}

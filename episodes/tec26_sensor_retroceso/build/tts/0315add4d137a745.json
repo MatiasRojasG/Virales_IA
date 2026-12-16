@@ -1,0 +1,61 @@
+{
+ "text": "Más cerca, el eco vuelve antes… y el pitido se acelera.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Más",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "cerca",
+   "start": 0.310875,
+   "end": 0.691291
+  },
+  {
+   "text": "el",
+   "start": 0.919583,
+   "end": 1.028249
+  },
+  {
+   "text": "eco",
+   "start": 1.02825,
+   "end": 1.213041
+  },
+  {
+   "text": "vuelve",
+   "start": 1.245666,
+   "end": 1.495666
+  },
+  {
+   "text": "antes",
+   "start": 1.517375,
+   "end": 1.876083
+  },
+  {
+   "text": "y",
+   "start": 2.115208,
+   "end": 2.191291
+  },
+  {
+   "text": "el",
+   "start": 2.191291,
+   "end": 2.289124
+  },
+  {
+   "text": "pitido",
+   "start": 2.343458,
+   "end": 2.669541
+  },
+  {
+   "text": "se",
+   "start": 2.691291,
+   "end": 2.767374
+  },
+  {
+   "text": "acelera",
+   "start": 2.767375,
+   "end": 3.213041
+  }
+ ]
+}
