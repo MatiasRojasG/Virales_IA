@@ -38,3 +38,9 @@ Animación original de stheq.ia.
 - Volumen: −14,5 LUFS integrado, pico −2,7 dBFS.
 - Hoja de cuadros cada 3 s: `output/hoja_qc.png` (sin solapamientos; todo entre y≈480 y 1300).
 - Ritmo: ≈ 165 palabras en 59,9 s con pausas diseñadas (≈ 3,3 palabras/s al hablar). Subtítulos alineados por palabra con la síntesis. No puedo escuchar el audio: verificado con métricas.
+
+## Publicación
+Programado en Metricool (stheticIA, blogId 8154202) con el commit 3325659:
+- Instagram Reel: 17 dic 2026, 12:00 (America/Santiago) — id 472726674, con portada.
+- YouTube Short: 17 dic 2026, 16:00 (America/Santiago) — id 472726813.
+- Carrusel de noticias 17-dic (commit f60236c): Instagram, 10:00 — id 472725294 (5 noticias: Samsung Texas, Apple–Micron, demanda de 4 estados a empresas de IA, ataque al Departamento de Justicia, pacto de IA de la Casa Blanca).
