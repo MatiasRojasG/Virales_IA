@@ -1,0 +1,131 @@
+{
+ "fecha": "17 DIC 2026",
+ "hora_publicacion": "2026-12-17 10:00 America/Santiago (13:00 UTC); ventana de noticias desde 2026-12-16 13:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/oblea.jpg",
+   "img/corte.jpg",
+   "img/doj.jpg",
+   "img/casablanca.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "CHIPS",
+   "titulo": "Samsung triplica su apuesta por fabricar chips en Texas",
+   "texto": "La empresa subirá su inversión en Texas hasta US$ 133.000 millones y construirá tres fábricas más en Taylor, para chips de 2 nanómetros o más avanzados. Antes había comprometido más de US$ 37.000 millones.",
+   "importa": "Según Reuters, responde a la presión del gobierno de EE. UU. por fabricar más chips allí. Samsung no dio fechas de producción para las nuevas plantas.",
+   "fuente": "Samsung vía Reuters y CNBC · 16 dic 2026",
+   "publicada": "2026-12-16 (anuncio de Samsung; Reuters, CNBC y Korea JoongAng Daily del 16 dic)",
+   "img": "img/oblea.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Obleas de silicio, la base de los chips (referencia)",
+   "credito": "Stahlkocher · CC BY-SA 3.0 · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "Apple comprará a Micron memoria hecha en EE. UU.",
+   "texto": "Las dos empresas anunciaron compromisos por unos US$ 8.500 millones para memoria que irá en los módems 5G propios de Apple. Se fabricará en Virginia desde 2028.",
+   "importa": "Sería la primera producción en EE. UU. de la memoria LPDDR5X, la que usan los celulares. Micron invertirá más de US$ 1.000 millones en ampliar esa planta.",
+   "fuente": "Apple Newsroom y Bloomberg · 16 dic 2026",
+   "publicada": "2026-12-16 (comunicado de Apple y Micron; Bloomberg y Tom's Hardware del 16 dic)",
+   "img": "img/micron_fab.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Fábrica de Micron en Taiwán (referencia)",
+   "credito": "Thingreenline4546 · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Cuatro estados de EE. UU. demandan a las grandes empresas de IA",
+   "texto": "Rhode Island, Nuevo México, Kentucky y Nuevo Hampshire piden a un tribunal frenar el entrenamiento de nuevos modelos «de alto riesgo». Demandan a OpenAI, Anthropic, Google, Meta, SpaceX y cuatro empresas chinas.",
+   "importa": "No piden dinero: quieren supervisores de seguridad y que el 10 % del cómputo vaya a investigar riesgos. Anthropic dijo que apoya más supervisión, pero no está de acuerdo con la demanda.",
+   "fuente": "NPR, CBS News y CNBC · 16 dic 2026",
+   "publicada": "2026-12-16 ≈ 14:27 UTC (demanda en el tribunal federal de Rhode Island; NPR, CBS y Yahoo del 16 dic)",
+   "img": "img/corte.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Tribunal en Providence (EE. UU.)",
+   "credito": "General Services Administration · Dominio público · Wikimedia Commons",
+   "url_fuente": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Hackean un sistema de alertas del Departamento de Justicia",
+   "texto": "El Departamento de Justicia confirmó un ataque a un sistema antiguo que estaba por dar de baja. La firma Gambit Security lo vinculó a una ola de ataques que usó IA para buscar servidores con una falla de Microsoft.",
+   "importa": "Según los investigadores, la IA ayudó sobre todo a encontrar blancos. Aún no se sabe cuántos datos se llevaron.",
+   "fuente": "CNBC y BleepingComputer · 16 dic 2026",
+   "publicada": "2026-12-16 (CNBC y BleepingComputer del 16 dic)",
+   "img": "img/doj.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Departamento de Justicia de EE. UU., Washington",
+   "credito": "G. Edward Johnson · CC BY 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "Microsoft y Amazon se suman al pacto de IA de la Casa Blanca",
+   "texto": "Trump anunció que ambas empresas firmarán el acuerdo voluntario sobre superinteligencia. Pide equipos internos de seguridad, auditorías independientes y supervisión del directorio.",
+   "importa": "Se suman a Alphabet, Nvidia, Anthropic, Meta, OpenAI y SpaceX, que firmaron en septiembre. Es voluntario: no hay sanciones si no se cumple.",
+   "fuente": "CNBC y AFP · 16–17 dic 2026",
+   "publicada": "2026-12-17 ≈ 00:40 UTC (mensaje de Trump en Truth Social; CNBC del 17 dic)",
+   "img": "img/casablanca.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "La Casa Blanca, Washington",
+   "credito": "Diego Delso · CC BY-SA 3.0 · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
