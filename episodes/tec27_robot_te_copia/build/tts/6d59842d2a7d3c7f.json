@@ -1,0 +1,71 @@
+{
+ "text": "Sus brazos son más cortos: si apunta adonde está tu mano… no llega.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sus",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "brazos",
+   "start": 0.332625,
+   "end": 0.626083
+  },
+  {
+   "text": "son",
+   "start": 0.626083,
+   "end": 0.767374
+  },
+  {
+   "text": "más",
+   "start": 0.789125,
+   "end": 0.952166
+  },
+  {
+   "text": "cortos",
+   "start": 1.006541,
+   "end": 1.354374
+  },
+  {
+   "text": "si",
+   "start": 1.582625,
+   "end": 1.669583
+  },
+  {
+   "text": "apunta",
+   "start": 1.680416,
+   "end": 2.017374
+  },
+  {
+   "text": "adonde",
+   "start": 2.060875,
+   "end": 2.310875
+  },
+  {
+   "text": "está",
+   "start": 2.32175,
+   "end": 2.506541
+  },
+  {
+   "text": "tu",
+   "start": 2.57175,
+   "end": 2.636958
+  },
+  {
+   "text": "mano",
+   "start": 2.658708,
+   "end": 2.952166
+  },
+  {
+   "text": "no",
+   "start": 3.104333,
+   "end": 3.256499
+  },
+  {
+   "text": "llega",
+   "start": 3.310875,
+   "end": 3.604333
+  }
+ ]
+}

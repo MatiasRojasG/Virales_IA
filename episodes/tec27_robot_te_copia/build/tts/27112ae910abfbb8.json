@@ -1,0 +1,81 @@
+{
+ "text": "Mientras te imita, aprende: con hasta cuarenta demostraciones, hizo solo tareas como doblar un polerón.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Mientras",
+   "start": 0.097166,
+   "end": 0.462749
+  },
+  {
+   "text": "te",
+   "start": 0.498125,
+   "end": 0.5452909
+  },
+  {
+   "text": "imita",
+   "start": 0.60425,
+   "end": 0.958041
+  },
+  {
+   "text": "aprende",
+   "start": 1.1585,
+   "end": 1.606625
+  },
+  {
+   "text": "con",
+   "start": 1.889625,
+   "end": 1.99575
+  },
+  {
+   "text": "hasta",
+   "start": 2.007541,
+   "end": 2.219791
+  },
+  {
+   "text": "cuarenta",
+   "start": 2.290583,
+   "end": 2.620791
+  },
+  {
+   "text": "demostraciones",
+   "start": 2.644333,
+   "end": 3.434416
+  },
+  {
+   "text": "hizo",
+   "start": 3.717458,
+   "end": 3.929708
+  },
+  {
+   "text": "solo",
+   "start": 3.965083,
+   "end": 4.212708
+  },
+  {
+   "text": "tareas",
+   "start": 4.2835,
+   "end": 4.637291
+  },
+  {
+   "text": "como",
+   "start": 4.684416,
+   "end": 4.861291
+  },
+  {
+   "text": "doblar",
+   "start": 4.896708,
+   "end": 5.191499
+  },
+  {
+   "text": "un",
+   "start": 5.203291,
+   "end": 5.356582
+  },
+  {
+   "text": "polerón",
+   "start": 5.356583,
+   "end": 5.781124
+  }
+ ]
+}

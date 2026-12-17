@@ -1,0 +1,56 @@
+{
+ "text": "Ahí está lo difícil: si copia sin pensar… se cae.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahí",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "está",
+   "start": 0.32175,
+   "end": 0.55
+  },
+  {
+   "text": "lo",
+   "start": 0.57175,
+   "end": 0.647833
+  },
+  {
+   "text": "difícil",
+   "start": 0.669583,
+   "end": 1.136958
+  },
+  {
+   "text": "si",
+   "start": 1.354333,
+   "end": 1.473916
+  },
+  {
+   "text": "copia",
+   "start": 1.539125,
+   "end": 1.77825
+  },
+  {
+   "text": "sin",
+   "start": 1.789125,
+   "end": 1.984791
+  },
+  {
+   "text": "pensar",
+   "start": 1.984791,
+   "end": 2.321749
+  },
+  {
+   "text": "se",
+   "start": 2.52825,
+   "end": 2.669541
+  },
+  {
+   "text": "cae",
+   "start": 2.756541,
+   "end": 2.963082
+  }
+ ]
+}

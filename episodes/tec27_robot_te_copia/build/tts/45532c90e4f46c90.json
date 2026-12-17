@@ -1,0 +1,51 @@
+{
+ "text": "Levantas el brazo… y el robot lo levanta contigo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Levantas",
+   "start": 0.093458,
+   "end": 0.549999
+  },
+  {
+   "text": "el",
+   "start": 0.55,
+   "end": 0.615208
+  },
+  {
+   "text": "brazo",
+   "start": 0.636958,
+   "end": 0.941291
+  },
+  {
+   "text": "y",
+   "start": 1.202166,
+   "end": 1.267374
+  },
+  {
+   "text": "el",
+   "start": 1.27825,
+   "end": 1.376083
+  },
+  {
+   "text": "robot",
+   "start": 1.386958,
+   "end": 1.680416
+  },
+  {
+   "text": "lo",
+   "start": 1.713041,
+   "end": 1.799999
+  },
+  {
+   "text": "levanta",
+   "start": 1.82175,
+   "end": 2.147833
+  },
+  {
+   "text": "contigo",
+   "start": 2.202166,
+   "end": 2.626082
+  }
+ ]
+}

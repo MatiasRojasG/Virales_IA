@@ -1,0 +1,56 @@
+{
+ "text": "Todavía es investigación… pero así un robot aprende de nosotros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Todavía",
+   "start": 0.093458,
+   "end": 0.463041
+  },
+  {
+   "text": "es",
+   "start": 0.506541,
+   "end": 0.593499
+  },
+  {
+   "text": "investigación",
+   "start": 0.626083,
+   "end": 1.310874
+  },
+  {
+   "text": "pero",
+   "start": 1.593458,
+   "end": 1.702166
+  },
+  {
+   "text": "así",
+   "start": 1.702166,
+   "end": 1.919541
+  },
+  {
+   "text": "un",
+   "start": 1.952166,
+   "end": 2.049999
+  },
+  {
+   "text": "robot",
+   "start": 2.060875,
+   "end": 2.3435
+  },
+  {
+   "text": "aprende",
+   "start": 2.354333,
+   "end": 2.713041
+  },
+  {
+   "text": "de",
+   "start": 2.734791,
+   "end": 2.810874
+  },
+  {
+   "text": "nosotros",
+   "start": 2.843458,
+   "end": 3.386916
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Así que no copia dónde está tu mano: copia tus ángulos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "que",
+   "start": 0.397833,
+   "end": 0.463041
+  },
+  {
+   "text": "no",
+   "start": 0.495666,
+   "end": 0.571749
+  },
+  {
+   "text": "copia",
+   "start": 0.636958,
+   "end": 0.886958
+  },
+  {
+   "text": "dónde",
+   "start": 0.919583,
+   "end": 1.115249
+  },
+  {
+   "text": "está",
+   "start": 1.126083,
+   "end": 1.310874
+  },
+  {
+   "text": "tu",
+   "start": 1.376083,
+   "end": 1.441291
+  },
+  {
+   "text": "mano",
+   "start": 1.463041,
+   "end": 1.745666
+  },
+  {
+   "text": "copia",
+   "start": 1.973916,
+   "end": 2.223916
+  },
+  {
+   "text": "tus",
+   "start": 2.27825,
+   "end": 2.441291
+  },
+  {
+   "text": "ángulos",
+   "start": 2.441291,
+   "end": 2.919541
+  }
+ ]
+}

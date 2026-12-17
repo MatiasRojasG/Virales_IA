@@ -1,0 +1,46 @@
+{
+ "text": "Aún es investigación… pero así aprende de nosotros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Aún",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "es",
+   "start": 0.32175,
+   "end": 0.452166
+  },
+  {
+   "text": "investigación",
+   "start": 0.473916,
+   "end": 1.158707
+  },
+  {
+   "text": "pero",
+   "start": 1.452166,
+   "end": 1.560874
+  },
+  {
+   "text": "así",
+   "start": 1.560875,
+   "end": 1.767416
+  },
+  {
+   "text": "aprende",
+   "start": 1.789125,
+   "end": 2.136958
+  },
+  {
+   "text": "de",
+   "start": 2.158708,
+   "end": 2.234791
+  },
+  {
+   "text": "nosotros",
+   "start": 2.267375,
+   "end": 2.8
+  }
+ ]
+}

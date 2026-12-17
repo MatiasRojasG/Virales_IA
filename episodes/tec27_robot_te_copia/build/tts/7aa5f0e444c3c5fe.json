@@ -1,0 +1,36 @@
+{
+ "text": "En Stanford, veinticinco veces por segundo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "Stanford",
+   "start": 0.226875,
+   "end": 0.710375
+  },
+  {
+   "text": "veinticinco",
+   "start": 0.993416,
+   "end": 1.559457
+  },
+  {
+   "text": "veces",
+   "start": 1.583,
+   "end": 1.877791
+  },
+  {
+   "text": "por",
+   "start": 1.948583,
+   "end": 2.042916
+  },
+  {
+   "text": "segundo",
+   "start": 2.078291,
+   "end": 2.502832
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[hook] (  0.1s –   5.9s)
+Levantas el brazo… y el robot lo levanta contigo. ¿Cómo sabe qué hacer… si nadie se lo programó?
+
+[puntos] (  5.9s –  15.9s)
+Primero, una cámara te mira. Una IA busca tus puntos clave: hombros, codos, rodillas… y arma tu esqueleto. En Stanford, 25 veces por segundo.
+
+[problema] ( 15.9s –  21.9s)
+Pero el robot no tiene tu cuerpo. Sus brazos son más cortos: si apunta adonde está tu mano… no llega.
+
+[angulos] ( 21.9s –  30.5s)
+Así que no copia dónde está tu mano: copia tus ángulos. Si tu codo se dobla noventa grados, el suyo también: traduce tu movimiento a su cuerpo.
+
+[piernas] ( 30.5s –  35.2s)
+¿Y las piernas? Ahí está lo difícil: si copia sin pensar… se cae.
+
+[cerebro] ( 35.2s –  45.2s)
+Por eso tiene un cerebro de equilibrio, entrenado en simulación. Robots virtuales practicaron con unas 40 horas de movimientos humanos… hasta seguir tus poses sin caerse.
+
+[sirve] ( 45.2s –  53.5s)
+Y mientras te imita, aprende: con hasta cuarenta ejemplos, dobló un polerón solo. Aún es investigación… pero así aprende de nosotros.
+
+[cierre] ( 53.5s –  59.3s)
+¿Cómo te copia? Ve tus puntos, traduce tus ángulos… y un cerebro entrenado lo mantiene de pie.

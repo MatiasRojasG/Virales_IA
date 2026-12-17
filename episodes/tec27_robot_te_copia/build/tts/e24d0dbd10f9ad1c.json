@@ -1,0 +1,81 @@
+{
+ "text": "Sus brazos son más cortos… si busca el punto exacto de tu mano, no llega.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sus",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "brazos",
+   "start": 0.343458,
+   "end": 0.636916
+  },
+  {
+   "text": "son",
+   "start": 0.636958,
+   "end": 0.789124
+  },
+  {
+   "text": "más",
+   "start": 0.810875,
+   "end": 0.973916
+  },
+  {
+   "text": "cortos",
+   "start": 1.02825,
+   "end": 1.376083
+  },
+  {
+   "text": "si",
+   "start": 1.636958,
+   "end": 1.756541
+  },
+  {
+   "text": "busca",
+   "start": 1.8,
+   "end": 2.060875
+  },
+  {
+   "text": "el",
+   "start": 2.07175,
+   "end": 2.126083
+  },
+  {
+   "text": "punto",
+   "start": 2.202166,
+   "end": 2.408707
+  },
+  {
+   "text": "exacto",
+   "start": 2.408708,
+   "end": 2.789124
+  },
+  {
+   "text": "de",
+   "start": 2.810875,
+   "end": 2.876083
+  },
+  {
+   "text": "tu",
+   "start": 2.941291,
+   "end": 2.995624
+  },
+  {
+   "text": "mano",
+   "start": 3.017375,
+   "end": 3.310833
+  },
+  {
+   "text": "no",
+   "start": 3.473916,
+   "end": 3.636957
+  },
+  {
+   "text": "llega",
+   "start": 3.691291,
+   "end": 3.973916
+  }
+ ]
+}

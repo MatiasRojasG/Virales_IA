@@ -1,0 +1,71 @@
+{
+ "text": "Una IA busca tus puntos clave: hombros, codos, rodillas… y arma tu esqueleto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.095125,
+   "end": 0.258166
+  },
+  {
+   "text": "IA",
+   "start": 0.29075,
+   "end": 0.432041
+  },
+  {
+   "text": "busca",
+   "start": 0.464666,
+   "end": 0.714666
+  },
+  {
+   "text": "tus",
+   "start": 0.769041,
+   "end": 0.877749
+  },
+  {
+   "text": "puntos",
+   "start": 0.953791,
+   "end": 1.214666
+  },
+  {
+   "text": "clave",
+   "start": 1.258166,
+   "end": 1.540791
+  },
+  {
+   "text": "hombros",
+   "start": 1.79075,
+   "end": 2.149458
+  },
+  {
+   "text": "codos",
+   "start": 2.388583,
+   "end": 2.725541
+  },
+  {
+   "text": "rodillas",
+   "start": 2.975541,
+   "end": 3.464666
+  },
+  {
+   "text": "y",
+   "start": 3.682083,
+   "end": 3.769041
+  },
+  {
+   "text": "arma",
+   "start": 3.79075,
+   "end": 4.008125
+  },
+  {
+   "text": "tu",
+   "start": 4.073375,
+   "end": 4.106
+  },
+  {
+   "text": "esqueleto",
+   "start": 4.127708,
+   "end": 4.595083
+  }
+ ]
+}

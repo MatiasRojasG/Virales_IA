@@ -1,0 +1,36 @@
+{
+ "text": "hasta seguir tus poses sin caerse.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "hasta",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "seguir",
+   "start": 0.332625,
+   "end": 0.604375
+  },
+  {
+   "text": "tus",
+   "start": 0.669583,
+   "end": 0.789166
+  },
+  {
+   "text": "poses",
+   "start": 0.854333,
+   "end": 1.115208
+  },
+  {
+   "text": "sin",
+   "start": 1.115208,
+   "end": 1.299999
+  },
+  {
+   "text": "caerse",
+   "start": 1.3,
+   "end": 1.658708
+  }
+ ]
+}

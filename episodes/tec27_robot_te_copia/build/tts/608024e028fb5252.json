@@ -1,0 +1,71 @@
+{
+ "text": "Y mientras te imita, aprende: con hasta cuarenta ejemplos, dobló un polerón solo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "mientras",
+   "start": 0.1915,
+   "end": 0.5335
+  },
+  {
+   "text": "te",
+   "start": 0.568875,
+   "end": 0.6160409
+  },
+  {
+   "text": "imita",
+   "start": 0.675,
+   "end": 1.028791
+  },
+  {
+   "text": "aprende",
+   "start": 1.22925,
+   "end": 1.677375
+  },
+  {
+   "text": "con",
+   "start": 1.960375,
+   "end": 2.078291
+  },
+  {
+   "text": "hasta",
+   "start": 2.090083,
+   "end": 2.302333
+  },
+  {
+   "text": "cuarenta",
+   "start": 2.373125,
+   "end": 2.667916
+  },
+  {
+   "text": "ejemplos",
+   "start": 2.679708,
+   "end": 3.163208
+  },
+  {
+   "text": "dobló",
+   "start": 3.458,
+   "end": 3.717416
+  },
+  {
+   "text": "un",
+   "start": 3.72925,
+   "end": 3.894333
+  },
+  {
+   "text": "polerón",
+   "start": 3.906125,
+   "end": 4.2835
+  },
+  {
+   "text": "solo",
+   "start": 4.330666,
+   "end": 4.613666
+  }
+ ]
+}

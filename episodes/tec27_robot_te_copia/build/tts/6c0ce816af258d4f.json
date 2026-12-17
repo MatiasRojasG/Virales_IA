@@ -1,0 +1,56 @@
+{
+ "text": "Robots virtuales practicaron con unas cuarenta horas de movimientos humanos…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Robots",
+   "start": 0.097166,
+   "end": 0.498124
+  },
+  {
+   "text": "virtuales",
+   "start": 0.521708,
+   "end": 0.969833
+  },
+  {
+   "text": "practicaron",
+   "start": 1.028791,
+   "end": 1.582999
+  },
+  {
+   "text": "con",
+   "start": 1.583,
+   "end": 1.700916
+  },
+  {
+   "text": "unas",
+   "start": 1.71275,
+   "end": 1.925
+  },
+  {
+   "text": "cuarenta",
+   "start": 1.972166,
+   "end": 2.337749
+  },
+  {
+   "text": "horas",
+   "start": 2.384916,
+   "end": 2.620749
+  },
+  {
+   "text": "de",
+   "start": 2.644333,
+   "end": 2.703291
+  },
+  {
+   "text": "movimientos",
+   "start": 2.726875,
+   "end": 3.340083
+  },
+  {
+   "text": "humanos",
+   "start": 3.351875,
+   "end": 3.858958
+  }
+ ]
+}

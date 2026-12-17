@@ -1,0 +1,56 @@
+{
+ "text": "Por eso tiene un cerebro de equilibrio, entrenado en simulación.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.386957
+  },
+  {
+   "text": "tiene",
+   "start": 0.463041,
+   "end": 0.647832
+  },
+  {
+   "text": "un",
+   "start": 0.680416,
+   "end": 0.778249
+  },
+  {
+   "text": "cerebro",
+   "start": 0.8,
+   "end": 1.136958
+  },
+  {
+   "text": "de",
+   "start": 1.169583,
+   "end": 1.213041
+  },
+  {
+   "text": "equilibrio",
+   "start": 1.27825,
+   "end": 1.7565
+  },
+  {
+   "text": "entrenado",
+   "start": 2.017375,
+   "end": 2.495625
+  },
+  {
+   "text": "en",
+   "start": 2.517375,
+   "end": 2.593458
+  },
+  {
+   "text": "simulación",
+   "start": 2.615208,
+   "end": 3.169541
+  }
+ ]
+}

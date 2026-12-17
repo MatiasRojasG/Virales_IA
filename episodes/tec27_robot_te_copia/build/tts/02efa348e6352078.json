@@ -1,0 +1,41 @@
+{
+ "text": "Es traducir tu movimiento a su cuerpo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "traducir",
+   "start": 0.256541,
+   "end": 0.647832
+  },
+  {
+   "text": "tu",
+   "start": 0.723916,
+   "end": 0.778249
+  },
+  {
+   "text": "movimiento",
+   "start": 0.789125,
+   "end": 1.2565
+  },
+  {
+   "text": "a",
+   "start": 1.256541,
+   "end": 1.299999
+  },
+  {
+   "text": "su",
+   "start": 1.310875,
+   "end": 1.397833
+  },
+  {
+   "text": "cuerpo",
+   "start": 1.452166,
+   "end": 1.745624
+  }
+ ]
+}

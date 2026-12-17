@@ -1,0 +1,21 @@
+{
+ "text": "¿Y las piernas?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "las",
+   "start": 0.180416,
+   "end": 0.343457
+  },
+  {
+   "text": "piernas",
+   "start": 0.408708,
+   "end": 0.810874
+  }
+ ]
+}

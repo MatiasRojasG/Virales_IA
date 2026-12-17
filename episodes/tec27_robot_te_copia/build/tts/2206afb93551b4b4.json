@@ -1,0 +1,51 @@
+{
+ "text": "En un sistema de Stanford, veinticinco veces por segundo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "un",
+   "start": 0.238666,
+   "end": 0.356582
+  },
+  {
+   "text": "sistema",
+   "start": 0.380208,
+   "end": 0.769374
+  },
+  {
+   "text": "de",
+   "start": 0.792916,
+   "end": 0.8400819
+  },
+  {
+   "text": "Stanford",
+   "start": 0.851875,
+   "end": 1.311791
+  },
+  {
+   "text": "veinticinco",
+   "start": 1.606583,
+   "end": 2.160833
+  },
+  {
+   "text": "veces",
+   "start": 2.184416,
+   "end": 2.490999
+  },
+  {
+   "text": "por",
+   "start": 2.561791,
+   "end": 2.656124
+  },
+  {
+   "text": "segundo",
+   "start": 2.6915,
+   "end": 3.10425
+  }
+ ]
+}

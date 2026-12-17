@@ -1,0 +1,76 @@
+{
+ "text": "Ve tus puntos, traduce tus ángulos… y un cerebro entrenado lo mantiene de pie.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ve",
+   "start": 0.095125,
+   "end": 0.192958
+  },
+  {
+   "text": "tus",
+   "start": 0.258166,
+   "end": 0.366874
+  },
+  {
+   "text": "puntos",
+   "start": 0.442916,
+   "end": 0.801624
+  },
+  {
+   "text": "traduce",
+   "start": 1.0625,
+   "end": 1.399458
+  },
+  {
+   "text": "tus",
+   "start": 1.453791,
+   "end": 1.616832
+  },
+  {
+   "text": "ángulos",
+   "start": 1.616833,
+   "end": 2.062499
+  },
+  {
+   "text": "y",
+   "start": 2.323375,
+   "end": 2.399458
+  },
+  {
+   "text": "un",
+   "start": 2.421208,
+   "end": 2.540791
+  },
+  {
+   "text": "cerebro",
+   "start": 2.5625,
+   "end": 2.866833
+  },
+  {
+   "text": "entrenado",
+   "start": 2.877708,
+   "end": 3.355958
+  },
+  {
+   "text": "lo",
+   "start": 3.377708,
+   "end": 3.453791
+  },
+  {
+   "text": "mantiene",
+   "start": 3.475541,
+   "end": 3.888582
+  },
+  {
+   "text": "de",
+   "start": 3.921208,
+   "end": 3.997291
+  },
+  {
+   "text": "pie",
+   "start": 4.073375,
+   "end": 4.214666
+  }
+ ]
+}

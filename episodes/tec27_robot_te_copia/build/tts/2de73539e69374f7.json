@@ -1,0 +1,21 @@
+{
+ "text": "¿Y para qué?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "para",
+   "start": 0.234791,
+   "end": 0.386957
+  },
+  {
+   "text": "qué",
+   "start": 0.452166,
+   "end": 0.571749
+  }
+ ]
+}
