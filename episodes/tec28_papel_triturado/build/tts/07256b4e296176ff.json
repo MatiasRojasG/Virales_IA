@@ -1,0 +1,46 @@
+{
+ "text": "Probarlas todas, una por una… no es opción.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Probarlas",
+   "start": 0.093458,
+   "end": 0.528249
+  },
+  {
+   "text": "todas",
+   "start": 0.582625,
+   "end": 0.908708
+  },
+  {
+   "text": "una",
+   "start": 1.136958,
+   "end": 1.289124
+  },
+  {
+   "text": "por",
+   "start": 1.354333,
+   "end": 1.441291
+  },
+  {
+   "text": "una",
+   "start": 1.452166,
+   "end": 1.713041
+  },
+  {
+   "text": "no",
+   "start": 1.886958,
+   "end": 2.060874
+  },
+  {
+   "text": "es",
+   "start": 2.093458,
+   "end": 2.234749
+  },
+  {
+   "text": "opción",
+   "start": 2.234791,
+   "end": 2.593499
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "Por eso, lo importante… se tritura en papel picado.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.473916
+  },
+  {
+   "text": "lo",
+   "start": 0.702166,
+   "end": 0.767374
+  },
+  {
+   "text": "importante",
+   "start": 0.8,
+   "end": 1.354333
+  },
+  {
+   "text": "se",
+   "start": 1.582625,
+   "end": 1.702208
+  },
+  {
+   "text": "tritura",
+   "start": 1.77825,
+   "end": 2.093458
+  },
+  {
+   "text": "en",
+   "start": 2.115208,
+   "end": 2.223916
+  },
+  {
+   "text": "papel",
+   "start": 2.223916,
+   "end": 2.463041
+  },
+  {
+   "text": "picado",
+   "start": 2.517375,
+   "end": 2.854333
+  }
+ ]
+}

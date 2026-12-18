@@ -1,0 +1,20 @@
+[hook] (  0.1s –   5.9s)
+Tu hoja confidencial pasó por la trituradora… y quedó en tiras. ¿Alguien podría volver a armarla?
+
+[problema] (  5.9s –  12.3s)
+A mano, parece imposible. Con solo 20 tiras, hay más de dos trillones de formas de ordenarlas.
+
+[pista] ( 12.3s –  21.9s)
+Pero las tiras dejan una pista. La cuchilla parte cada letra: una mitad queda en una tira… y la otra, en la vecina. Los bordes que estaban juntos… calzan.
+
+[metodo] ( 21.9s –  31.3s)
+Entonces, el computador compara el borde de cada tira con todas las demás. Mientras más se parecen, mejor nota. Une primero las parejas más seguras… y sigue.
+
+[prueba] ( 31.3s –  38.9s)
+Lo probamos: 20 tiras, mezcladas al azar. Acertó las 19 uniones. La hoja quedó armada.
+
+[real] ( 38.9s –  50.4s)
+En 2011, una agencia del Pentágono le puso este desafío a casi 9.000 equipos. Ganó uno que juntó un programa que proponía parejas… con personas que las revisaban. En 33 días.
+
+[cierre] ( 50.4s –  58.3s)
+¿Se puede volver a armar? Si son tiras, sí: sus bordes la delatan. Por eso, lo importante… se tritura en papel picado.

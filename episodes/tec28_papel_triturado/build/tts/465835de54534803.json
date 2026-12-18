@@ -1,0 +1,36 @@
+{
+ "text": "Pero las tiras dejan una pista.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "las",
+   "start": 0.267375,
+   "end": 0.408666
+  },
+  {
+   "text": "tiras",
+   "start": 0.463041,
+   "end": 0.702166
+  },
+  {
+   "text": "dejan",
+   "start": 0.713041,
+   "end": 0.941291
+  },
+  {
+   "text": "una",
+   "start": 0.952166,
+   "end": 1.093457
+  },
+  {
+   "text": "pista",
+   "start": 1.158708,
+   "end": 1.463041
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "text": "Ganó uno que juntó un programa que proponía parejas… con personas que las revisaban.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ganó",
+   "start": 0.093458,
+   "end": 0.376083
+  },
+  {
+   "text": "uno",
+   "start": 0.386958,
+   "end": 0.528249
+  },
+  {
+   "text": "que",
+   "start": 0.582625,
+   "end": 0.647833
+  },
+  {
+   "text": "juntó",
+   "start": 0.658708,
+   "end": 0.941333
+  },
+  {
+   "text": "un",
+   "start": 0.963041,
+   "end": 1.093457
+  },
+  {
+   "text": "programa",
+   "start": 1.093458,
+   "end": 1.441291
+  },
+  {
+   "text": "que",
+   "start": 1.495666,
+   "end": 1.549999
+  },
+  {
+   "text": "proponía",
+   "start": 1.615208,
+   "end": 1.984791
+  },
+  {
+   "text": "parejas",
+   "start": 2.05,
+   "end": 2.473916
+  },
+  {
+   "text": "con",
+   "start": 2.745666,
+   "end": 2.897832
+  },
+  {
+   "text": "personas",
+   "start": 2.908708,
+   "end": 3.278291
+  },
+  {
+   "text": "que",
+   "start": 3.32175,
+   "end": 3.376083
+  },
+  {
+   "text": "las",
+   "start": 3.408708,
+   "end": 3.495666
+  },
+  {
+   "text": "revisaban",
+   "start": 3.560875,
+   "end": 4.07175
+  }
+ ]
+}

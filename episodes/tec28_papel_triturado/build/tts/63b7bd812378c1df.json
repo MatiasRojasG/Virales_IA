@@ -1,0 +1,26 @@
+{
+ "text": "La hoja quedó armada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "hoja",
+   "start": 0.267375,
+   "end": 0.473916
+  },
+  {
+   "text": "quedó",
+   "start": 0.539125,
+   "end": 0.734791
+  },
+  {
+   "text": "armada",
+   "start": 0.745666,
+   "end": 1.126082
+  }
+ ]
+}

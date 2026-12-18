@@ -1,0 +1,31 @@
+{
+ "text": "¿Se puede volver a armar?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "puede",
+   "start": 0.310875,
+   "end": 0.452166
+  },
+  {
+   "text": "volver",
+   "start": 0.473916,
+   "end": 0.767374
+  },
+  {
+   "text": "a",
+   "start": 0.767375,
+   "end": 0.810833
+  },
+  {
+   "text": "armar",
+   "start": 0.843458,
+   "end": 1.115208
+  }
+ ]
+}

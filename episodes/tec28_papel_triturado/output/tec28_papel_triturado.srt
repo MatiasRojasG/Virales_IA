@@ -1,0 +1,176 @@
+1
+00:00:00,150 --> 00:00:01,389
+Tu hoja confidencial pasó
+
+2
+00:00:01,389 --> 00:00:02,476
+por la trituradora… y
+
+3
+00:00:02,476 --> 00:00:03,727
+quedó en tiras.
+
+4
+00:00:03,727 --> 00:00:05,906
+¿Alguien podría
+volver a armarla?
+
+5
+00:00:05,906 --> 00:00:07,846
+A mano, parece
+imposible.
+
+6
+00:00:07,846 --> 00:00:09,238
+Con solo 20 tiras,
+
+7
+00:00:09,238 --> 00:00:09,957
+hay más de dos
+
+8
+00:00:09,957 --> 00:00:12,369
+trillones de formas
+de ordenarlas.
+
+9
+00:00:12,369 --> 00:00:13,227
+Pero las tiras dejan
+
+10
+00:00:13,227 --> 00:00:14,228
+una pista.
+
+11
+00:00:14,228 --> 00:00:15,837
+La cuchilla
+parte cada letra:
+
+12
+00:00:15,837 --> 00:00:16,652
+una mitad queda en
+
+13
+00:00:16,652 --> 00:00:18,098
+una tira… y la otra,
+
+14
+00:00:18,098 --> 00:00:19,247
+en la vecina.
+
+15
+00:00:19,247 --> 00:00:20,149
+Los bordes que estaban
+
+16
+00:00:20,149 --> 00:00:21,870
+juntos… calzan.
+
+17
+00:00:21,960 --> 00:00:23,645
+Entonces, el
+computador compara
+
+18
+00:00:23,645 --> 00:00:24,482
+el borde de cada
+
+19
+00:00:24,482 --> 00:00:26,079
+tira con todas las demás.
+
+20
+00:00:26,079 --> 00:00:27,318
+Mientras más se parecen,
+
+21
+00:00:27,318 --> 00:00:28,482
+mejor nota.
+
+22
+00:00:28,482 --> 00:00:29,558
+Une primero las parejas
+
+23
+00:00:29,558 --> 00:00:31,350
+más seguras… y sigue.
+
+24
+00:00:31,350 --> 00:00:32,317
+Lo probamos:
+
+25
+00:00:32,317 --> 00:00:34,779
+20 tiras,
+mezcladas al azar.
+
+26
+00:00:34,779 --> 00:00:36,906
+Acertó las 19 uniones.
+
+27
+00:00:36,906 --> 00:00:38,638
+La hoja quedó armada.
+
+28
+00:00:38,928 --> 00:00:40,556
+En 2011, una agencia
+
+29
+00:00:40,556 --> 00:00:41,676
+del Pentágono le puso
+
+30
+00:00:41,676 --> 00:00:42,808
+este desafío a casi
+
+31
+00:00:42,808 --> 00:00:44,324
+9.000 equipos.
+
+32
+00:00:44,324 --> 00:00:45,193
+Ganó uno que juntó
+
+33
+00:00:45,193 --> 00:00:46,280
+un programa
+que proponía
+
+34
+00:00:46,280 --> 00:00:47,639
+parejas… con
+personas que
+
+35
+00:00:47,639 --> 00:00:48,692
+las revisaban.
+
+36
+00:00:48,692 --> 00:00:50,488
+En 33 días.
+
+37
+00:00:50,488 --> 00:00:51,900
+¿Se puede
+volver a armar?
+
+38
+00:00:51,900 --> 00:00:52,856
+Si son tiras,
+
+39
+00:00:52,856 --> 00:00:53,324
+sí:
+
+40
+00:00:53,324 --> 00:00:54,933
+sus bordes la delatan.
+
+41
+00:00:54,933 --> 00:00:56,422
+Por eso, lo importante…
+
+42
+00:00:56,422 --> 00:00:58,294
+se tritura en papel picado.

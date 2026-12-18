@@ -1,0 +1,71 @@
+{
+ "text": "Con solo veinte tiras, hay más de dos trillones de formas de ordenarlas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.262249
+  },
+  {
+   "text": "solo",
+   "start": 0.285833,
+   "end": 0.521666
+  },
+  {
+   "text": "veinte",
+   "start": 0.545291,
+   "end": 0.816499
+  },
+  {
+   "text": "tiras",
+   "start": 0.899041,
+   "end": 1.205624
+  },
+  {
+   "text": "hay",
+   "start": 1.488666,
+   "end": 1.606582
+  },
+  {
+   "text": "más",
+   "start": 1.642,
+   "end": 1.85425
+  },
+  {
+   "text": "de",
+   "start": 1.877833,
+   "end": 1.948583
+  },
+  {
+   "text": "dos",
+   "start": 1.983958,
+   "end": 2.160833
+  },
+  {
+   "text": "trillones",
+   "start": 2.208,
+   "end": 2.656125
+  },
+  {
+   "text": "de",
+   "start": 2.6915,
+   "end": 2.750458
+  },
+  {
+   "text": "formas",
+   "start": 2.785833,
+   "end": 3.151416
+  },
+  {
+   "text": "de",
+   "start": 3.186791,
+   "end": 3.222166
+  },
+  {
+   "text": "ordenarlas",
+   "start": 3.257541,
+   "end": 3.929707
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "Lo probamos: veinte tiras, mezcladas al azar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "probamos",
+   "start": 0.274041,
+   "end": 0.769332
+  },
+  {
+   "text": "veinte",
+   "start": 1.064166,
+   "end": 1.335374
+  },
+  {
+   "text": "tiras",
+   "start": 1.417916,
+   "end": 1.748124
+  },
+  {
+   "text": "mezcladas",
+   "start": 1.972166,
+   "end": 2.561791
+  },
+  {
+   "text": "al",
+   "start": 2.561791,
+   "end": 2.644332
+  },
+  {
+   "text": "azar",
+   "start": 2.656125,
+   "end": 2.986333
+  }
+ ]
+}

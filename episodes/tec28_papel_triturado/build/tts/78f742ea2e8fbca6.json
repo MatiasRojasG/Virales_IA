@@ -1,0 +1,31 @@
+{
+ "text": "¿Alguien podría volver a armarla?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Alguien",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "podría",
+   "start": 0.452166,
+   "end": 0.756499
+  },
+  {
+   "text": "volver",
+   "start": 0.789125,
+   "end": 1.082583
+  },
+  {
+   "text": "a",
+   "start": 1.082625,
+   "end": 1.126083
+  },
+  {
+   "text": "armarla",
+   "start": 1.158708,
+   "end": 1.582624
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "Une primero las parejas más seguras… y sigue.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Une",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "primero",
+   "start": 0.310875,
+   "end": 0.604333
+  },
+  {
+   "text": "las",
+   "start": 0.626083,
+   "end": 0.756499
+  },
+  {
+   "text": "parejas",
+   "start": 0.810875,
+   "end": 1.147833
+  },
+  {
+   "text": "más",
+   "start": 1.169583,
+   "end": 1.310874
+  },
+  {
+   "text": "seguras",
+   "start": 1.310875,
+   "end": 1.767416
+  },
+  {
+   "text": "y",
+   "start": 1.941291,
+   "end": 2.006499
+  },
+  {
+   "text": "sigue",
+   "start": 2.05,
+   "end": 2.32175
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Los bordes que estaban juntos… calzan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Los",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "bordes",
+   "start": 0.27825,
+   "end": 0.560875
+  },
+  {
+   "text": "que",
+   "start": 0.604333,
+   "end": 0.636958
+  },
+  {
+   "text": "estaban",
+   "start": 0.636958,
+   "end": 0.995666
+  },
+  {
+   "text": "juntos",
+   "start": 0.995666,
+   "end": 1.408707
+  },
+  {
+   "text": "calzan",
+   "start": 1.636958,
+   "end": 2.017374
+  }
+ ]
+}

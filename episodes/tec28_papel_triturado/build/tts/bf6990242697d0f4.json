@@ -1,0 +1,26 @@
+{
+ "text": "Acertó las diecinueve uniones.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Acertó",
+   "start": 0.097166,
+   "end": 0.509916
+  },
+  {
+   "text": "las",
+   "start": 0.5335,
+   "end": 0.675
+  },
+  {
+   "text": "diecinueve",
+   "start": 0.698583,
+   "end": 1.205666
+  },
+  {
+   "text": "uniones",
+   "start": 1.252833,
+   "end": 1.783499
+  }
+ ]
+}

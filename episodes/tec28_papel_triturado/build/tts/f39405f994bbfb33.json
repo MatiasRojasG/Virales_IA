@@ -1,0 +1,71 @@
+{
+ "text": "Entonces, el computador compara el borde de cada tira con todas las demás.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.626083
+  },
+  {
+   "text": "el",
+   "start": 0.865208,
+   "end": 0.941291
+  },
+  {
+   "text": "computador",
+   "start": 0.995666,
+   "end": 1.419582
+  },
+  {
+   "text": "compara",
+   "start": 1.473916,
+   "end": 1.756541
+  },
+  {
+   "text": "el",
+   "start": 1.77825,
+   "end": 1.843458
+  },
+  {
+   "text": "borde",
+   "start": 1.876083,
+   "end": 2.147833
+  },
+  {
+   "text": "de",
+   "start": 2.180416,
+   "end": 2.256499
+  },
+  {
+   "text": "cada",
+   "start": 2.343458,
+   "end": 2.528249
+  },
+  {
+   "text": "tira",
+   "start": 2.615208,
+   "end": 2.767374
+  },
+  {
+   "text": "con",
+   "start": 2.832625,
+   "end": 3.017416
+  },
+  {
+   "text": "todas",
+   "start": 3.07175,
+   "end": 3.289125
+  },
+  {
+   "text": "las",
+   "start": 3.310875,
+   "end": 3.430458
+  },
+  {
+   "text": "demás",
+   "start": 3.452166,
+   "end": 3.821749
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "text": "En treinta y tres días.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.274041
+  },
+  {
+   "text": "treinta",
+   "start": 0.285833,
+   "end": 0.545249
+  },
+  {
+   "text": "y",
+   "start": 0.568875,
+   "end": 0.5924579
+  },
+  {
+   "text": "tres",
+   "start": 0.675,
+   "end": 0.863666
+  },
+  {
+   "text": "días",
+   "start": 0.88725,
+   "end": 1.252833
+  }
+ ]
+}

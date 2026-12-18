@@ -1,0 +1,36 @@
+{
+ "text": "Mientras más se parecen, mejor nota.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Mientras",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "más",
+   "start": 0.463041,
+   "end": 0.615207
+  },
+  {
+   "text": "se",
+   "start": 0.615208,
+   "end": 0.691291
+  },
+  {
+   "text": "parecen",
+   "start": 0.756541,
+   "end": 1.147832
+  },
+  {
+   "text": "mejor",
+   "start": 1.332625,
+   "end": 1.658708
+  },
+  {
+   "text": "nota",
+   "start": 1.680416,
+   "end": 2.006499
+  }
+ ]
+}

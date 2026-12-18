@@ -1,0 +1,61 @@
+{
+ "text": "Tu hoja confidencial pasó por la trituradora… y quedó en tiras.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "hoja",
+   "start": 0.202166,
+   "end": 0.376082
+  },
+  {
+   "text": "confidencial",
+   "start": 0.441291,
+   "end": 1.006499
+  },
+  {
+   "text": "pasó",
+   "start": 1.07175,
+   "end": 1.267416
+  },
+  {
+   "text": "por",
+   "start": 1.332625,
+   "end": 1.430458
+  },
+  {
+   "text": "la",
+   "start": 1.452166,
+   "end": 1.506499
+  },
+  {
+   "text": "trituradora",
+   "start": 1.57175,
+   "end": 2.115208
+  },
+  {
+   "text": "y",
+   "start": 2.3,
+   "end": 2.354333
+  },
+  {
+   "text": "quedó",
+   "start": 2.419583,
+   "end": 2.636958
+  },
+  {
+   "text": "en",
+   "start": 2.669583,
+   "end": 2.810874
+  },
+  {
+   "text": "tiras",
+   "start": 2.82175,
+   "end": 3.180458
+  }
+ ]
+}

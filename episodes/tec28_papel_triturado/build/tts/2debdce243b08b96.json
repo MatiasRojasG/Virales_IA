@@ -1,0 +1,26 @@
+{
+ "text": "A mano, parece imposible.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "mano",
+   "start": 0.202166,
+   "end": 0.506499
+  },
+  {
+   "text": "parece",
+   "start": 0.789125,
+   "end": 1.082583
+  },
+  {
+   "text": "imposible",
+   "start": 1.115208,
+   "end": 1.593458
+  }
+ ]
+}

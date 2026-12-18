@@ -1,0 +1,46 @@
+{
+ "text": "Si son tiras, sí: sus bordes la delatan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "son",
+   "start": 0.27825,
+   "end": 0.484791
+  },
+  {
+   "text": "tiras",
+   "start": 0.495666,
+   "end": 0.821749
+  },
+  {
+   "text": "sí",
+   "start": 1.05,
+   "end": 1.3
+  },
+  {
+   "text": "sus",
+   "start": 1.517375,
+   "end": 1.713041
+  },
+  {
+   "text": "bordes",
+   "start": 1.756541,
+   "end": 2.060874
+  },
+  {
+   "text": "la",
+   "start": 2.082625,
+   "end": 2.158708
+  },
+  {
+   "text": "delatan",
+   "start": 2.180416,
+   "end": 2.636957
+  }
+ ]
+}

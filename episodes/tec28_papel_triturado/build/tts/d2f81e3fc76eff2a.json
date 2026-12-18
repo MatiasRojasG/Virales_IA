@@ -1,0 +1,91 @@
+{
+ "text": "La cuchilla parte cada letra: una mitad queda en una tira… y la otra, en la vecina.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "cuchilla",
+   "start": 0.256541,
+   "end": 0.593499
+  },
+  {
+   "text": "parte",
+   "start": 0.669583,
+   "end": 0.886958
+  },
+  {
+   "text": "cada",
+   "start": 0.963041,
+   "end": 1.147832
+  },
+  {
+   "text": "letra",
+   "start": 1.158708,
+   "end": 1.484791
+  },
+  {
+   "text": "una",
+   "start": 1.702166,
+   "end": 1.843457
+  },
+  {
+   "text": "mitad",
+   "start": 1.865208,
+   "end": 2.136958
+  },
+  {
+   "text": "queda",
+   "start": 2.213041,
+   "end": 2.397832
+  },
+  {
+   "text": "en",
+   "start": 2.463041,
+   "end": 2.495666
+  },
+  {
+   "text": "una",
+   "start": 2.517375,
+   "end": 2.669541
+  },
+  {
+   "text": "tira",
+   "start": 2.745666,
+   "end": 2.984791
+  },
+  {
+   "text": "y",
+   "start": 3.202166,
+   "end": 3.267374
+  },
+  {
+   "text": "la",
+   "start": 3.289125,
+   "end": 3.397833
+  },
+  {
+   "text": "otra",
+   "start": 3.452166,
+   "end": 3.756499
+  },
+  {
+   "text": "en",
+   "start": 3.963041,
+   "end": 4.049999
+  },
+  {
+   "text": "la",
+   "start": 4.082625,
+   "end": 4.158708
+  },
+  {
+   "text": "vecina",
+   "start": 4.180416,
+   "end": 4.571707
+  }
+ ]
+}
