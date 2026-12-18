@@ -48,3 +48,9 @@ Animación original de stheq.ia.
 - Volumen: −14,5 LUFS integrado, pico −2,6 dBTP.
 - Hoja de cuadros cada 3 s: `output/hoja_qc.png` (sin solapamientos; contenido entre y≈480 y 1300).
 - Ritmo: ≈ 150 palabras en 58,9 s con pausas diseñadas. Subtítulos alineados por palabra con la síntesis. No puedo escuchar el audio: verificado con métricas.
+
+## Publicación
+Programado en Metricool (stheticIA, blogId 8154202) con el commit fc79660:
+- Instagram Reel: 18 dic 2026, 10:00 (America/Santiago), id 474360297, con portada.
+- YouTube Short: 18 dic 2026, 16:00 (America/Santiago), id 474360508.
+- Sin carrusel hoy: el último fue el 17-dic (va día por medio).
