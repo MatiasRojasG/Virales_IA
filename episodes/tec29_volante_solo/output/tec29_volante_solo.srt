@@ -1,0 +1,195 @@
+1
+00:00:00,150 --> 00:00:01,454
+Te distraes un segundo…
+
+2
+00:00:01,454 --> 00:00:02,161
+y el volante se
+
+3
+00:00:02,161 --> 00:00:03,234
+mueve solo.
+
+4
+00:00:03,234 --> 00:00:04,070
+¿Cómo supo el auto
+
+5
+00:00:04,070 --> 00:00:05,728
+dónde estaba tu pista?
+
+6
+00:00:05,728 --> 00:00:06,684
+Detrás del espejo hay
+
+7
+00:00:06,684 --> 00:00:08,496
+una cámara
+mirando el camino.
+
+8
+00:00:08,496 --> 00:00:09,268
+Pero la cámara no
+
+9
+00:00:09,268 --> 00:00:09,996
+ve líneas:
+
+10
+00:00:09,996 --> 00:00:12,138
+solo puntitos
+claros y oscuros.
+
+11
+00:00:12,138 --> 00:00:13,626
+¿Cuáles son la pista?
+
+12
+00:00:13,626 --> 00:00:15,050
+La clave es el contraste:
+
+13
+00:00:15,050 --> 00:00:17,181
+pintura blanca sobre
+asfalto oscuro.
+
+14
+00:00:17,181 --> 00:00:18,258
+Fila por fila,
+
+15
+00:00:18,258 --> 00:00:20,065
+busca dónde
+el brillo salta.
+
+16
+00:00:20,065 --> 00:00:20,837
+Lo probamos en un
+
+17
+00:00:20,837 --> 00:00:21,858
+camino dibujado:
+
+18
+00:00:21,858 --> 00:00:23,468
+marcamos cada salto… y
+
+19
+00:00:23,468 --> 00:00:24,490
+los puntos se alinearon
+
+20
+00:00:24,490 --> 00:00:25,972
+en dos rectas.
+
+21
+00:00:26,012 --> 00:00:26,784
+Con las dos líneas
+
+22
+00:00:26,784 --> 00:00:27,588
+sabe dónde está el
+
+23
+00:00:27,588 --> 00:00:29,405
+centro… y en
+este ejemplo,
+
+24
+00:00:29,405 --> 00:00:31,840
+que vas 40
+centímetros corrido.
+
+25
+00:00:31,840 --> 00:00:32,514
+Si te acercas a
+
+26
+00:00:32,514 --> 00:00:33,927
+la línea sin intermitente,
+
+27
+00:00:33,927 --> 00:00:35,009
+te avisa… y si
+
+28
+00:00:35,009 --> 00:00:36,824
+hace falta, gira el volante,
+
+29
+00:00:36,824 --> 00:00:39,025
+suave, de
+vuelta al centro.
+
+30
+00:00:39,025 --> 00:00:39,960
+¿Y sirve?
+
+31
+00:00:39,960 --> 00:00:40,998
+En Estados Unidos lo
+
+32
+00:00:40,998 --> 00:00:42,048
+midieron con autos que
+
+33
+00:00:42,048 --> 00:00:43,198
+solo avisan:
+
+34
+00:00:43,198 --> 00:00:44,649
+11% menos de esos
+
+35
+00:00:44,649 --> 00:00:46,724
+choques… y 21% menos
+
+36
+00:00:46,724 --> 00:00:48,039
+con heridos.
+
+37
+00:00:48,039 --> 00:00:48,593
+Ojo:
+
+38
+00:00:48,593 --> 00:00:49,333
+si la línea está
+
+39
+00:00:49,333 --> 00:00:50,778
+borrada o el vidrio sucio,
+
+40
+00:00:50,778 --> 00:00:51,990
+la puede perder.
+
+41
+00:00:51,990 --> 00:00:52,773
+Las manos van en
+
+42
+00:00:52,773 --> 00:00:53,984
+el volante.
+
+43
+00:00:53,984 --> 00:00:55,028
+¿Cómo supo
+dónde estaba
+
+44
+00:00:55,028 --> 00:00:55,892
+tu pista?
+
+45
+00:00:55,892 --> 00:00:56,870
+Buscó dónde la pintura
+
+46
+00:00:56,870 --> 00:00:57,544
+brilla más que el
+
+47
+00:00:57,544 --> 00:00:59,350
+asfalto… y la siguió.

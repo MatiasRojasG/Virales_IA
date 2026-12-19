@@ -1,0 +1,61 @@
+{
+ "text": "Marcamos cada salto… y los puntos se alinearon en dos rectas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Marcamos",
+   "start": 0.093458,
+   "end": 0.549999
+  },
+  {
+   "text": "cada",
+   "start": 0.593458,
+   "end": 0.778249
+  },
+  {
+   "text": "salto",
+   "start": 0.8,
+   "end": 1.126083
+  },
+  {
+   "text": "y",
+   "start": 1.397833,
+   "end": 1.452166
+  },
+  {
+   "text": "los",
+   "start": 1.473916,
+   "end": 1.604332
+  },
+  {
+   "text": "puntos",
+   "start": 1.680416,
+   "end": 1.919541
+  },
+  {
+   "text": "se",
+   "start": 1.919583,
+   "end": 1.984791
+  },
+  {
+   "text": "alinearon",
+   "start": 1.984791,
+   "end": 2.452166
+  },
+  {
+   "text": "en",
+   "start": 2.463041,
+   "end": 2.560874
+  },
+  {
+   "text": "dos",
+   "start": 2.615208,
+   "end": 2.734791
+  },
+  {
+   "text": "rectas",
+   "start": 2.767375,
+   "end": 3.223916
+  }
+ ]
+}

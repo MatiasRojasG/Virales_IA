@@ -1,0 +1,29 @@
+[hook] (  0.1s –   5.7s)
+Te distraes un segundo… y el volante se mueve solo. ¿Cómo supo el auto dónde estaba tu pista?
+
+[camara] (  5.7s –   8.4s)
+Detrás del espejo hay una cámara mirando el camino.
+
+[pixeles] (  8.4s –  13.6s)
+Pero la cámara no ve líneas: solo puntitos claros y oscuros. ¿Cuáles son la pista?
+
+[salto] ( 13.6s –  20.0s)
+La clave es el contraste: pintura blanca sobre asfalto oscuro. Fila por fila, busca dónde el brillo salta.
+
+[prueba] ( 20.0s –  26.0s)
+Lo probamos en un camino dibujado: marcamos cada salto… y los puntos se alinearon en dos rectas.
+
+[centro] ( 26.0s –  31.8s)
+Con las dos líneas sabe dónde está el centro… y en este ejemplo, que vas 40 centímetros corrido.
+
+[volante] ( 31.8s –  39.0s)
+Si te acercas a la línea sin intermitente, te avisa… y si hace falta, gira el volante, suave, de vuelta al centro.
+
+[dato] ( 39.0s –  48.0s)
+¿Y sirve? En Estados Unidos lo midieron con autos que solo avisan: 11% menos de esos choques… y 21% menos con heridos.
+
+[limite] ( 48.0s –  53.9s)
+Ojo: si la línea está borrada o el vidrio sucio, la puede perder. Las manos van en el volante.
+
+[cierre] ( 53.9s –  59.3s)
+¿Cómo supo dónde estaba tu pista? Buscó dónde la pintura brilla más que el asfalto… y la siguió.

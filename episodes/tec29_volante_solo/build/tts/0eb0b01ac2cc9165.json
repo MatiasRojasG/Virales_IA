@@ -1,0 +1,101 @@
+{
+ "text": "Un instituto de seguridad vial de Estados Unidos comparó autos con y sin la alerta de salida de pista.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "instituto",
+   "start": 0.226875,
+   "end": 0.757541
+  },
+  {
+   "text": "de",
+   "start": 0.769333,
+   "end": 0.840083
+  },
+  {
+   "text": "seguridad",
+   "start": 0.863666,
+   "end": 1.358957
+  },
+  {
+   "text": "vial",
+   "start": 1.406125,
+   "end": 1.65375
+  },
+  {
+   "text": "de",
+   "start": 1.689166,
+   "end": 1.724541
+  },
+  {
+   "text": "Estados",
+   "start": 1.736333,
+   "end": 2.149083
+  },
+  {
+   "text": "Unidos",
+   "start": 2.172625,
+   "end": 2.526416
+  },
+  {
+   "text": "comparó",
+   "start": 2.573583,
+   "end": 2.962749
+  },
+  {
+   "text": "autos",
+   "start": 2.96275,
+   "end": 3.281166
+  },
+  {
+   "text": "con",
+   "start": 3.328291,
+   "end": 3.434416
+  },
+  {
+   "text": "y",
+   "start": 3.458,
+   "end": 3.493375
+  },
+  {
+   "text": "sin",
+   "start": 3.528791,
+   "end": 3.670291
+  },
+  {
+   "text": "la",
+   "start": 3.705666,
+   "end": 3.788207
+  },
+  {
+   "text": "alerta",
+   "start": 3.882541,
+   "end": 4.212749
+  },
+  {
+   "text": "de",
+   "start": 4.236333,
+   "end": 4.330666
+  },
+  {
+   "text": "salida",
+   "start": 4.366041,
+   "end": 4.755207
+  },
+  {
+   "text": "de",
+   "start": 4.778791,
+   "end": 4.849541
+  },
+  {
+   "text": "pista",
+   "start": 4.932083,
+   "end": 5.274083
+  }
+ ]
+}

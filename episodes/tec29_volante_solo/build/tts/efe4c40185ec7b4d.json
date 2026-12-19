@@ -1,0 +1,91 @@
+{
+ "text": "Con alerta hubo once por ciento menos de esos choques… y veintiuno por ciento menos con heridos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.226874
+  },
+  {
+   "text": "alerta",
+   "start": 0.238666,
+   "end": 0.616041
+  },
+  {
+   "text": "hubo",
+   "start": 0.651416,
+   "end": 0.887249
+  },
+  {
+   "text": "once",
+   "start": 0.899041,
+   "end": 1.111291
+  },
+  {
+   "text": "por",
+   "start": 1.182083,
+   "end": 1.276416
+  },
+  {
+   "text": "ciento",
+   "start": 1.3,
+   "end": 1.606583
+  },
+  {
+   "text": "menos",
+   "start": 1.630208,
+   "end": 1.901416
+  },
+  {
+   "text": "de",
+   "start": 1.948583,
+   "end": 1.9957489
+  },
+  {
+   "text": "esos",
+   "start": 2.090083,
+   "end": 2.302333
+  },
+  {
+   "text": "choques",
+   "start": 2.349541,
+   "end": 2.715124
+  },
+  {
+   "text": "y",
+   "start": 2.939166,
+   "end": 2.998124
+  },
+  {
+   "text": "veintiuno",
+   "start": 3.021708,
+   "end": 3.458041
+  },
+  {
+   "text": "por",
+   "start": 3.528791,
+   "end": 3.634916
+  },
+  {
+   "text": "ciento",
+   "start": 3.6585,
+   "end": 3.988708
+  },
+  {
+   "text": "menos",
+   "start": 4.01225,
+   "end": 4.330666
+  },
+  {
+   "text": "con",
+   "start": 4.377833,
+   "end": 4.483958
+  },
+  {
+   "text": "heridos",
+   "start": 4.507541,
+   "end": 4.991041
+  }
+ ]
+}

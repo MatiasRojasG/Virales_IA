@@ -1,0 +1,71 @@
+{
+ "text": "Una mancha clara del asfalto también saltó… pero quedó fuera de la recta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "mancha",
+   "start": 0.267375,
+   "end": 0.539125
+  },
+  {
+   "text": "clara",
+   "start": 0.604333,
+   "end": 0.810874
+  },
+  {
+   "text": "del",
+   "start": 0.832625,
+   "end": 0.930458
+  },
+  {
+   "text": "asfalto",
+   "start": 0.941291,
+   "end": 1.321707
+  },
+  {
+   "text": "también",
+   "start": 1.376083,
+   "end": 1.658708
+  },
+  {
+   "text": "saltó",
+   "start": 1.680416,
+   "end": 1.995624
+  },
+  {
+   "text": "pero",
+   "start": 2.32175,
+   "end": 2.441333
+  },
+  {
+   "text": "quedó",
+   "start": 2.506541,
+   "end": 2.691332
+  },
+  {
+   "text": "fuera",
+   "start": 2.723916,
+   "end": 2.984791
+  },
+  {
+   "text": "de",
+   "start": 2.995666,
+   "end": 3.071749
+  },
+  {
+   "text": "la",
+   "start": 3.104333,
+   "end": 3.191291
+  },
+  {
+   "text": "recta",
+   "start": 3.223916,
+   "end": 3.560874
+  }
+ ]
+}

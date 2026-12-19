@@ -1,0 +1,46 @@
+{
+ "text": "Lo probamos con un camino dibujado por nosotros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.180416
+  },
+  {
+   "text": "probamos",
+   "start": 0.245666,
+   "end": 0.615249
+  },
+  {
+   "text": "con",
+   "start": 0.658708,
+   "end": 0.756541
+  },
+  {
+   "text": "un",
+   "start": 0.767375,
+   "end": 0.908666
+  },
+  {
+   "text": "camino",
+   "start": 0.908708,
+   "end": 1.202166
+  },
+  {
+   "text": "dibujado",
+   "start": 1.234791,
+   "end": 1.658707
+  },
+  {
+   "text": "por",
+   "start": 1.723916,
+   "end": 1.821749
+  },
+  {
+   "text": "nosotros",
+   "start": 1.843458,
+   "end": 2.365208
+  }
+ ]
+}

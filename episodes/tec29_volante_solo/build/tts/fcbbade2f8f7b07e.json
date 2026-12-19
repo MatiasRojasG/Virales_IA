@@ -1,0 +1,71 @@
+{
+ "text": "Ojo: si la línea está borrada o el vidrio sucio, la puede perder.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ojo",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "si",
+   "start": 0.647833,
+   "end": 0.767416
+  },
+  {
+   "text": "la",
+   "start": 0.8,
+   "end": 0.886958
+  },
+  {
+   "text": "línea",
+   "start": 0.908708,
+   "end": 1.158708
+  },
+  {
+   "text": "está",
+   "start": 1.169583,
+   "end": 1.354374
+  },
+  {
+   "text": "borrada",
+   "start": 1.386958,
+   "end": 1.767374
+  },
+  {
+   "text": "o",
+   "start": 1.810875,
+   "end": 1.865208
+  },
+  {
+   "text": "el",
+   "start": 1.886958,
+   "end": 1.963041
+  },
+  {
+   "text": "vidrio",
+   "start": 1.984791,
+   "end": 2.245666
+  },
+  {
+   "text": "sucio",
+   "start": 2.267375,
+   "end": 2.604333
+  },
+  {
+   "text": "la",
+   "start": 2.832625,
+   "end": 2.941333
+  },
+  {
+   "text": "puede",
+   "start": 3.02825,
+   "end": 3.202166
+  },
+  {
+   "text": "perder",
+   "start": 3.267375,
+   "end": 3.604333
+  }
+ ]
+}

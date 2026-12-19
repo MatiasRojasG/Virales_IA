@@ -1,0 +1,46 @@
+{
+ "text": "¿Cómo supo el auto dónde estaba tu pista?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "supo",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "el",
+   "start": 0.560875,
+   "end": 0.636958
+  },
+  {
+   "text": "auto",
+   "start": 0.647833,
+   "end": 0.908708
+  },
+  {
+   "text": "dónde",
+   "start": 0.930416,
+   "end": 1.126082
+  },
+  {
+   "text": "estaba",
+   "start": 1.136958,
+   "end": 1.419583
+  },
+  {
+   "text": "tu",
+   "start": 1.473916,
+   "end": 1.528249
+  },
+  {
+   "text": "pista",
+   "start": 1.593458,
+   "end": 1.897791
+  }
+ ]
+}

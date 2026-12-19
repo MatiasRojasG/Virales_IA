@@ -1,0 +1,36 @@
+{
+ "text": "Las manos van en el volante.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "manos",
+   "start": 0.310875,
+   "end": 0.582625
+  },
+  {
+   "text": "van",
+   "start": 0.615208,
+   "end": 0.767374
+  },
+  {
+   "text": "en",
+   "start": 0.77825,
+   "end": 0.865208
+  },
+  {
+   "text": "el",
+   "start": 0.876083,
+   "end": 0.963041
+  },
+  {
+   "text": "volante",
+   "start": 0.995666,
+   "end": 1.397832
+  }
+ ]
+}

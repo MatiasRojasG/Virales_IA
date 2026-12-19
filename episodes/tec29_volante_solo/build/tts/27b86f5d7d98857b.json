@@ -1,0 +1,81 @@
+{
+ "text": "Pero la cámara no ve líneas: ve miles de puntitos, unos claros y otros oscuros.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "la",
+   "start": 0.267375,
+   "end": 0.332583
+  },
+  {
+   "text": "cámara",
+   "start": 0.397833,
+   "end": 0.691291
+  },
+  {
+   "text": "no",
+   "start": 0.723916,
+   "end": 0.843499
+  },
+  {
+   "text": "ve",
+   "start": 0.865208,
+   "end": 0.952166
+  },
+  {
+   "text": "líneas",
+   "start": 0.973916,
+   "end": 1.354332
+  },
+  {
+   "text": "ve",
+   "start": 1.658708,
+   "end": 1.723916
+  },
+  {
+   "text": "miles",
+   "start": 1.756541,
+   "end": 2.060874
+  },
+  {
+   "text": "de",
+   "start": 2.07175,
+   "end": 2.115208
+  },
+  {
+   "text": "puntitos",
+   "start": 2.180416,
+   "end": 2.658666
+  },
+  {
+   "text": "unos",
+   "start": 2.908708,
+   "end": 3.126083
+  },
+  {
+   "text": "claros",
+   "start": 3.180416,
+   "end": 3.495624
+  },
+  {
+   "text": "y",
+   "start": 3.539125,
+   "end": 3.593458
+  },
+  {
+   "text": "otros",
+   "start": 3.626083,
+   "end": 3.919541
+  },
+  {
+   "text": "oscuros",
+   "start": 3.919583,
+   "end": 4.430458
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "text": "once por ciento menos de esos choques… y veintiuno por ciento menos con heridos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "once",
+   "start": 0.097166,
+   "end": 0.321207
+  },
+  {
+   "text": "por",
+   "start": 0.392,
+   "end": 0.498125
+  },
+  {
+   "text": "ciento",
+   "start": 0.521708,
+   "end": 0.816499
+  },
+  {
+   "text": "menos",
+   "start": 0.840083,
+   "end": 1.111291
+  },
+  {
+   "text": "de",
+   "start": 1.146708,
+   "end": 1.205666
+  },
+  {
+   "text": "esos",
+   "start": 1.288208,
+   "end": 1.488666
+  },
+  {
+   "text": "choques",
+   "start": 1.547625,
+   "end": 1.936791
+  },
+  {
+   "text": "y",
+   "start": 2.184416,
+   "end": 2.243374
+  },
+  {
+   "text": "veintiuno",
+   "start": 2.267,
+   "end": 2.715125
+  },
+  {
+   "text": "por",
+   "start": 2.785833,
+   "end": 2.891958
+  },
+  {
+   "text": "ciento",
+   "start": 2.915583,
+   "end": 3.245791
+  },
+  {
+   "text": "menos",
+   "start": 3.269333,
+   "end": 3.575916
+  },
+  {
+   "text": "con",
+   "start": 3.623125,
+   "end": 3.72925
+  },
+  {
+   "text": "heridos",
+   "start": 3.752833,
+   "end": 4.248124
+  }
+ ]
+}

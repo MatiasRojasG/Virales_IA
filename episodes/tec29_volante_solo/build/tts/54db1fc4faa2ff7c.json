@@ -1,0 +1,76 @@
+{
+ "text": "Ojo: con la línea borrada o el vidrio sucio, la cámara la puede perder.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ojo",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "con",
+   "start": 0.658708,
+   "end": 0.745666
+  },
+  {
+   "text": "la",
+   "start": 0.756541,
+   "end": 0.843499
+  },
+  {
+   "text": "línea",
+   "start": 0.865208,
+   "end": 1.115208
+  },
+  {
+   "text": "borrada",
+   "start": 1.147833,
+   "end": 1.517416
+  },
+  {
+   "text": "o",
+   "start": 1.57175,
+   "end": 1.615208
+  },
+  {
+   "text": "el",
+   "start": 1.647833,
+   "end": 1.723916
+  },
+  {
+   "text": "vidrio",
+   "start": 1.745666,
+   "end": 2.006541
+  },
+  {
+   "text": "sucio",
+   "start": 2.02825,
+   "end": 2.365208
+  },
+  {
+   "text": "la",
+   "start": 2.604333,
+   "end": 2.713041
+  },
+  {
+   "text": "cámara",
+   "start": 2.789125,
+   "end": 3.07175
+  },
+  {
+   "text": "la",
+   "start": 3.082625,
+   "end": 3.169583
+  },
+  {
+   "text": "puede",
+   "start": 3.256541,
+   "end": 3.419582
+  },
+  {
+   "text": "perder",
+   "start": 3.484791,
+   "end": 3.832624
+  }
+ ]
+}

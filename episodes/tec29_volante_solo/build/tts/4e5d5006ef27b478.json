@@ -1,0 +1,36 @@
+{
+ "text": "¿Cómo supo dónde estaba tu pista?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "supo",
+   "start": 0.3,
+   "end": 0.560875
+  },
+  {
+   "text": "dónde",
+   "start": 0.582625,
+   "end": 0.789166
+  },
+  {
+   "text": "estaba",
+   "start": 0.8,
+   "end": 1.082625
+  },
+  {
+   "text": "tu",
+   "start": 1.136958,
+   "end": 1.191291
+  },
+  {
+   "text": "pista",
+   "start": 1.256541,
+   "end": 1.560874
+  }
+ ]
+}

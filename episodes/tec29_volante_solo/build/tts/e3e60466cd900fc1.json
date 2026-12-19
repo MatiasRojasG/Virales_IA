@@ -1,0 +1,46 @@
+{
+ "text": "Fila por fila, busca dónde el brillo salta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Fila",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "por",
+   "start": 0.430416,
+   "end": 0.528249
+  },
+  {
+   "text": "fila",
+   "start": 0.560875,
+   "end": 0.886958
+  },
+  {
+   "text": "busca",
+   "start": 1.169583,
+   "end": 1.408708
+  },
+  {
+   "text": "dónde",
+   "start": 1.430416,
+   "end": 1.636957
+  },
+  {
+   "text": "el",
+   "start": 1.669583,
+   "end": 1.723916
+  },
+  {
+   "text": "brillo",
+   "start": 1.745666,
+   "end": 1.995666
+  },
+  {
+   "text": "salta",
+   "start": 2.05,
+   "end": 2.386958
+  }
+ ]
+}

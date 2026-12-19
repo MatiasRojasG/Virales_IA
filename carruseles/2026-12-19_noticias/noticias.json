@@ -1,0 +1,131 @@
+{
+ "fecha": "19 DIC 2026",
+ "hora_publicacion": "2026-12-19 11:00 America/Santiago (14:00 UTC); ventana de noticias desde 2026-12-18 14:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/chatgpt.jpg",
+   "img/fda.jpg",
+   "img/microsoft.jpg",
+   "img/router.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "ChatGPT ahora puede ver lo que le muestras en video",
+   "texto": "OpenAI lanzó GPT-Live-1.2, un modelo de voz que escucha, habla y mira la cámara del celular o la pantalla compartida al mismo tiempo. El video está en iOS y Android para los planes Plus, Pro, Business y Enterprise.",
+   "importa": "El asistente pasa de responder preguntas a acompañar tareas en vivo. Los usuarios gratuitos reciben una versión más liviana que solo usa audio.",
+   "fuente": "OpenAI vía TechCrunch, MacRumors y Android Headlines · 18 dic 2026",
+   "publicada": "2026-12-18 (TechCrunch, MacRumors y Android Headlines del 18 dic; hora no visible)",
+   "img": "img/chatgpt.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Celular con ChatGPT (referencia)",
+   "credito": "Jernej Furman · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+  },
+  {
+   "cat": "SALUD",
+   "titulo": "EE. UU. autoriza las primeras pruebas para detectar xilacina",
+   "texto": "La FDA autorizó dos pruebas de orina que detectan xilacina, un sedante veterinario que se mezcla con drogas ilegales: una de laboratorio y una tira rápida que da resultado en unos cinco minutos.",
+   "importa": "Son las primeras autorizadas para uso en personas. Un positivo es preliminar: debe confirmarse con un método químico más específico.",
+   "fuente": "FDA y Reuters · 18 dic 2026",
+   "publicada": "2026-12-18 (comunicado de la FDA; Reuters vía KELO y WHTC del 18 dic; hora no visible)",
+   "img": "img/fda.jpg",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "pie": "Sede de la FDA (EE. UU.)",
+   "credito": "U.S. Food and Drug Administration · Dominio público · Wikimedia Commons",
+   "url_fuente": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Microsoft adelanta a 2027 su cifrado anticuántico",
+   "texto": "Microsoft dijo que sus productos y servicios críticos usarán cifrado híbrido (clásico más poscuántico) a fines de 2027, dos años antes de su meta anterior de 2029.",
+   "importa": "Lo atribuye a «un panorama de amenazas acelerado por la IA». Aún no detalla qué productos incluye: la hoja de ruta llegará a fines de enero.",
+   "fuente": "CNBC y CyberScoop · 18 dic 2026",
+   "publicada": "2026-12-18 (CNBC y CyberScoop del 18 dic; hora no visible)",
+   "img": "img/microsoft.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Microsoft en Redmond (EE. UU.)",
+   "credito": "Derrick Coetzee · Dominio público · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+   "cat": "VIDEOJUEGOS",
+   "titulo": "James Bond vuelve: confirman la secuela de 007 First Light",
+   "texto": "IO Interactive, el estudio de Hitman, confirmó con Amazon MGM Studios que prepara una secuela de 007 First Light. Patrick Gibson volverá a interpretar a Bond.",
+   "importa": "Confirma que el juego funcionó como para volverse saga. Todavía no tiene título, plataformas ni fecha de lanzamiento.",
+   "fuente": "Game Informer y Variety · 18 dic 2026",
+   "publicada": "2026-12-18 (Game Informer, Variety y PC Gamer del 18 dic; hora no visible)",
+   "img": "img/ioi.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "IO Interactive, Copenhague",
+   "credito": "Thwalle · CC BY-SA 3.0 · Wikimedia Commons",
+   "url_fuente": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
+  },
+  {
+   "cat": "EMPRESAS",
+   "titulo": "TP-Link de EE. UU. se cambia el nombre a Arqorem",
+   "texto": "TP-Link Systems, con sede en California y separada en 2024 de la china TP-LINK Technologies, pasó a llamarse Arqorem. Sus routers Archer y Deco mantienen la marca TP-Link.",
+   "importa": "La empresa dice que busca terminar con la confusión con la firma china y que nada cambia para quienes ya tienen sus equipos. El anuncio no menciona a la FCC.",
+   "fuente": "Orange County Business Journal y Tom's Hardware · 18 dic 2026",
+   "publicada": "2026-12-18 (OCBJ y Tom's Hardware del 18 dic; hora no visible)",
+   "img": "img/router.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Router portátil TP-Link (referencia)",
+   "credito": "DYVER · CC BY-SA 4.0 · Wikimedia Commons",
+   "url_fuente": "https://www.ocbj.com/technology/tp-link-systems-changes-its-name-to-arqorem/"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}

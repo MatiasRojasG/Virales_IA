@@ -1,0 +1,66 @@
+{
+ "text": "Y si hace falta, gira el volante, suave, de vuelta al centro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.310874
+  },
+  {
+   "text": "hace",
+   "start": 0.332625,
+   "end": 0.528291
+  },
+  {
+   "text": "falta",
+   "start": 0.55,
+   "end": 0.919583
+  },
+  {
+   "text": "gira",
+   "start": 1.147833,
+   "end": 1.376083
+  },
+  {
+   "text": "el",
+   "start": 1.408708,
+   "end": 1.452166
+  },
+  {
+   "text": "volante",
+   "start": 1.484791,
+   "end": 1.919582
+  },
+  {
+   "text": "suave",
+   "start": 2.147833,
+   "end": 2.560874
+  },
+  {
+   "text": "de",
+   "start": 2.810875,
+   "end": 2.854333
+  },
+  {
+   "text": "vuelta",
+   "start": 2.897833,
+   "end": 3.191291
+  },
+  {
+   "text": "al",
+   "start": 3.213041,
+   "end": 3.289124
+  },
+  {
+   "text": "centro",
+   "start": 3.310875,
+   "end": 3.658708
+  }
+ ]
+}

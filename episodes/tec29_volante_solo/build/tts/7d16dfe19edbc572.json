@@ -1,0 +1,46 @@
+{
+ "text": "y los puntos se alinearon en dos rectas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.093458,
+   "end": 0.147791
+  },
+  {
+   "text": "los",
+   "start": 0.169583,
+   "end": 0.310874
+  },
+  {
+   "text": "puntos",
+   "start": 0.376083,
+   "end": 0.626083
+  },
+  {
+   "text": "se",
+   "start": 0.626083,
+   "end": 0.702166
+  },
+  {
+   "text": "alinearon",
+   "start": 0.702166,
+   "end": 1.180416
+  },
+  {
+   "text": "en",
+   "start": 1.191291,
+   "end": 1.289124
+  },
+  {
+   "text": "dos",
+   "start": 1.343458,
+   "end": 1.484749
+  },
+  {
+   "text": "rectas",
+   "start": 1.517375,
+   "end": 1.973916
+  }
+ ]
+}

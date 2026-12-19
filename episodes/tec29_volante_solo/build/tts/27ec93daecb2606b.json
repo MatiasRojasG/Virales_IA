@@ -1,0 +1,51 @@
+{
+ "text": "Lo probamos en un camino dibujado: marcamos cada salto…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "probamos",
+   "start": 0.256541,
+   "end": 0.658707
+  },
+  {
+   "text": "en",
+   "start": 0.658708,
+   "end": 0.723916
+  },
+  {
+   "text": "un",
+   "start": 0.734791,
+   "end": 0.865207
+  },
+  {
+   "text": "camino",
+   "start": 0.865208,
+   "end": 1.158666
+  },
+  {
+   "text": "dibujado",
+   "start": 1.191291,
+   "end": 1.691291
+  },
+  {
+   "text": "marcamos",
+   "start": 1.886958,
+   "end": 2.354333
+  },
+  {
+   "text": "cada",
+   "start": 2.397833,
+   "end": 2.582624
+  },
+  {
+   "text": "salto",
+   "start": 2.604333,
+   "end": 2.930416
+  }
+ ]
+}

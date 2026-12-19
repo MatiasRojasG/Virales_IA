@@ -1,0 +1,56 @@
+{
+ "text": "La clave es el contraste: pintura blanca sobre asfalto oscuro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "clave",
+   "start": 0.289125,
+   "end": 0.517375
+  },
+  {
+   "text": "es",
+   "start": 0.55,
+   "end": 0.669583
+  },
+  {
+   "text": "el",
+   "start": 0.669583,
+   "end": 0.723916
+  },
+  {
+   "text": "contraste",
+   "start": 0.77825,
+   "end": 1.223916
+  },
+  {
+   "text": "pintura",
+   "start": 1.517375,
+   "end": 1.843458
+  },
+  {
+   "text": "blanca",
+   "start": 1.876083,
+   "end": 2.180416
+  },
+  {
+   "text": "sobre",
+   "start": 2.191291,
+   "end": 2.397832
+  },
+  {
+   "text": "asfalto",
+   "start": 2.397833,
+   "end": 2.767416
+  },
+  {
+   "text": "oscuro",
+   "start": 2.789125,
+   "end": 3.158708
+  }
+ ]
+}

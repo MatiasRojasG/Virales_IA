@@ -1,0 +1,51 @@
+{
+ "text": "y en este ejemplo, que vas cuarenta centímetros corrido.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "y",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "en",
+   "start": 0.167916,
+   "end": 0.262249
+  },
+  {
+   "text": "este",
+   "start": 0.285833,
+   "end": 0.474499
+  },
+  {
+   "text": "ejemplo",
+   "start": 0.486333,
+   "end": 0.863708
+  },
+  {
+   "text": "que",
+   "start": 1.1585,
+   "end": 1.22925
+  },
+  {
+   "text": "vas",
+   "start": 1.252833,
+   "end": 1.429708
+  },
+  {
+   "text": "cuarenta",
+   "start": 1.476875,
+   "end": 1.818875
+  },
+  {
+   "text": "centímetros",
+   "start": 1.842458,
+   "end": 2.467458
+  },
+  {
+   "text": "corrido",
+   "start": 2.514625,
+   "end": 2.903791
+  }
+ ]
+}

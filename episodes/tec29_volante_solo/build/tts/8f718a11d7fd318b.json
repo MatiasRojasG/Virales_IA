@@ -1,0 +1,51 @@
+{
+ "text": "Con las dos líneas sabe dónde está el centro…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "las",
+   "start": 0.223916,
+   "end": 0.343499
+  },
+  {
+   "text": "dos",
+   "start": 0.376083,
+   "end": 0.539124
+  },
+  {
+   "text": "líneas",
+   "start": 0.560875,
+   "end": 0.865208
+  },
+  {
+   "text": "sabe",
+   "start": 0.865208,
+   "end": 1.104333
+  },
+  {
+   "text": "dónde",
+   "start": 1.136958,
+   "end": 1.343499
+  },
+  {
+   "text": "está",
+   "start": 1.365208,
+   "end": 1.539124
+  },
+  {
+   "text": "el",
+   "start": 1.57175,
+   "end": 1.647833
+  },
+  {
+   "text": "centro",
+   "start": 1.669583,
+   "end": 1.984791
+  }
+ ]
+}

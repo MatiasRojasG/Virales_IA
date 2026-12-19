@@ -1,0 +1,51 @@
+{
+ "text": "Detrás del espejo hay una cámara mirando el camino.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Detrás",
+   "start": 0.093458,
+   "end": 0.408666
+  },
+  {
+   "text": "del",
+   "start": 0.419583,
+   "end": 0.506541
+  },
+  {
+   "text": "espejo",
+   "start": 0.517375,
+   "end": 0.908666
+  },
+  {
+   "text": "hay",
+   "start": 0.908708,
+   "end": 1.017416
+  },
+  {
+   "text": "una",
+   "start": 1.05,
+   "end": 1.180416
+  },
+  {
+   "text": "cámara",
+   "start": 1.245666,
+   "end": 1.517416
+  },
+  {
+   "text": "mirando",
+   "start": 1.539125,
+   "end": 1.876083
+  },
+  {
+   "text": "el",
+   "start": 1.897833,
+   "end": 1.952166
+  },
+  {
+   "text": "camino",
+   "start": 1.995666,
+   "end": 2.321749
+  }
+ ]
+}

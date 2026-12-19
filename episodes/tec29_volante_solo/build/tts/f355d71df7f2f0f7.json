@@ -1,0 +1,76 @@
+{
+ "text": "Si te sigues acercando a la línea sin poner el intermitente, primero te avisa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "te",
+   "start": 0.27825,
+   "end": 0.343458
+  },
+  {
+   "text": "sigues",
+   "start": 0.365208,
+   "end": 0.669541
+  },
+  {
+   "text": "acercando",
+   "start": 0.669583,
+   "end": 1.093458
+  },
+  {
+   "text": "a",
+   "start": 1.093458,
+   "end": 1.136916
+  },
+  {
+   "text": "la",
+   "start": 1.147833,
+   "end": 1.223916
+  },
+  {
+   "text": "línea",
+   "start": 1.234791,
+   "end": 1.517416
+  },
+  {
+   "text": "sin",
+   "start": 1.52825,
+   "end": 1.723916
+  },
+  {
+   "text": "poner",
+   "start": 1.723916,
+   "end": 1.930457
+  },
+  {
+   "text": "el",
+   "start": 1.941291,
+   "end": 2.017374
+  },
+  {
+   "text": "intermitente",
+   "start": 2.05,
+   "end": 2.658708
+  },
+  {
+   "text": "primero",
+   "start": 2.908708,
+   "end": 3.223916
+  },
+  {
+   "text": "te",
+   "start": 3.289125,
+   "end": 3.32175
+  },
+  {
+   "text": "avisa",
+   "start": 3.32175,
+   "end": 3.669583
+  }
+ ]
+}

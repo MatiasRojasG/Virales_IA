@@ -1,0 +1,26 @@
+{
+ "text": "¿Cuáles son la pista?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cuáles",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "son",
+   "start": 0.365208,
+   "end": 0.506499
+  },
+  {
+   "text": "la",
+   "start": 0.52825,
+   "end": 0.582583
+  },
+  {
+   "text": "pista",
+   "start": 0.647833,
+   "end": 0.941291
+  }
+ ]
+}
