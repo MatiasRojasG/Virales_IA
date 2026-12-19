@@ -42,3 +42,9 @@ Detrás del espejo hay una cámara que busca un solo detalle: dónde la pintura 
 Guárdalo para no olvidarlo.
 Fuentes: IIHS (2017) y Journal of Safety Research (2018); Transport Canada; manuales de Honda, Hyundai y Ford. Animación y experimento propios.
 #stheqia #autos #seguridadvial #tecnologia #asistenciaalconductor #ciencia #automovil
+
+## Publicación (Metricool, stheticIA)
+- Commit de los medios: `0dc898cb8d18a0f22ed512f6e840ce1ce979d8d6`.
+- Instagram Reel: 19-dic-2026 10:00 (America/Santiago), id 475788280.
+- YouTube Short: 19-dic-2026 16:00 (America/Santiago), id 475788343. Título: «¿Cómo sabe el auto dónde está tu pista? #shorts».
+- Carrusel de noticias del día: 11:00, id 475788470.
