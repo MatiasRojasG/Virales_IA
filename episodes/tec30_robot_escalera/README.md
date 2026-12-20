@@ -23,3 +23,8 @@ Debajo lleva sensores que lanzan luz infrarroja al suelo: si rebota, hay piso; s
 Guárdalo para no olvidarlo.
 Fuentes: soporte de Roborock y eufy; IEEE Spectrum (reseña Roomba 980); simulación propia.
 #stheqia #robotaspiradora #robotica #tecnologia #sensores #hogarinteligente #ciencia
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `21d02527fdc4537b7a23b2486d06bca7f21252a3`.
+- Instagram Reel: 20-dic-2026 10:00 (America/Santiago), post 476910201.
+- YouTube Short: 20-dic-2026 16:00 (America/Santiago), post 476910260 — «¿Cómo sabe el robot aspiradora que viene una escalera? #shorts».
