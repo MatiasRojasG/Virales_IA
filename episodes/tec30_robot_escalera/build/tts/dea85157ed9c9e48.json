@@ -1,0 +1,26 @@
+{
+ "text": "Son sensores de desnivel.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Son",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "sensores",
+   "start": 0.343458,
+   "end": 0.767374
+  },
+  {
+   "text": "de",
+   "start": 0.789125,
+   "end": 0.843458
+  },
+  {
+   "text": "desnivel",
+   "start": 0.865208,
+   "end": 1.310874
+  }
+ ]
+}

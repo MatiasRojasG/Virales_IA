@@ -1,0 +1,71 @@
+{
+ "text": "El robot va directo a la escalera… y frena justo en el borde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "robot",
+   "start": 0.245666,
+   "end": 0.484791
+  },
+  {
+   "text": "va",
+   "start": 0.52825,
+   "end": 0.615208
+  },
+  {
+   "text": "directo",
+   "start": 0.636958,
+   "end": 0.963041
+  },
+  {
+   "text": "a",
+   "start": 0.963041,
+   "end": 0.995666
+  },
+  {
+   "text": "la",
+   "start": 1.017375,
+   "end": 1.05
+  },
+  {
+   "text": "escalera",
+   "start": 1.082625,
+   "end": 1.528291
+  },
+  {
+   "text": "y",
+   "start": 1.767375,
+   "end": 1.821708
+  },
+  {
+   "text": "frena",
+   "start": 1.843458,
+   "end": 2.104333
+  },
+  {
+   "text": "justo",
+   "start": 2.126083,
+   "end": 2.419541
+  },
+  {
+   "text": "en",
+   "start": 2.441291,
+   "end": 2.495624
+  },
+  {
+   "text": "el",
+   "start": 2.506541,
+   "end": 2.593499
+  },
+  {
+   "text": "borde",
+   "start": 2.626083,
+   "end": 2.908708
+  }
+ ]
+}

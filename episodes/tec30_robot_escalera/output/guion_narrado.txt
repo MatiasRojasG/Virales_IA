@@ -1,0 +1,29 @@
+[hook] (  0.1s –   5.6s)
+El robot va directo a la escalera… y frena justo en el borde. ¿Cómo supo que ahí no había piso?
+
+[abajo] (  5.6s –  11.2s)
+Si lo das vuelta, adelante tiene unas ventanitas mirando al suelo. Son sensores de desnivel.
+
+[luz] ( 11.2s –  19.3s)
+Cada uno lanza una luz que no vemos: infrarroja. Si hay piso, la luz rebota y vuelve. Si no hay piso… casi no vuelve nada.
+
+[prueba] ( 19.3s –  26.0s)
+Lo simulamos: el robot cruza la pieza midiendo cuánta luz vuelve. Y justo en el borde, la señal se desploma.
+
+[regla] ( 26.0s –  30.1s)
+La regla es simple: si vuelve muy poca luz, frena y retrocede.
+
+[alfombra] ( 30.1s –  32.5s)
+Pero, ¿qué pasa con una alfombra negra?
+
+[traga] ( 32.5s –  40.2s)
+Lo negro se traga la luz. En este ejemplo vuelve menos de un décimo… bajo el límite. Para el robot, es un precipicio.
+
+[fabricantes] ( 40.2s –  46.5s)
+Y no es un error raro: los fabricantes lo reconocen. Por eso tu robot a veces no limpia la alfombra oscura.
+
+[limite] ( 46.5s –  51.9s)
+Ojo: si los sensores se llenan de polvo, también se confunden. Límpialos de vez en cuando.
+
+[cierre] ( 51.9s –  56.9s)
+¿Cómo supo que venía la escalera? No vio el hoyo: notó que su luz… no volvió.

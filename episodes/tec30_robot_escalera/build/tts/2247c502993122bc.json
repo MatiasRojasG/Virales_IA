@@ -1,0 +1,51 @@
+{
+ "text": "Cada uno lanza una luz que no vemos: infrarroja.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "uno",
+   "start": 0.354333,
+   "end": 0.528249
+  },
+  {
+   "text": "lanza",
+   "start": 0.55,
+   "end": 0.843458
+  },
+  {
+   "text": "una",
+   "start": 0.886958,
+   "end": 1.039124
+  },
+  {
+   "text": "luz",
+   "start": 1.060875,
+   "end": 1.223916
+  },
+  {
+   "text": "que",
+   "start": 1.267375,
+   "end": 1.332583
+  },
+  {
+   "text": "no",
+   "start": 1.354333,
+   "end": 1.473916
+  },
+  {
+   "text": "vemos",
+   "start": 1.495666,
+   "end": 1.843499
+  },
+  {
+   "text": "infrarroja",
+   "start": 2.006541,
+   "end": 2.626124
+  }
+ ]
+}

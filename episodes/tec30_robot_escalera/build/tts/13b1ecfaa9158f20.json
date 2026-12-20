@@ -1,0 +1,46 @@
+{
+ "text": "Si hay piso, la luz rebota y vuelve.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "hay",
+   "start": 0.267375,
+   "end": 0.376083
+  },
+  {
+   "text": "piso",
+   "start": 0.452166,
+   "end": 0.734791
+  },
+  {
+   "text": "la",
+   "start": 0.984791,
+   "end": 1.082624
+  },
+  {
+   "text": "luz",
+   "start": 1.104333,
+   "end": 1.234749
+  },
+  {
+   "text": "rebota",
+   "start": 1.267375,
+   "end": 1.571708
+  },
+  {
+   "text": "y",
+   "start": 1.604333,
+   "end": 1.636958
+  },
+  {
+   "text": "vuelve",
+   "start": 1.669583,
+   "end": 1.984791
+  }
+ ]
+}

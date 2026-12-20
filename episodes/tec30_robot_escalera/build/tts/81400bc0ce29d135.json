@@ -1,0 +1,66 @@
+{
+ "text": "La regla es simple: si vuelve muy poca luz, frena y retrocede.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "regla",
+   "start": 0.27825,
+   "end": 0.517375
+  },
+  {
+   "text": "es",
+   "start": 0.52825,
+   "end": 0.604333
+  },
+  {
+   "text": "simple",
+   "start": 0.604333,
+   "end": 0.941291
+  },
+  {
+   "text": "si",
+   "start": 1.180416,
+   "end": 1.289124
+  },
+  {
+   "text": "vuelve",
+   "start": 1.332625,
+   "end": 1.560875
+  },
+  {
+   "text": "muy",
+   "start": 1.593458,
+   "end": 1.767374
+  },
+  {
+   "text": "poca",
+   "start": 1.843458,
+   "end": 2.028249
+  },
+  {
+   "text": "luz",
+   "start": 2.039125,
+   "end": 2.289125
+  },
+  {
+   "text": "frena",
+   "start": 2.52825,
+   "end": 2.821708
+  },
+  {
+   "text": "y",
+   "start": 2.865208,
+   "end": 2.897833
+  },
+  {
+   "text": "retrocede",
+   "start": 2.930416,
+   "end": 3.473874
+  }
+ ]
+}

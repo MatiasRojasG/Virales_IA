@@ -1,0 +1,36 @@
+{
+ "text": "¿Cómo supo que venía la escalera?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "supo",
+   "start": 0.310875,
+   "end": 0.539125
+  },
+  {
+   "text": "que",
+   "start": 0.593458,
+   "end": 0.658666
+  },
+  {
+   "text": "venía",
+   "start": 0.680416,
+   "end": 0.952166
+  },
+  {
+   "text": "la",
+   "start": 0.963041,
+   "end": 1.006499
+  },
+  {
+   "text": "escalera",
+   "start": 1.039125,
+   "end": 1.473916
+  }
+ ]
+}

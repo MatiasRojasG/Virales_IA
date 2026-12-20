@@ -1,0 +1,56 @@
+{
+ "text": "No vio el hoyo: notó que su luz… no volvió.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "vio",
+   "start": 0.289125,
+   "end": 0.441291
+  },
+  {
+   "text": "el",
+   "start": 0.473916,
+   "end": 0.571749
+  },
+  {
+   "text": "hoyo",
+   "start": 0.582625,
+   "end": 0.876083
+  },
+  {
+   "text": "notó",
+   "start": 1.115208,
+   "end": 1.397833
+  },
+  {
+   "text": "que",
+   "start": 1.463041,
+   "end": 1.528249
+  },
+  {
+   "text": "su",
+   "start": 1.55,
+   "end": 1.658708
+  },
+  {
+   "text": "luz",
+   "start": 1.680416,
+   "end": 1.941291
+  },
+  {
+   "text": "no",
+   "start": 2.126083,
+   "end": 2.267374
+  },
+  {
+   "text": "volvió",
+   "start": 2.3,
+   "end": 2.615208
+  }
+ ]
+}

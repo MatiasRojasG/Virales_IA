@@ -1,0 +1,51 @@
+{
+ "text": "Y justo en el borde, la señal se desploma.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "justo",
+   "start": 0.191291,
+   "end": 0.495624
+  },
+  {
+   "text": "en",
+   "start": 0.517375,
+   "end": 0.560833
+  },
+  {
+   "text": "el",
+   "start": 0.57175,
+   "end": 0.669583
+  },
+  {
+   "text": "borde",
+   "start": 0.702166,
+   "end": 1.028249
+  },
+  {
+   "text": "la",
+   "start": 1.27825,
+   "end": 1.386958
+  },
+  {
+   "text": "señal",
+   "start": 1.397833,
+   "end": 1.723916
+  },
+  {
+   "text": "se",
+   "start": 1.756541,
+   "end": 1.843499
+  },
+  {
+   "text": "desploma",
+   "start": 1.865208,
+   "end": 2.343458
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Si lo das vuelta, adelante tiene unas ventanitas mirando al suelo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "lo",
+   "start": 0.267375,
+   "end": 0.343458
+  },
+  {
+   "text": "das",
+   "start": 0.365208,
+   "end": 0.528249
+  },
+  {
+   "text": "vuelta",
+   "start": 0.560875,
+   "end": 0.865208
+  },
+  {
+   "text": "adelante",
+   "start": 1.060875,
+   "end": 1.495666
+  },
+  {
+   "text": "tiene",
+   "start": 1.57175,
+   "end": 1.767416
+  },
+  {
+   "text": "unas",
+   "start": 1.8,
+   "end": 1.984791
+  },
+  {
+   "text": "ventanitas",
+   "start": 2.006541,
+   "end": 2.539166
+  },
+  {
+   "text": "mirando",
+   "start": 2.560875,
+   "end": 2.886958
+  },
+  {
+   "text": "al",
+   "start": 2.886958,
+   "end": 2.973916
+  },
+  {
+   "text": "suelo",
+   "start": 3.006541,
+   "end": 3.321749
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "Si no hay piso… casi no vuelve nada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "no",
+   "start": 0.27825,
+   "end": 0.408666
+  },
+  {
+   "text": "hay",
+   "start": 0.408708,
+   "end": 0.506541
+  },
+  {
+   "text": "piso",
+   "start": 0.582625,
+   "end": 0.86525
+  },
+  {
+   "text": "casi",
+   "start": 1.180416,
+   "end": 1.441291
+  },
+  {
+   "text": "no",
+   "start": 1.473916,
+   "end": 1.571749
+  },
+  {
+   "text": "vuelve",
+   "start": 1.604333,
+   "end": 1.854333
+  },
+  {
+   "text": "nada",
+   "start": 1.886958,
+   "end": 2.169583
+  }
+ ]
+}

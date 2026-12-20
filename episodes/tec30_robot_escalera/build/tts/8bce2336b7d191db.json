@@ -1,0 +1,61 @@
+{
+ "text": "En este ejemplo vuelve menos de un décimo… bajo el límite.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.215082
+  },
+  {
+   "text": "este",
+   "start": 0.238666,
+   "end": 0.450916
+  },
+  {
+   "text": "ejemplo",
+   "start": 0.46275,
+   "end": 0.792958
+  },
+  {
+   "text": "vuelve",
+   "start": 0.828291,
+   "end": 1.087707
+  },
+  {
+   "text": "menos",
+   "start": 1.111333,
+   "end": 1.406124
+  },
+  {
+   "text": "de",
+   "start": 1.4415,
+   "end": 1.500458
+  },
+  {
+   "text": "un",
+   "start": 1.547625,
+   "end": 1.665541
+  },
+  {
+   "text": "décimo",
+   "start": 1.71275,
+   "end": 2.113708
+  },
+  {
+   "text": "bajo",
+   "start": 2.443875,
+   "end": 2.656125
+  },
+  {
+   "text": "el",
+   "start": 2.679708,
+   "end": 2.738666
+  },
+  {
+   "text": "límite",
+   "start": 2.738666,
+   "end": 3.139624
+  }
+ ]
+}

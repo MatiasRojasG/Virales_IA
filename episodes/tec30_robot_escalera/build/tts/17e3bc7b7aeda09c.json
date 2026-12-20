@@ -1,0 +1,61 @@
+{
+ "text": "Lo simulamos: el robot cruza la pieza midiendo cuánta luz vuelve.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "simulamos",
+   "start": 0.234791,
+   "end": 0.810874
+  },
+  {
+   "text": "el",
+   "start": 1.060875,
+   "end": 1.158708
+  },
+  {
+   "text": "robot",
+   "start": 1.169583,
+   "end": 1.419583
+  },
+  {
+   "text": "cruza",
+   "start": 1.495666,
+   "end": 1.734791
+  },
+  {
+   "text": "la",
+   "start": 1.745666,
+   "end": 1.821749
+  },
+  {
+   "text": "pieza",
+   "start": 1.897833,
+   "end": 2.126083
+  },
+  {
+   "text": "midiendo",
+   "start": 2.158708,
+   "end": 2.495666
+  },
+  {
+   "text": "cuánta",
+   "start": 2.560875,
+   "end": 2.8
+  },
+  {
+   "text": "luz",
+   "start": 2.82175,
+   "end": 2.973916
+  },
+  {
+   "text": "vuelve",
+   "start": 3.006541,
+   "end": 3.310874
+  }
+ ]
+}

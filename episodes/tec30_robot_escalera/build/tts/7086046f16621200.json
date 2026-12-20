@@ -1,0 +1,61 @@
+{
+ "text": "Por eso tu robot a veces no limpia la alfombra oscura.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.223916,
+   "end": 0.397832
+  },
+  {
+   "text": "tu",
+   "start": 0.463041,
+   "end": 0.528249
+  },
+  {
+   "text": "robot",
+   "start": 0.55,
+   "end": 0.832625
+  },
+  {
+   "text": "a",
+   "start": 0.843458,
+   "end": 0.897791
+  },
+  {
+   "text": "veces",
+   "start": 0.919583,
+   "end": 1.213041
+  },
+  {
+   "text": "no",
+   "start": 1.245666,
+   "end": 1.354374
+  },
+  {
+   "text": "limpia",
+   "start": 1.376083,
+   "end": 1.680416
+  },
+  {
+   "text": "la",
+   "start": 1.702166,
+   "end": 1.756499
+  },
+  {
+   "text": "alfombra",
+   "start": 1.767375,
+   "end": 2.158666
+  },
+  {
+   "text": "oscura",
+   "start": 2.191291,
+   "end": 2.582582
+  }
+ ]
+}

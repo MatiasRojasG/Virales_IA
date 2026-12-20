@@ -1,0 +1,41 @@
+{
+ "text": "Pero, ¿qué pasa con una alfombra negra?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "qué",
+   "start": 0.539125,
+   "end": 0.593458
+  },
+  {
+   "text": "pasa",
+   "start": 0.669583,
+   "end": 0.843499
+  },
+  {
+   "text": "con",
+   "start": 0.897833,
+   "end": 0.984791
+  },
+  {
+   "text": "una",
+   "start": 0.995666,
+   "end": 1.136957
+  },
+  {
+   "text": "alfombra",
+   "start": 1.158708,
+   "end": 1.528291
+  },
+  {
+   "text": "negra",
+   "start": 1.560875,
+   "end": 1.876083
+  }
+ ]
+}
