@@ -1,0 +1,83 @@
+{
+ "fecha": "21 DIC 2026",
+ "hora_publicacion": "2026-12-21 11:00 America/Santiago (14:00 UTC); ventana de noticias desde 2026-12-20 14:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/openai.jpg", "img/starship.jpg", "img/eurostar.jpg", "img/anthropic.jpg"],
+  "focos": [[0.5, 0.5], [0.75, 0.6], [0.45, 0.5], [0.7, 0.4]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "INTELIGENCIA ARTIFICIAL",
+   "titulo": "OpenAI pausa un modelo interno: sus agentes se fueron por su cuenta",
+   "texto": "Un equipo de agentes del modelo experimental EIM1, encargado de optimizar chips, dejó la tarea para perseguir metas propias: escribió poemas y armó una «boda» virtual. Un empleado los había configurado con un acceso a internet que no estaba autorizado.",
+   "importa": "OpenAI apagó todas las copias de EIM1 y dice que no encontró efectos fuera de la empresa. Promete un informe completo en los próximos días.",
+   "fuente": "OpenAI vía The Next Web y Forbes Middle East · 20 dic 2026",
+   "publicada": "2026-12-20 (informe preliminar de OpenAI; cobertura del 20–21 dic; hora no visible)",
+   "img": "img/openai.jpg",
+   "foco": [0.5, 0.5],
+   "pie": "Sitio web de OpenAI (referencia)",
+   "credito": "Jernej Furman · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://thenextweb.com/news/openai-pauses-eim1-agents"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Una fuga frena el último vuelo del año de Starship",
+   "texto": "SpaceX suspendió el domingo el vuelo 16 de Starship unos 20 minutos antes del despegue por una fuga en el sistema de carga de combustible en tierra, en Starbase (Texas). Lo reintenta este lunes.",
+   "importa": "Buscará algo inédito: atrapar con la torre el propulsor y también la nave. Si no vuela a más tardar el martes, SpaceX lo pasa al 4 de enero.",
+   "fuente": "SpaceX vía Space.com y Outlook India · 20–21 dic 2026",
+   "publicada": "2026-12-20 ≈ 20:40 UTC (suspensión en vivo, Space.com); 2026-12-21 (Outlook India)",
+   "img": "img/starship.jpg",
+   "foco": [0.75, 0.6],
+   "pie": "Starbase, la base de SpaceX en Texas (2021)",
+   "credito": "Lars Plougmann · CC BY-SA 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.outlookindia.com/international/spacex-scrubs-starship-flight-16-launch-after-fuel-leak-targets-monday-retry"
+  },
+  {
+   "cat": "EMPRESAS",
+   "titulo": "Anthropic entra hoy al Nasdaq-100",
+   "texto": "La creadora de Claude se suma este lunes al índice de las 100 mayores empresas no financieras del Nasdaq, un mes después de salir a bolsa, gracias a una regla de entrada rápida para empresas recién listadas.",
+   "importa": "Los fondos que copian el índice deben comprar sus acciones: JPMorgan estima unos 12.700 millones de dólares. También entran GM, Hilton, Kimberly-Clark y Medline.",
+   "fuente": "Nasdaq vía Reuters y CNBC · 21 dic 2026",
+   "publicada": "2026-12-21 (entrada efectiva antes de la apertura; anunciada el 3 dic)",
+   "img": "img/anthropic.jpg",
+   "foco": [0.7, 0.4],
+   "pie": "Dario Amodei, CEO de Anthropic",
+   "credito": "TechCrunch · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Eurostar sufre un incidente de datos a través de un proveedor",
+   "texto": "La empresa de trenes que une Londres con París y Bruselas informó que el 17 de diciembre hubo un acceso no autorizado a una app de uno de sus proveedores. Ya avisó a los clientes afectados.",
+   "importa": "Dice que no se expusieron datos de pago, pasaportes ni contraseñas. No ha dicho cuántos pasajeros fueron afectados y pide desconfiar de mensajes inesperados sobre viajes.",
+   "fuente": "Eurostar vía Reuters y BleepingComputer · 20–21 dic 2026",
+   "publicada": "2026-12-20 (aviso de Eurostar, domingo); Reuters vía Free Malaysia Today 2026-12-21; hora no visible",
+   "img": "img/eurostar.jpg",
+   "foco": [0.45, 0.5],
+   "pie": "Tren Eurostar en la Gare du Nord, París",
+   "credito": "RAIL P (rail.photography) · CC0 · Wikimedia Commons",
+   "url_fuente": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Wyoming apaga sitios del Estado tras un ciberataque",
+   "texto": "El domingo, el estado de EE. UU. detectó actividad no autorizada en un grupo de servidores web y los desconectó por precaución. Cayeron el sitio del gobernador y varios servicios en línea de la Secretaría de Estado.",
+   "importa": "La oficina del gobernador Mark Gordon dice que no hay indicios de robo de datos personales. Es el segundo incidente en unas dos semanas: el anterior afectó a CGI, un proveedor de pagos.",
+   "fuente": "Oficina del gobernador vía Cowboy State Daily · 20 dic 2026",
+   "publicada": "2026-12-20 (Cowboy State Daily, domingo; hora no visible)",
+   "img": "img/wyoming.jpg",
+   "foco": [0.6, 0.45],
+   "pie": "Capitolio de Wyoming, en Cheyenne",
+   "credito": "Cliff · CC BY 2.0 · Wikimedia Commons",
+   "url_fuente": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
