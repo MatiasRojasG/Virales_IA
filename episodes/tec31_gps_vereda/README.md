@@ -24,3 +24,9 @@ Tu celular calcula dónde estás según cuánto tarda en llegar la señal de cad
 Guárdalo para no olvidarlo.
 Fuentes: GPS.gov; Android Developers Blog (Google, 2020); simulación propia.
 #stheqia #gps #tecnologia #celulares #mapas #ciencia #satelites
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `1fdd556711b6809955a8cf821199bb48793eda7f`.
+- Instagram Reel: 21-dic-2026 11:00 (America/Santiago), post 478426930.
+- YouTube Short: 21-dic-2026 16:00 (America/Santiago), post 478427053 — «¿Por qué el GPS te pone en la vereda de enfrente? #shorts».
+- Carrusel de noticias del día: 10:00, post 478411169.
