@@ -1,0 +1,81 @@
+{
+ "text": "Así, los errores de vereda bajaron cerca de un 75 setenta y cinco por ciento.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.097166,
+   "end": 0.415582
+  },
+  {
+   "text": "los",
+   "start": 0.698583,
+   "end": 0.887249
+  },
+  {
+   "text": "errores",
+   "start": 0.88725,
+   "end": 1.22925
+  },
+  {
+   "text": "de",
+   "start": 1.241041,
+   "end": 1.299999
+  },
+  {
+   "text": "vereda",
+   "start": 1.323583,
+   "end": 1.630166
+  },
+  {
+   "text": "bajaron",
+   "start": 1.653791,
+   "end": 2.019374
+  },
+  {
+   "text": "cerca",
+   "start": 2.042916,
+   "end": 2.361332
+  },
+  {
+   "text": "de",
+   "start": 2.384916,
+   "end": 2.455666
+  },
+  {
+   "text": "un",
+   "start": 2.502833,
+   "end": 2.620749
+  },
+  {
+   "text": "75",
+   "start": 2.644333,
+   "end": 3.4226239
+  },
+  {
+   "text": "setenta",
+   "start": 3.458,
+   "end": 3.847166
+  },
+  {
+   "text": "y",
+   "start": 3.882541,
+   "end": 3.9061239
+  },
+  {
+   "text": "cinco",
+   "start": 3.953291,
+   "end": 4.236291
+  },
+  {
+   "text": "por",
+   "start": 4.295291,
+   "end": 4.401416
+  },
+  {
+   "text": "ciento",
+   "start": 4.425,
+   "end": 4.814166
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "¿Por qué el GPS se confunde entre edificios?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "qué",
+   "start": 0.267375,
+   "end": 0.343458
+  },
+  {
+   "text": "el",
+   "start": 0.354333,
+   "end": 0.430416
+  },
+  {
+   "text": "GPS",
+   "start": 0.452166,
+   "end": 0.908707
+  },
+  {
+   "text": "se",
+   "start": 0.930416,
+   "end": 1.006499
+  },
+  {
+   "text": "confunde",
+   "start": 1.060875,
+   "end": 1.441291
+  },
+  {
+   "text": "entre",
+   "start": 1.484791,
+   "end": 1.626082
+  },
+  {
+   "text": "edificios",
+   "start": 1.636958,
+   "end": 2.191291
+  }
+ ]
+}

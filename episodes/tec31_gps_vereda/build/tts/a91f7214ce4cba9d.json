@@ -1,0 +1,56 @@
+{
+ "text": "Si ignoras las rebotadas, el punto vuelve a tu vereda.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "ignoras",
+   "start": 0.267375,
+   "end": 0.626083
+  },
+  {
+   "text": "las",
+   "start": 0.647833,
+   "end": 0.745666
+  },
+  {
+   "text": "rebotadas",
+   "start": 0.810875,
+   "end": 1.310875
+  },
+  {
+   "text": "el",
+   "start": 1.57175,
+   "end": 1.658708
+  },
+  {
+   "text": "punto",
+   "start": 1.745666,
+   "end": 1.995666
+  },
+  {
+   "text": "vuelve",
+   "start": 2.02825,
+   "end": 2.27825
+  },
+  {
+   "text": "a",
+   "start": 2.289125,
+   "end": 2.332583
+  },
+  {
+   "text": "tu",
+   "start": 2.397833,
+   "end": 2.463041
+  },
+  {
+   "text": "vereda",
+   "start": 2.484791,
+   "end": 2.832624
+  }
+ ]
+}

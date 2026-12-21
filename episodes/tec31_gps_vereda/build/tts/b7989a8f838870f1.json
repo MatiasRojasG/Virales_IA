@@ -1,0 +1,86 @@
+{
+ "text": "Lo simulamos: un peatón en esta vereda, y tres señales rebotadas en el edificio de enfrente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "simulamos",
+   "start": 0.223916,
+   "end": 0.789124
+  },
+  {
+   "text": "un",
+   "start": 1.02825,
+   "end": 1.180416
+  },
+  {
+   "text": "peatón",
+   "start": 1.191291,
+   "end": 1.473916
+  },
+  {
+   "text": "en",
+   "start": 1.484791,
+   "end": 1.571749
+  },
+  {
+   "text": "esta",
+   "start": 1.582625,
+   "end": 1.789166
+  },
+  {
+   "text": "vereda",
+   "start": 1.810875,
+   "end": 2.147833
+  },
+  {
+   "text": "y",
+   "start": 2.397833,
+   "end": 2.452166
+  },
+  {
+   "text": "tres",
+   "start": 2.52825,
+   "end": 2.680416
+  },
+  {
+   "text": "señales",
+   "start": 2.680416,
+   "end": 3.082582
+  },
+  {
+   "text": "rebotadas",
+   "start": 3.126083,
+   "end": 3.626083
+  },
+  {
+   "text": "en",
+   "start": 3.626083,
+   "end": 3.691291
+  },
+  {
+   "text": "el",
+   "start": 3.713041,
+   "end": 3.799999
+  },
+  {
+   "text": "edificio",
+   "start": 3.810875,
+   "end": 4.245666
+  },
+  {
+   "text": "de",
+   "start": 4.27825,
+   "end": 4.332583
+  },
+  {
+   "text": "enfrente",
+   "start": 4.386958,
+   "end": 4.756541
+  }
+ ]
+}

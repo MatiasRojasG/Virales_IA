@@ -1,0 +1,61 @@
+{
+ "text": "Tu celular escucha satélites a unos veinte mil kilómetros de altura.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tu",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "celular",
+   "start": 0.226875,
+   "end": 0.60425
+  },
+  {
+   "text": "escucha",
+   "start": 0.616041,
+   "end": 0.981624
+  },
+  {
+   "text": "satélites",
+   "start": 0.993416,
+   "end": 1.594791
+  },
+  {
+   "text": "a",
+   "start": 1.594791,
+   "end": 1.653749
+  },
+  {
+   "text": "unos",
+   "start": 1.700958,
+   "end": 1.960374
+  },
+  {
+   "text": "veinte",
+   "start": 1.99575,
+   "end": 2.266958
+  },
+  {
+   "text": "mil",
+   "start": 2.302375,
+   "end": 2.514625
+  },
+  {
+   "text": "kilómetros",
+   "start": 2.573583,
+   "end": 3.104249
+  },
+  {
+   "text": "de",
+   "start": 3.127833,
+   "end": 3.163208
+  },
+  {
+   "text": "altura",
+   "start": 3.175,
+   "end": 3.564166
+  }
+ ]
+}

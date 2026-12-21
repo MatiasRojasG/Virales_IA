@@ -1,0 +1,41 @@
+{
+ "text": "Porque una señal rebotó… y llegó tarde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.093458,
+   "end": 0.343458
+  },
+  {
+   "text": "una",
+   "start": 0.376083,
+   "end": 0.528249
+  },
+  {
+   "text": "señal",
+   "start": 0.55,
+   "end": 0.865208
+  },
+  {
+   "text": "rebotó",
+   "start": 0.886958,
+   "end": 1.267374
+  },
+  {
+   "text": "y",
+   "start": 1.495666,
+   "end": 1.539124
+  },
+  {
+   "text": "llegó",
+   "start": 1.593458,
+   "end": 1.821708
+  },
+  {
+   "text": "tarde",
+   "start": 1.897833,
+   "end": 2.169583
+  }
+ ]
+}

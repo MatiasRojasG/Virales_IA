@@ -1,0 +1,71 @@
+{
+ "text": "Pides un auto… y el mapa te pone en la vereda de enfrente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pides",
+   "start": 0.093458,
+   "end": 0.354333
+  },
+  {
+   "text": "un",
+   "start": 0.386958,
+   "end": 0.463041
+  },
+  {
+   "text": "auto",
+   "start": 0.473916,
+   "end": 0.767374
+  },
+  {
+   "text": "y",
+   "start": 1.006541,
+   "end": 1.071749
+  },
+  {
+   "text": "el",
+   "start": 1.07175,
+   "end": 1.180458
+  },
+  {
+   "text": "mapa",
+   "start": 1.213041,
+   "end": 1.452166
+  },
+  {
+   "text": "te",
+   "start": 1.517375,
+   "end": 1.560833
+  },
+  {
+   "text": "pone",
+   "start": 1.647833,
+   "end": 1.832624
+  },
+  {
+   "text": "en",
+   "start": 1.897833,
+   "end": 1.919583
+  },
+  {
+   "text": "la",
+   "start": 1.941291,
+   "end": 2.017374
+  },
+  {
+   "text": "vereda",
+   "start": 2.039125,
+   "end": 2.332583
+  },
+  {
+   "text": "de",
+   "start": 2.354333,
+   "end": 2.408666
+  },
+  {
+   "text": "enfrente",
+   "start": 2.463041,
+   "end": 2.832624
+  }
+ ]
+}

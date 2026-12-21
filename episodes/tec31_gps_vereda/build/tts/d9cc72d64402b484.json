@@ -1,0 +1,86 @@
+{
+ "text": "Con eso, los errores de vereda bajaron cerca de un 75 setenta y cinco por ciento.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "eso",
+   "start": 0.250458,
+   "end": 0.509874
+  },
+  {
+   "text": "los",
+   "start": 0.769333,
+   "end": 0.946208
+  },
+  {
+   "text": "errores",
+   "start": 0.946208,
+   "end": 1.276416
+  },
+  {
+   "text": "de",
+   "start": 1.288208,
+   "end": 1.347166
+  },
+  {
+   "text": "vereda",
+   "start": 1.37075,
+   "end": 1.677333
+  },
+  {
+   "text": "bajaron",
+   "start": 1.700958,
+   "end": 2.054749
+  },
+  {
+   "text": "cerca",
+   "start": 2.078291,
+   "end": 2.396707
+  },
+  {
+   "text": "de",
+   "start": 2.420291,
+   "end": 2.491041
+  },
+  {
+   "text": "un",
+   "start": 2.538208,
+   "end": 2.667916
+  },
+  {
+   "text": "75",
+   "start": 2.6915,
+   "end": 3.4697909
+  },
+  {
+   "text": "setenta",
+   "start": 3.505208,
+   "end": 3.894374
+  },
+  {
+   "text": "y",
+   "start": 3.929708,
+   "end": 3.9532909
+  },
+  {
+   "text": "cinco",
+   "start": 4.000458,
+   "end": 4.283458
+  },
+  {
+   "text": "por",
+   "start": 4.342458,
+   "end": 4.448583
+  },
+  {
+   "text": "ciento",
+   "start": 4.472166,
+   "end": 4.873124
+  }
+ ]
+}

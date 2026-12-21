@@ -1,0 +1,56 @@
+{
+ "text": "Android usa modelos tres D de los edificios para detectarlas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Android",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "usa",
+   "start": 0.441291,
+   "end": 0.604332
+  },
+  {
+   "text": "modelos",
+   "start": 0.636958,
+   "end": 1.017374
+  },
+  {
+   "text": "tres",
+   "start": 1.060875,
+   "end": 1.213041
+  },
+  {
+   "text": "D",
+   "start": 1.234791,
+   "end": 1.299999
+  },
+  {
+   "text": "de",
+   "start": 1.32175,
+   "end": 1.386958
+  },
+  {
+   "text": "los",
+   "start": 1.408708,
+   "end": 1.560874
+  },
+  {
+   "text": "edificios",
+   "start": 1.560875,
+   "end": 1.995666
+  },
+  {
+   "text": "para",
+   "start": 2.060875,
+   "end": 2.213041
+  },
+  {
+   "text": "detectarlas",
+   "start": 2.234791,
+   "end": 2.930457
+  }
+ ]
+}

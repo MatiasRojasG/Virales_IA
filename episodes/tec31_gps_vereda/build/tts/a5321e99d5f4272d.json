@@ -1,0 +1,61 @@
+{
+ "text": "El rebote es un camino más largo: la señal llega tarde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "rebote",
+   "start": 0.234791,
+   "end": 0.560874
+  },
+  {
+   "text": "es",
+   "start": 0.582625,
+   "end": 0.691333
+  },
+  {
+   "text": "un",
+   "start": 0.713041,
+   "end": 0.843457
+  },
+  {
+   "text": "camino",
+   "start": 0.843458,
+   "end": 1.147791
+  },
+  {
+   "text": "más",
+   "start": 1.169583,
+   "end": 1.365249
+  },
+  {
+   "text": "largo",
+   "start": 1.386958,
+   "end": 1.680416
+  },
+  {
+   "text": "la",
+   "start": 1.897833,
+   "end": 2.006541
+  },
+  {
+   "text": "señal",
+   "start": 2.017375,
+   "end": 2.332583
+  },
+  {
+   "text": "llega",
+   "start": 2.365208,
+   "end": 2.571749
+  },
+  {
+   "text": "tarde",
+   "start": 2.647833,
+   "end": 2.908708
+  }
+ ]
+}

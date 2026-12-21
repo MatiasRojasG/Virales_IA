@@ -1,0 +1,31 @@
+{
+ "text": "¿Por qué te puso enfrente?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "qué",
+   "start": 0.267375,
+   "end": 0.332583
+  },
+  {
+   "text": "te",
+   "start": 0.397833,
+   "end": 0.441291
+  },
+  {
+   "text": "puso",
+   "start": 0.517375,
+   "end": 0.702166
+  },
+  {
+   "text": "enfrente",
+   "start": 0.723916,
+   "end": 1.115207
+  }
+ ]
+}

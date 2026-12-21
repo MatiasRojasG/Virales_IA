@@ -1,0 +1,51 @@
+{
+ "text": "Pero en la ciudad, los edificios tapan muchos satélites.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "en",
+   "start": 0.256541,
+   "end": 0.299999
+  },
+  {
+   "text": "la",
+   "start": 0.32175,
+   "end": 0.397833
+  },
+  {
+   "text": "ciudad",
+   "start": 0.419583,
+   "end": 0.745666
+  },
+  {
+   "text": "los",
+   "start": 0.984791,
+   "end": 1.147832
+  },
+  {
+   "text": "edificios",
+   "start": 1.147833,
+   "end": 1.615208
+  },
+  {
+   "text": "tapan",
+   "start": 1.669583,
+   "end": 1.919583
+  },
+  {
+   "text": "muchos",
+   "start": 1.952166,
+   "end": 2.256499
+  },
+  {
+   "text": "satélites",
+   "start": 2.256541,
+   "end": 2.854374
+  }
+ ]
+}

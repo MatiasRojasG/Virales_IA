@@ -1,0 +1,61 @@
+{
+ "text": "Cada uno avisa la hora exacta en que mandó su señal.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "uno",
+   "start": 0.32175,
+   "end": 0.495666
+  },
+  {
+   "text": "avisa",
+   "start": 0.495666,
+   "end": 0.799999
+  },
+  {
+   "text": "la",
+   "start": 0.810875,
+   "end": 0.897833
+  },
+  {
+   "text": "hora",
+   "start": 0.952166,
+   "end": 1.071749
+  },
+  {
+   "text": "exacta",
+   "start": 1.082625,
+   "end": 1.473916
+  },
+  {
+   "text": "en",
+   "start": 1.495666,
+   "end": 1.604332
+  },
+  {
+   "text": "que",
+   "start": 1.604333,
+   "end": 1.658666
+  },
+  {
+   "text": "mandó",
+   "start": 1.680416,
+   "end": 1.941291
+  },
+  {
+   "text": "su",
+   "start": 1.952166,
+   "end": 2.060874
+  },
+  {
+   "text": "señal",
+   "start": 2.093458,
+   "end": 2.419541
+  }
+ ]
+}

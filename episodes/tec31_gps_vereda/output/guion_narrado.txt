@@ -1,0 +1,26 @@
+[hook] (  0.1s –   6.2s)
+Pides un auto… y el mapa te pone en la vereda de enfrente. ¿Por qué el GPS se confunde entre edificios?
+
+[satelites] (  6.2s –  12.6s)
+Tu celular escucha satélites a veinte mil kilómetros de altura. Cada uno avisa la hora exacta en que mandó su señal.
+
+[distancia] ( 12.6s –  19.4s)
+El celular mide cuánto tardó en llegar… y eso lo vuelve distancia. Con varios, busca el punto que calza con todas.
+
+[cielo] ( 19.4s –  23.5s)
+A cielo abierto, un celular suele acertar a unos cinco metros.
+
+[ciudad] ( 23.5s –  29.5s)
+Pero en la ciudad, los edificios tapan muchos satélites. Y a veces llega la señal rebotada en un muro.
+
+[tarde] ( 29.5s –  36.2s)
+El rebote es un camino más largo: la señal llega tarde. Y para el celular, tarde significa… más lejos.
+
+[prueba] ( 36.2s –  44.1s)
+Lo simulamos: tres señales rebotan en el edificio de enfrente, con unos veinte metros extra. Y el cálculo te cruza de calle.
+
+[arreglo] ( 44.1s –  55.2s)
+Si ignoras las rebotadas, el punto vuelve a tu vereda. Android las detecta con modelos 3D de los edificios, y así bajó cerca de un 75 % los errores de vereda.
+
+[cierre] ( 55.2s –  59.1s)
+¿Por qué te puso enfrente? Una señal rebotó… y llegó tarde.

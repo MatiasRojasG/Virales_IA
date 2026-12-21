@@ -1,0 +1,191 @@
+1
+00:00:00,150 --> 00:00:01,128
+Pides un auto… y
+
+2
+00:00:01,128 --> 00:00:01,954
+el mapa te pone
+
+3
+00:00:01,954 --> 00:00:03,429
+en la vereda de enfrente.
+
+4
+00:00:03,429 --> 00:00:04,266
+¿Por qué el GPS
+
+5
+00:00:04,266 --> 00:00:06,217
+se confunde
+entre edificios?
+
+6
+00:00:06,217 --> 00:00:07,703
+Tu celular
+escucha satélites
+
+7
+00:00:07,703 --> 00:00:08,917
+a veinte mil kilómetros
+
+8
+00:00:08,917 --> 00:00:09,844
+de altura.
+
+9
+00:00:09,844 --> 00:00:10,702
+Cada uno avisa la
+
+10
+00:00:10,702 --> 00:00:11,431
+hora exacta en que
+
+11
+00:00:11,431 --> 00:00:12,660
+mandó su señal.
+
+12
+00:00:12,660 --> 00:00:13,747
+El celular mide cuánto
+
+13
+00:00:13,747 --> 00:00:14,769
+tardó en llegar… y
+
+14
+00:00:14,769 --> 00:00:16,422
+eso lo vuelve distancia.
+
+15
+00:00:16,422 --> 00:00:17,617
+Con varios, busca el
+
+16
+00:00:17,617 --> 00:00:19,490
+punto que calza
+con todas.
+
+17
+00:00:19,490 --> 00:00:20,587
+A cielo abierto,
+
+18
+00:00:20,587 --> 00:00:21,837
+un celular suele acertar
+
+19
+00:00:21,837 --> 00:00:23,532
+a unos cinco metros.
+
+20
+00:00:23,532 --> 00:00:24,424
+Pero en la ciudad,
+
+21
+00:00:24,424 --> 00:00:26,783
+los edificios tapan
+muchos satélites.
+
+22
+00:00:26,783 --> 00:00:27,490
+Y a veces llega
+
+23
+00:00:27,490 --> 00:00:28,468
+la señal rebotada en
+
+24
+00:00:28,468 --> 00:00:29,521
+un muro.
+
+25
+00:00:29,521 --> 00:00:30,271
+El rebote es un
+
+26
+00:00:30,271 --> 00:00:31,325
+camino más largo:
+
+27
+00:00:31,325 --> 00:00:32,826
+la señal llega tarde.
+
+28
+00:00:32,826 --> 00:00:33,935
+Y para el celular,
+
+29
+00:00:33,935 --> 00:00:36,292
+tarde significa…
+más lejos.
+
+30
+00:00:36,292 --> 00:00:37,342
+Lo simulamos:
+
+31
+00:00:37,342 --> 00:00:38,462
+tres señales rebotan en
+
+32
+00:00:38,462 --> 00:00:39,877
+el edificio de enfrente,
+
+33
+00:00:39,877 --> 00:00:41,891
+con unos veinte
+metros extra.
+
+34
+00:00:41,891 --> 00:00:42,674
+Y el cálculo te
+
+35
+00:00:42,674 --> 00:00:44,015
+cruza de calle.
+
+36
+00:00:44,105 --> 00:00:45,584
+Si ignoras las rebotadas,
+
+37
+00:00:45,584 --> 00:00:46,410
+el punto vuelve a
+
+38
+00:00:46,410 --> 00:00:47,335
+tu vereda.
+
+39
+00:00:47,335 --> 00:00:48,345
+Android las detecta con
+
+40
+00:00:48,345 --> 00:00:50,246
+modelos 3D de
+los edificios,
+
+41
+00:00:50,246 --> 00:00:51,190
+y así bajó cerca
+
+42
+00:00:51,190 --> 00:00:53,548
+de un 75 %
+
+43
+00:00:53,548 --> 00:00:55,249
+los errores de vereda.
+
+44
+00:00:55,249 --> 00:00:56,711
+¿Por qué te
+puso enfrente?
+
+45
+00:00:56,711 --> 00:00:57,940
+Una señal rebotó… y
+
+46
+00:00:57,940 --> 00:00:59,116
+llegó tarde.

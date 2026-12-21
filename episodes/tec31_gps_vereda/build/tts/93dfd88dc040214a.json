@@ -1,0 +1,21 @@
+{
+ "text": "¿Se puede arreglar?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "puede",
+   "start": 0.310875,
+   "end": 0.452166
+  },
+  {
+   "text": "arreglar",
+   "start": 0.463041,
+   "end": 0.865207
+  }
+ ]
+}

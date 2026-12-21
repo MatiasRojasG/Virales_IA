@@ -1,0 +1,56 @@
+{
+ "text": "Y a veces llega la señal rebotada en un muro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "a",
+   "start": 0.180416,
+   "end": 0.234749
+  },
+  {
+   "text": "veces",
+   "start": 0.256541,
+   "end": 0.539166
+  },
+  {
+   "text": "llega",
+   "start": 0.582625,
+   "end": 0.789166
+  },
+  {
+   "text": "la",
+   "start": 0.8,
+   "end": 0.886958
+  },
+  {
+   "text": "señal",
+   "start": 0.886958,
+   "end": 1.202166
+  },
+  {
+   "text": "rebotada",
+   "start": 1.223916,
+   "end": 1.658707
+  },
+  {
+   "text": "en",
+   "start": 1.713041,
+   "end": 1.756499
+  },
+  {
+   "text": "un",
+   "start": 1.77825,
+   "end": 1.897833
+  },
+  {
+   "text": "muro",
+   "start": 1.941291,
+   "end": 2.191291
+  }
+ ]
+}

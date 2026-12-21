@@ -1,0 +1,66 @@
+{
+ "text": "El celular mide cuánto tardó en llegar… y eso lo vuelve distancia.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "celular",
+   "start": 0.234791,
+   "end": 0.604374
+  },
+  {
+   "text": "mide",
+   "start": 0.626083,
+   "end": 0.832624
+  },
+  {
+   "text": "cuánto",
+   "start": 0.897833,
+   "end": 1.115208
+  },
+  {
+   "text": "tardó",
+   "start": 1.180416,
+   "end": 1.376082
+  },
+  {
+   "text": "en",
+   "start": 1.408708,
+   "end": 1.473916
+  },
+  {
+   "text": "llegar",
+   "start": 1.506541,
+   "end": 1.789166
+  },
+  {
+   "text": "y",
+   "start": 2.093458,
+   "end": 2.191291
+  },
+  {
+   "text": "eso",
+   "start": 2.202166,
+   "end": 2.397832
+  },
+  {
+   "text": "lo",
+   "start": 2.430416,
+   "end": 2.506499
+  },
+  {
+   "text": "vuelve",
+   "start": 2.539125,
+   "end": 2.810875
+  },
+  {
+   "text": "distancia",
+   "start": 2.843458,
+   "end": 3.365208
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Una señal rebotó… y llegó tarde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "señal",
+   "start": 0.267375,
+   "end": 0.582583
+  },
+  {
+   "text": "rebotó",
+   "start": 0.604333,
+   "end": 0.995624
+  },
+  {
+   "text": "y",
+   "start": 1.234791,
+   "end": 1.278249
+  },
+  {
+   "text": "llegó",
+   "start": 1.32175,
+   "end": 1.55
+  },
+  {
+   "text": "tarde",
+   "start": 1.626083,
+   "end": 1.897833
+  }
+ ]
+}

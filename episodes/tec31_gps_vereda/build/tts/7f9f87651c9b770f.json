@@ -1,0 +1,56 @@
+{
+ "text": "Android las detecta con modelos tres D de los edificios,",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Android",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "las",
+   "start": 0.441291,
+   "end": 0.560874
+  },
+  {
+   "text": "detecta",
+   "start": 0.582625,
+   "end": 0.930458
+  },
+  {
+   "text": "con",
+   "start": 0.995666,
+   "end": 1.082624
+  },
+  {
+   "text": "modelos",
+   "start": 1.104333,
+   "end": 1.463041
+  },
+  {
+   "text": "tres",
+   "start": 1.506541,
+   "end": 1.669582
+  },
+  {
+   "text": "D",
+   "start": 1.702166,
+   "end": 1.767374
+  },
+  {
+   "text": "de",
+   "start": 1.789125,
+   "end": 1.865208
+  },
+  {
+   "text": "los",
+   "start": 1.886958,
+   "end": 2.039124
+  },
+  {
+   "text": "edificios",
+   "start": 2.039125,
+   "end": 2.615208
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "Y el cálculo lo cruza de calle.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "el",
+   "start": 0.191291,
+   "end": 0.299999
+  },
+  {
+   "text": "cálculo",
+   "start": 0.354333,
+   "end": 0.723916
+  },
+  {
+   "text": "lo",
+   "start": 0.745666,
+   "end": 0.810874
+  },
+  {
+   "text": "cruza",
+   "start": 0.876083,
+   "end": 1.104333
+  },
+  {
+   "text": "de",
+   "start": 1.126083,
+   "end": 1.191291
+  },
+  {
+   "text": "calle",
+   "start": 1.256541,
+   "end": 1.506541
+  }
+ ]
+}

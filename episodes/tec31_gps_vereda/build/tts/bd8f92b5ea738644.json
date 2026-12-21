@@ -1,0 +1,81 @@
+{
+ "text": "Lo simulamos: tres señales rebotan en el edificio de enfrente, con unos veinte metros extra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Lo",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "simulamos",
+   "start": 0.238666,
+   "end": 0.863666
+  },
+  {
+   "text": "tres",
+   "start": 1.146708,
+   "end": 1.299999
+  },
+  {
+   "text": "señales",
+   "start": 1.3,
+   "end": 1.724541
+  },
+  {
+   "text": "rebotan",
+   "start": 1.748125,
+   "end": 2.149083
+  },
+  {
+   "text": "en",
+   "start": 2.160833,
+   "end": 2.243374
+  },
+  {
+   "text": "el",
+   "start": 2.267,
+   "end": 2.361333
+  },
+  {
+   "text": "edificio",
+   "start": 2.373125,
+   "end": 2.82125
+  },
+  {
+   "text": "de",
+   "start": 2.856583,
+   "end": 2.891958
+  },
+  {
+   "text": "enfrente",
+   "start": 2.939166,
+   "end": 3.351916
+  },
+  {
+   "text": "con",
+   "start": 3.682083,
+   "end": 3.799999
+  },
+  {
+   "text": "unos",
+   "start": 3.811791,
+   "end": 4.059416
+  },
+  {
+   "text": "veinte",
+   "start": 4.094791,
+   "end": 4.377791
+  },
+  {
+   "text": "metros",
+   "start": 4.401416,
+   "end": 4.790582
+  },
+  {
+   "text": "extra",
+   "start": 4.790583,
+   "end": 5.156166
+  }
+ ]
+}

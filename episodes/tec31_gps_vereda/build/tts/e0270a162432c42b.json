@@ -1,0 +1,71 @@
+{
+ "text": "Y a veces lo que llega es la señal rebotada en un muro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "a",
+   "start": 0.180416,
+   "end": 0.234749
+  },
+  {
+   "text": "veces",
+   "start": 0.256541,
+   "end": 0.549999
+  },
+  {
+   "text": "lo",
+   "start": 0.57175,
+   "end": 0.636958
+  },
+  {
+   "text": "que",
+   "start": 0.691291,
+   "end": 0.756499
+  },
+  {
+   "text": "llega",
+   "start": 0.810875,
+   "end": 1.05
+  },
+  {
+   "text": "es",
+   "start": 1.093458,
+   "end": 1.158666
+  },
+  {
+   "text": "la",
+   "start": 1.180416,
+   "end": 1.278249
+  },
+  {
+   "text": "señal",
+   "start": 1.27825,
+   "end": 1.593458
+  },
+  {
+   "text": "rebotada",
+   "start": 1.615208,
+   "end": 2.049999
+  },
+  {
+   "text": "en",
+   "start": 2.104333,
+   "end": 2.147791
+  },
+  {
+   "text": "un",
+   "start": 2.180416,
+   "end": 2.289124
+  },
+  {
+   "text": "muro",
+   "start": 2.332625,
+   "end": 2.582625
+  }
+ ]
+}

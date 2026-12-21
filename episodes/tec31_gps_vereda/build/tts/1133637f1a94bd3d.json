@@ -1,0 +1,46 @@
+{
+ "text": "Y para el celular, tarde significa… más lejos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "para",
+   "start": 0.245666,
+   "end": 0.365249
+  },
+  {
+   "text": "el",
+   "start": 0.376083,
+   "end": 0.463041
+  },
+  {
+   "text": "celular",
+   "start": 0.484791,
+   "end": 0.876082
+  },
+  {
+   "text": "tarde",
+   "start": 1.202166,
+   "end": 1.452166
+  },
+  {
+   "text": "significa",
+   "start": 1.473916,
+   "end": 2.071749
+  },
+  {
+   "text": "más",
+   "start": 2.202166,
+   "end": 2.452166
+  },
+  {
+   "text": "lejos",
+   "start": 2.484791,
+   "end": 2.919582
+  }
+ ]
+}

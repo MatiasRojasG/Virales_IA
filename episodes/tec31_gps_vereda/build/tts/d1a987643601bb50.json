@@ -1,0 +1,81 @@
+{
+ "text": "Android lo hace con modelos tres D de los edificios: sabe qué satélites están tapados.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Android",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "lo",
+   "start": 0.441291,
+   "end": 0.539124
+  },
+  {
+   "text": "hace",
+   "start": 0.560875,
+   "end": 0.745666
+  },
+  {
+   "text": "con",
+   "start": 0.8,
+   "end": 0.886958
+  },
+  {
+   "text": "modelos",
+   "start": 0.908708,
+   "end": 1.245666
+  },
+  {
+   "text": "tres",
+   "start": 1.289125,
+   "end": 1.441291
+  },
+  {
+   "text": "D",
+   "start": 1.463041,
+   "end": 1.506499
+  },
+  {
+   "text": "de",
+   "start": 1.52825,
+   "end": 1.593458
+  },
+  {
+   "text": "los",
+   "start": 1.615208,
+   "end": 1.767374
+  },
+  {
+   "text": "edificios",
+   "start": 1.767375,
+   "end": 2.267375
+  },
+  {
+   "text": "sabe",
+   "start": 2.506541,
+   "end": 2.745666
+  },
+  {
+   "text": "qué",
+   "start": 2.810875,
+   "end": 2.876083
+  },
+  {
+   "text": "satélites",
+   "start": 2.897833,
+   "end": 3.452166
+  },
+  {
+   "text": "están",
+   "start": 3.452166,
+   "end": 3.767374
+  },
+  {
+   "text": "tapados",
+   "start": 3.77825,
+   "end": 4.245625
+  }
+ ]
+}

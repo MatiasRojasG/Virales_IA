@@ -1,0 +1,51 @@
+{
+ "text": "Con varios, busca el punto que calza con todas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "varios",
+   "start": 0.27825,
+   "end": 0.636958
+  },
+  {
+   "text": "busca",
+   "start": 0.908708,
+   "end": 1.147833
+  },
+  {
+   "text": "el",
+   "start": 1.158708,
+   "end": 1.213041
+  },
+  {
+   "text": "punto",
+   "start": 1.289125,
+   "end": 1.52825
+  },
+  {
+   "text": "que",
+   "start": 1.582625,
+   "end": 1.647833
+  },
+  {
+   "text": "calza",
+   "start": 1.723916,
+   "end": 1.963041
+  },
+  {
+   "text": "con",
+   "start": 2.017375,
+   "end": 2.180416
+  },
+  {
+   "text": "todas",
+   "start": 2.202166,
+   "end": 2.571749
+  }
+ ]
+}

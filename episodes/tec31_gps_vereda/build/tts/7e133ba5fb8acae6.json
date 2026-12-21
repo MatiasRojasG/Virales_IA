@@ -1,0 +1,66 @@
+{
+ "text": "Cada uno manda una señal con la hora exacta en que salió.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "uno",
+   "start": 0.343458,
+   "end": 0.517374
+  },
+  {
+   "text": "manda",
+   "start": 0.539125,
+   "end": 0.832583
+  },
+  {
+   "text": "una",
+   "start": 0.876083,
+   "end": 1.039124
+  },
+  {
+   "text": "señal",
+   "start": 1.05,
+   "end": 1.365208
+  },
+  {
+   "text": "con",
+   "start": 1.419583,
+   "end": 1.495666
+  },
+  {
+   "text": "la",
+   "start": 1.52825,
+   "end": 1.626083
+  },
+  {
+   "text": "hora",
+   "start": 1.669583,
+   "end": 1.799999
+  },
+  {
+   "text": "exacta",
+   "start": 1.82175,
+   "end": 2.213041
+  },
+  {
+   "text": "en",
+   "start": 2.245666,
+   "end": 2.343457
+  },
+  {
+   "text": "que",
+   "start": 2.343458,
+   "end": 2.408666
+  },
+  {
+   "text": "salió",
+   "start": 2.430416,
+   "end": 2.723874
+  }
+ ]
+}
