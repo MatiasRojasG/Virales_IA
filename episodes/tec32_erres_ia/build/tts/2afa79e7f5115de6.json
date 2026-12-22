@@ -1,0 +1,46 @@
+{
+ "text": "En abril, ChatGPT celebró que ya acertaba estróberri.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "abril",
+   "start": 0.202166,
+   "end": 0.517374
+  },
+  {
+   "text": "ChatGPT",
+   "start": 0.767375,
+   "end": 1.321708
+  },
+  {
+   "text": "celebró",
+   "start": 1.343458,
+   "end": 1.713041
+  },
+  {
+   "text": "que",
+   "start": 1.77825,
+   "end": 1.843458
+  },
+  {
+   "text": "ya",
+   "start": 1.897833,
+   "end": 2.006541
+  },
+  {
+   "text": "acertaba",
+   "start": 2.02825,
+   "end": 2.441291
+  },
+  {
+   "text": "estróberri",
+   "start": 2.473916,
+   "end": 2.963041
+  }
+ ]
+}

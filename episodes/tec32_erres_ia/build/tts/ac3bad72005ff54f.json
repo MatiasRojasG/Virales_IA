@@ -1,0 +1,46 @@
+{
+ "text": "Es que tú ves letras. La IA, no.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.095125,
+   "end": 0.203833
+  },
+  {
+   "text": "que",
+   "start": 0.247291,
+   "end": 0.301624
+  },
+  {
+   "text": "tú",
+   "start": 0.366833,
+   "end": 0.432041
+  },
+  {
+   "text": "ves",
+   "start": 0.453791,
+   "end": 0.616832
+  },
+  {
+   "text": "letras",
+   "start": 0.638583,
+   "end": 1.062499
+  },
+  {
+   "text": "La",
+   "start": 1.836958,
+   "end": 1.989124
+  },
+  {
+   "text": "IA",
+   "start": 2.032625,
+   "end": 2.2935
+  },
+  {
+   "text": "no.",
+   "start": 2.510875,
+   "end": 2.72825
+  }
+ ]
+}

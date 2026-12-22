@@ -1,0 +1,71 @@
+{
+ "text": "Le pasó con estróberri, frutilla en inglés: tiene tres erres… y respondía dos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "pasó",
+   "start": 0.274041,
+   "end": 0.474499
+  },
+  {
+   "text": "con",
+   "start": 0.545291,
+   "end": 0.639624
+  },
+  {
+   "text": "estróberri",
+   "start": 0.651416,
+   "end": 1.205666
+  },
+  {
+   "text": "frutilla",
+   "start": 1.488666,
+   "end": 1.901416
+  },
+  {
+   "text": "en",
+   "start": 1.960375,
+   "end": 1.99575
+  },
+  {
+   "text": "inglés",
+   "start": 2.019333,
+   "end": 2.432083
+  },
+  {
+   "text": "tiene",
+   "start": 2.738666,
+   "end": 2.950916
+  },
+  {
+   "text": "tres",
+   "start": 3.0335,
+   "end": 3.269333
+  },
+  {
+   "text": "erres",
+   "start": 3.269333,
+   "end": 3.611333
+  },
+  {
+   "text": "y",
+   "start": 3.8,
+   "end": 3.87075
+  },
+  {
+   "text": "respondía",
+   "start": 3.894333,
+   "end": 4.436791
+  },
+  {
+   "text": "dos",
+   "start": 4.472166,
+   "end": 4.790582
+  }
+ ]
+}

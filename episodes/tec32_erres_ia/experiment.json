@@ -1,0 +1,121 @@
+{
+ "gpt4o_usa": "o200k_base",
+ "o200k_base": {
+  "palabra": {
+   "texto": " ferrocarril",
+   "ids": [
+    8510,
+    27212,
+    1614,
+    311
+   ],
+   "trozos": [
+    "fer",
+    "roc",
+    "arr",
+    "il"
+   ]
+  },
+  "deletreada": {
+   "texto": "f e r r o c a r r i l",
+   "ids": [
+    69,
+    319,
+    428,
+    428,
+    293,
+    274,
+    261,
+    428,
+    428,
+    575,
+    305
+   ],
+   "trozos": [
+    "f",
+    "e",
+    "r",
+    "r",
+    "o",
+    "c",
+    "a",
+    "r",
+    "r",
+    "i",
+    "l"
+   ]
+  },
+  "strawberry": {
+   "texto": "strawberry",
+   "ids": [
+    302,
+    1618,
+    19772
+   ],
+   "trozos": [
+    "st",
+    "raw",
+    "berry"
+   ]
+  }
+ },
+ "cl100k_base": {
+  "palabra": {
+   "texto": " ferrocarril",
+   "ids": [
+    18728,
+    28787,
+    1138,
+    321
+   ],
+   "trozos": [
+    "fer",
+    "roc",
+    "arr",
+    "il"
+   ]
+  },
+  "deletreada": {
+   "texto": "f e r r o c a r r i l",
+   "ids": [
+    69,
+    384,
+    436,
+    436,
+    297,
+    272,
+    264,
+    436,
+    436,
+    602,
+    326
+   ],
+   "trozos": [
+    "f",
+    "e",
+    "r",
+    "r",
+    "o",
+    "c",
+    "a",
+    "r",
+    "r",
+    "i",
+    "l"
+   ]
+  },
+  "strawberry": {
+   "texto": "strawberry",
+   "ids": [
+    496,
+    675,
+    15717
+   ],
+   "trozos": [
+    "str",
+    "aw",
+    "berry"
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "text": "Una, dos, tres… cuatro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Una",
+   "start": 0.1,
+   "end": 0.425
+  },
+  {
+   "text": "dos",
+   "start": 0.725,
+   "end": 1.05
+  },
+  {
+   "text": "tres",
+   "start": 1.3375,
+   "end": 1.7
+  },
+  {
+   "text": "cuatro",
+   "start": 2.0,
+   "end": 2.375
+  }
+ ]
+}

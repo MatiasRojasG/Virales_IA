@@ -1,0 +1,46 @@
+{
+ "text": "Y cada pedazo se cambia por un número.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "cada",
+   "start": 0.234791,
+   "end": 0.408707
+  },
+  {
+   "text": "pedazo",
+   "start": 0.484791,
+   "end": 0.810874
+  },
+  {
+   "text": "se",
+   "start": 0.832625,
+   "end": 0.919583
+  },
+  {
+   "text": "cambia",
+   "start": 0.984791,
+   "end": 1.245666
+  },
+  {
+   "text": "por",
+   "start": 1.32175,
+   "end": 1.408708
+  },
+  {
+   "text": "un",
+   "start": 1.408708,
+   "end": 1.528249
+  },
+  {
+   "text": "número",
+   "start": 1.52825,
+   "end": 1.854333
+  }
+ ]
+}

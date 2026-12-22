@@ -1,0 +1,41 @@
+{
+ "text": "Escribe poemas, programa… ¿y no sabe contar?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Escribe",
+   "start": 0.093458,
+   "end": 0.473874
+  },
+  {
+   "text": "poemas",
+   "start": 0.55,
+   "end": 0.995666
+  },
+  {
+   "text": "programa",
+   "start": 1.234791,
+   "end": 1.691332
+  },
+  {
+   "text": "y",
+   "start": 1.876083,
+   "end": 1.952166
+  },
+  {
+   "text": "no",
+   "start": 1.973916,
+   "end": 2.104332
+  },
+  {
+   "text": "sabe",
+   "start": 2.126083,
+   "end": 2.354333
+  },
+  {
+   "text": "contar",
+   "start": 2.419583,
+   "end": 2.778291
+  }
+ ]
+}

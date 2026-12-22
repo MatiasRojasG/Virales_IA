@@ -1,0 +1,56 @@
+{
+ "text": "Antes de leer, un programa corta tu texto en pedazos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Antes",
+   "start": 0.093458,
+   "end": 0.376083
+  },
+  {
+   "text": "de",
+   "start": 0.386958,
+   "end": 0.452166
+  },
+  {
+   "text": "leer",
+   "start": 0.473916,
+   "end": 0.713041
+  },
+  {
+   "text": "un",
+   "start": 0.995666,
+   "end": 1.126082
+  },
+  {
+   "text": "programa",
+   "start": 1.136958,
+   "end": 1.495666
+  },
+  {
+   "text": "corta",
+   "start": 1.57175,
+   "end": 1.82175
+  },
+  {
+   "text": "tu",
+   "start": 1.886958,
+   "end": 1.952166
+  },
+  {
+   "text": "texto",
+   "start": 2.02825,
+   "end": 2.289125
+  },
+  {
+   "text": "en",
+   "start": 2.310875,
+   "end": 2.419583
+  },
+  {
+   "text": "pedazos",
+   "start": 2.419583,
+   "end": 2.908708
+  }
+ ]
+}

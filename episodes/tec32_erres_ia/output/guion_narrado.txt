@@ -1,0 +1,29 @@
+[hook] (  0.1s –   5.8s)
+¿Cuántas erres tiene la palabra ferrocarril? Preguntas así de fáciles han hecho caer a ChatGPT.
+
+[fama] (  5.8s –  11.1s)
+Le pasó con strawberry, frutilla en inglés: tiene tres erres… y respondía dos.
+
+[raro] ( 11.1s –  14.5s)
+Escribe poemas, programa… ¿y no sabe contar?
+
+[letras] ( 14.5s –  17.7s)
+Es que tú ves letras. La IA, no.
+
+[corte] ( 17.7s –  24.1s)
+Antes de leer, un programa corta tu texto en pedazos. Así corta esta palabra un modelo de OpenAI.
+
+[numeros] ( 24.1s –  30.0s)
+Y cada pedazo se cambia por un número. Eso es lo que recibe. ¿Dónde están las erres?
+
+[barras] ( 30.0s –  34.0s)
+Es como contar las letras de un libro… mirando su código de barras.
+
+[deletrear] ( 34.0s –  42.0s)
+¿Y si le pides deletrear? Cada letra llega sola, y la erre es siempre el mismo número. Una, dos, tres… cuatro.
+
+[cranberry] ( 42.0s –  48.3s)
+En abril, ChatGPT celebró que ya acertaba strawberry. Le preguntaron por cranberry… y volvió a fallar.
+
+[cierre] ( 48.3s –  54.6s)
+Tú ves letras. La IA recibe números. Por eso, pídele que deletree antes de contar.

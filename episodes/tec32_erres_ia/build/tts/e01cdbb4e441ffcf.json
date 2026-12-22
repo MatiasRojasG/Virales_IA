@@ -1,0 +1,51 @@
+{
+ "text": "Eso es lo que recibe. ¿Dónde están las erres?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Eso",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "es",
+   "start": 0.354333,
+   "end": 0.452166
+  },
+  {
+   "text": "lo",
+   "start": 0.473916,
+   "end": 0.539124
+  },
+  {
+   "text": "que",
+   "start": 0.593458,
+   "end": 0.658666
+  },
+  {
+   "text": "recibe",
+   "start": 0.680416,
+   "end": 1.049999
+  },
+  {
+   "text": "Dónde",
+   "start": 1.838583,
+   "end": 2.121208
+  },
+  {
+   "text": "están",
+   "start": 2.132083,
+   "end": 2.382083
+  },
+  {
+   "text": "las",
+   "start": 2.392916,
+   "end": 2.566832
+  },
+  {
+   "text": "erres",
+   "start": 2.577708,
+   "end": 2.892916
+  }
+ ]
+}

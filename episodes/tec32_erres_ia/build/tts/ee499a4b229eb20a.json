@@ -1,0 +1,51 @@
+{
+ "text": "Preguntas así de fáciles han hecho caer a ChatGPT.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Preguntas",
+   "start": 0.093458,
+   "end": 0.560833
+  },
+  {
+   "text": "así",
+   "start": 0.560875,
+   "end": 0.734791
+  },
+  {
+   "text": "de",
+   "start": 0.767375,
+   "end": 0.854333
+  },
+  {
+   "text": "fáciles",
+   "start": 0.876083,
+   "end": 1.365208
+  },
+  {
+   "text": "han",
+   "start": 1.365208,
+   "end": 1.452166
+  },
+  {
+   "text": "hecho",
+   "start": 1.463041,
+   "end": 1.691291
+  },
+  {
+   "text": "caer",
+   "start": 1.756541,
+   "end": 1.973916
+  },
+  {
+   "text": "a",
+   "start": 1.973916,
+   "end": 2.039124
+  },
+  {
+   "text": "ChatGPT",
+   "start": 2.115208,
+   "end": 2.723916
+  }
+ ]
+}

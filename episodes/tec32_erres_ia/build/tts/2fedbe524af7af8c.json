@@ -1,0 +1,31 @@
+{
+ "text": "¿Y si le pides deletrear?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.310874
+  },
+  {
+   "text": "le",
+   "start": 0.332625,
+   "end": 0.408708
+  },
+  {
+   "text": "pides",
+   "start": 0.495666,
+   "end": 0.713041
+  },
+  {
+   "text": "deletrear",
+   "start": 0.723916,
+   "end": 1.202166
+  }
+ ]
+}

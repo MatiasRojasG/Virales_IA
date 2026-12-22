@@ -1,0 +1,56 @@
+{
+ "text": "Así corta esta palabra un modelo de Open ei ai.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "corta",
+   "start": 0.397833,
+   "end": 0.669583
+  },
+  {
+   "text": "esta",
+   "start": 0.680416,
+   "end": 0.876082
+  },
+  {
+   "text": "palabra",
+   "start": 0.941291,
+   "end": 1.245624
+  },
+  {
+   "text": "un",
+   "start": 1.289125,
+   "end": 1.386958
+  },
+  {
+   "text": "modelo",
+   "start": 1.408708,
+   "end": 1.734791
+  },
+  {
+   "text": "de",
+   "start": 1.767375,
+   "end": 1.843458
+  },
+  {
+   "text": "Open",
+   "start": 1.897833,
+   "end": 2.169583
+  },
+  {
+   "text": "ei",
+   "start": 2.180416,
+   "end": 2.289124
+  },
+  {
+   "text": "ai",
+   "start": 2.310875,
+   "end": 2.506541
+  }
+ ]
+}

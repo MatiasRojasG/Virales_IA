@@ -1,0 +1,36 @@
+{
+ "text": "¿Cuántas erres tiene la palabra ferrocarril?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cuántas",
+   "start": 0.093458,
+   "end": 0.463041
+  },
+  {
+   "text": "erres",
+   "start": 0.463041,
+   "end": 0.680416
+  },
+  {
+   "text": "tiene",
+   "start": 0.734791,
+   "end": 0.930457
+  },
+  {
+   "text": "la",
+   "start": 0.952166,
+   "end": 1.028249
+  },
+  {
+   "text": "palabra",
+   "start": 1.082625,
+   "end": 1.36525
+  },
+  {
+   "text": "ferrocarril",
+   "start": 1.376083,
+   "end": 1.919541
+  }
+ ]
+}

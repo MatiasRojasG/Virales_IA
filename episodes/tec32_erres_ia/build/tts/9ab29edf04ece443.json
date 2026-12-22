@@ -1,0 +1,71 @@
+{
+ "text": "Es como contar las letras de un libro… mirando su código de barras.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Es",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "como",
+   "start": 0.256541,
+   "end": 0.397832
+  },
+  {
+   "text": "contar",
+   "start": 0.452166,
+   "end": 0.734791
+  },
+  {
+   "text": "las",
+   "start": 0.745666,
+   "end": 0.886957
+  },
+  {
+   "text": "letras",
+   "start": 0.908708,
+   "end": 1.213041
+  },
+  {
+   "text": "de",
+   "start": 1.245666,
+   "end": 1.289124
+  },
+  {
+   "text": "un",
+   "start": 1.332625,
+   "end": 1.419583
+  },
+  {
+   "text": "libro",
+   "start": 1.441291,
+   "end": 1.713041
+  },
+  {
+   "text": "mirando",
+   "start": 1.941291,
+   "end": 2.299999
+  },
+  {
+   "text": "su",
+   "start": 2.32175,
+   "end": 2.430458
+  },
+  {
+   "text": "código",
+   "start": 2.495666,
+   "end": 2.810874
+  },
+  {
+   "text": "de",
+   "start": 2.843458,
+   "end": 2.908666
+  },
+  {
+   "text": "barras",
+   "start": 2.930416,
+   "end": 3.343457
+  }
+ ]
+}

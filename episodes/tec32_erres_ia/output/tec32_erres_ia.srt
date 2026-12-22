@@ -1,0 +1,153 @@
+1
+00:00:00,150 --> 00:00:01,139
+¿Cuántas erres tiene la
+
+2
+00:00:01,139 --> 00:00:02,616
+palabra ferrocarril?
+
+3
+00:00:02,616 --> 00:00:03,888
+Preguntas así de fáciles
+
+4
+00:00:03,888 --> 00:00:05,837
+han hecho caer
+a ChatGPT.
+
+5
+00:00:05,837 --> 00:00:07,228
+Le pasó con strawberry,
+
+6
+00:00:07,228 --> 00:00:08,478
+frutilla en inglés:
+
+7
+00:00:08,478 --> 00:00:09,634
+tiene tres erres… y
+
+8
+00:00:09,634 --> 00:00:11,170
+respondía dos.
+
+9
+00:00:11,170 --> 00:00:13,050
+Escribe poemas,
+programa… ¿y
+
+10
+00:00:13,050 --> 00:00:14,545
+no sabe contar?
+
+11
+00:00:14,545 --> 00:00:16,212
+Es que tú ves letras.
+
+12
+00:00:16,287 --> 00:00:17,768
+La IA, no.
+
+13
+00:00:17,768 --> 00:00:18,670
+Antes de leer,
+
+14
+00:00:18,670 --> 00:00:19,703
+un programa corta tu
+
+15
+00:00:19,703 --> 00:00:21,073
+texto en pedazos.
+
+16
+00:00:21,073 --> 00:00:22,269
+Así corta esta palabra
+
+17
+00:00:22,269 --> 00:00:24,176
+un modelo de OpenAI.
+
+18
+00:00:24,176 --> 00:00:25,068
+Y cada pedazo se
+
+19
+00:00:25,068 --> 00:00:26,477
+cambia por un número.
+
+20
+00:00:26,477 --> 00:00:28,134
+Eso es lo que recibe.
+
+21
+00:00:28,222 --> 00:00:29,977
+¿Dónde están las erres?
+
+22
+00:00:30,067 --> 00:00:30,882
+Es como contar las
+
+23
+00:00:30,882 --> 00:00:31,914
+letras de un libro…
+
+24
+00:00:31,914 --> 00:00:34,007
+mirando su
+código de barras.
+
+25
+00:00:34,007 --> 00:00:35,605
+¿Y si le pides deletrear?
+
+26
+00:00:35,605 --> 00:00:36,910
+Cada letra llega sola,
+
+27
+00:00:36,910 --> 00:00:37,497
+y la erre es
+
+28
+00:00:37,497 --> 00:00:39,080
+siempre el
+mismo número.
+
+29
+00:00:39,080 --> 00:00:42,045
+Una, dos, tres… cuatro.
+
+30
+00:00:42,045 --> 00:00:43,730
+En abril, ChatGPT celebró
+
+31
+00:00:43,730 --> 00:00:45,355
+que ya acertaba
+strawberry.
+
+32
+00:00:45,355 --> 00:00:46,811
+Le preguntaron
+por cranberry…
+
+33
+00:00:46,811 --> 00:00:48,349
+y volvió a fallar.
+
+34
+00:00:48,349 --> 00:00:49,810
+Tú ves letras.
+
+35
+00:00:49,886 --> 00:00:51,665
+La IA recibe números.
+
+36
+00:00:51,665 --> 00:00:52,785
+Por eso, pídele que
+
+37
+00:00:52,785 --> 00:00:54,602
+deletree antes de contar.

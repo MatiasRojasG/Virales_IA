@@ -1,0 +1,46 @@
+{
+ "text": "Le preguntaron por cránberri… y volvió a fallar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Le",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "preguntaron",
+   "start": 0.267375,
+   "end": 0.767375
+  },
+  {
+   "text": "por",
+   "start": 0.77825,
+   "end": 0.865208
+  },
+  {
+   "text": "cránberri",
+   "start": 0.930416,
+   "end": 1.365207
+  },
+  {
+   "text": "y",
+   "start": 1.55,
+   "end": 1.604333
+  },
+  {
+   "text": "volvió",
+   "start": 1.636958,
+   "end": 1.963041
+  },
+  {
+   "text": "a",
+   "start": 1.963041,
+   "end": 2.006499
+  },
+  {
+   "text": "fallar",
+   "start": 2.02825,
+   "end": 2.397833
+  }
+ ]
+}

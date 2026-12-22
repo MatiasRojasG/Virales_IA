@@ -1,0 +1,46 @@
+{
+ "text": "Por eso, pídele que deletree antes de contar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.223916,
+   "end": 0.484791
+  },
+  {
+   "text": "pídele",
+   "start": 0.789125,
+   "end": 1.060875
+  },
+  {
+   "text": "que",
+   "start": 1.126083,
+   "end": 1.191291
+  },
+  {
+   "text": "deletree",
+   "start": 1.213041,
+   "end": 1.626082
+  },
+  {
+   "text": "antes",
+   "start": 1.647833,
+   "end": 1.930458
+  },
+  {
+   "text": "de",
+   "start": 1.952166,
+   "end": 2.006499
+  },
+  {
+   "text": "contar",
+   "start": 2.060875,
+   "end": 2.430458
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "Tú ves letras. La IA recibe números.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Tú",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "ves",
+   "start": 0.191291,
+   "end": 0.365207
+  },
+  {
+   "text": "letras",
+   "start": 0.397833,
+   "end": 0.854374
+  },
+  {
+   "text": "La",
+   "start": 1.630416,
+   "end": 1.760832
+  },
+  {
+   "text": "IA",
+   "start": 1.793458,
+   "end": 1.967374
+  },
+  {
+   "text": "recibe",
+   "start": 1.989125,
+   "end": 2.358708
+  },
+  {
+   "text": "números",
+   "start": 2.391291,
+   "end": 2.869541
+  }
+ ]
+}
