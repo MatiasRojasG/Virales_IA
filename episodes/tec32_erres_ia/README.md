@@ -36,3 +36,9 @@ Fuentes: TechCrunch (2024); Dataconomy (2025); TechRadar y 9to5Google (abril 202
 Animación original de stheq.ia.
 
 #stheqia #inteligenciaartificial #chatgpt #IA #tecnologia #datoscuriosos #ciencia
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `c575575c12a2eff06262be6d0d80cae668cb6cba`.
+- YouTube Short: 22-dic-2026 16:00 (America/Santiago), post 480309318.
+- Instagram Reel: 22-dic-2026 18:00 (America/Santiago), post 480309473.
+- Aviso: la cuenta de Metricool está en su tope mensual desde el 9-dic; sin subir de plan, estas publicaciones quedarán en ERROR.
