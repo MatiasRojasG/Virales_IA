@@ -1,0 +1,21 @@
+{
+ "text": "¿Y cómo apunta?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "cómo",
+   "start": 0.234791,
+   "end": 0.419582
+  },
+  {
+   "text": "apunta",
+   "start": 0.430416,
+   "end": 0.843457
+  }
+ ]
+}

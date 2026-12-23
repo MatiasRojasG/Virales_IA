@@ -1,0 +1,21 @@
+{
+ "text": "Por primera vez.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "primera",
+   "start": 0.289125,
+   "end": 0.560875
+  },
+  {
+   "text": "vez",
+   "start": 0.582625,
+   "end": 0.854375
+  }
+ ]
+}

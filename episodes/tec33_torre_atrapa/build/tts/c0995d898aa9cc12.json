@@ -1,0 +1,46 @@
+{
+ "text": "Se desvía al mar… como pasó en noviembre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "desvía",
+   "start": 0.267375,
+   "end": 0.593458
+  },
+  {
+   "text": "al",
+   "start": 0.615208,
+   "end": 0.691291
+  },
+  {
+   "text": "mar",
+   "start": 0.713041,
+   "end": 0.897832
+  },
+  {
+   "text": "como",
+   "start": 1.202166,
+   "end": 1.376082
+  },
+  {
+   "text": "pasó",
+   "start": 1.441291,
+   "end": 1.658666
+  },
+  {
+   "text": "en",
+   "start": 1.691291,
+   "end": 1.756499
+  },
+  {
+   "text": "noviembre",
+   "start": 1.767375,
+   "end": 2.202166
+  }
+ ]
+}

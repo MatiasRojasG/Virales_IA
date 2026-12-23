@@ -1,0 +1,41 @@
+{
+ "text": "¿Cómo se atrapa un cohete sin aplastarlo?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "se",
+   "start": 0.289125,
+   "end": 0.365208
+  },
+  {
+   "text": "atrapa",
+   "start": 0.365208,
+   "end": 0.691291
+  },
+  {
+   "text": "un",
+   "start": 0.723916,
+   "end": 0.886957
+  },
+  {
+   "text": "cohete",
+   "start": 0.886958,
+   "end": 1.158708
+  },
+  {
+   "text": "sin",
+   "start": 1.180416,
+   "end": 1.310832
+  },
+  {
+   "text": "aplastarlo",
+   "start": 1.32175,
+   "end": 1.865208
+  }
+ ]
+}

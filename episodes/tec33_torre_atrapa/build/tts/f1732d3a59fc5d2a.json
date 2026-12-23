@@ -1,0 +1,26 @@
+{
+ "text": "Primero, hay que frenar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Primero",
+   "start": 0.093458,
+   "end": 0.506499
+  },
+  {
+   "text": "hay",
+   "start": 0.745666,
+   "end": 0.854374
+  },
+  {
+   "text": "que",
+   "start": 0.919583,
+   "end": 0.984791
+  },
+  {
+   "text": "frenar",
+   "start": 1.006541,
+   "end": 1.376124
+  }
+ ]
+}

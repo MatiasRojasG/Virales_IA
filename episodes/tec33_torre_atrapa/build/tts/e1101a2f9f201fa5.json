@@ -1,0 +1,46 @@
+{
+ "text": "¿Y si algo falla? Se desvía al mar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.332582
+  },
+  {
+   "text": "algo",
+   "start": 0.354333,
+   "end": 0.560874
+  },
+  {
+   "text": "falla",
+   "start": 0.582625,
+   "end": 0.908708
+  },
+  {
+   "text": "Se",
+   "start": 1.686416,
+   "end": 1.838582
+  },
+  {
+   "text": "desvía",
+   "start": 1.860333,
+   "end": 2.208166
+  },
+  {
+   "text": "al",
+   "start": 2.24075,
+   "end": 2.327708
+  },
+  {
+   "text": "mar.",
+   "start": 2.349458,
+   "end": 2.566833
+  }
+ ]
+}

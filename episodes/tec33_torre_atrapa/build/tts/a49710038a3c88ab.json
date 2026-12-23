@@ -1,0 +1,41 @@
+{
+ "text": "¿Y por qué no aterriza con patas?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "por",
+   "start": 0.245666,
+   "end": 0.343499
+  },
+  {
+   "text": "qué",
+   "start": 0.408708,
+   "end": 0.484791
+  },
+  {
+   "text": "no",
+   "start": 0.517375,
+   "end": 0.604333
+  },
+  {
+   "text": "aterriza",
+   "start": 0.604333,
+   "end": 1.028249
+  },
+  {
+   "text": "con",
+   "start": 1.082625,
+   "end": 1.245666
+  },
+  {
+   "text": "patas",
+   "start": 1.256541,
+   "end": 1.636957
+  }
+ ]
+}

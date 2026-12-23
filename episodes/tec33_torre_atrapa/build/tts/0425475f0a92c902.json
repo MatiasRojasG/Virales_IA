@@ -1,0 +1,56 @@
+{
+ "text": "Enciende trece motores… y para el final, deja solo tres.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Enciende",
+   "start": 0.097166,
+   "end": 0.533499
+  },
+  {
+   "text": "trece",
+   "start": 0.60425,
+   "end": 0.8165
+  },
+  {
+   "text": "motores",
+   "start": 0.840083,
+   "end": 1.323583
+  },
+  {
+   "text": "y",
+   "start": 1.559416,
+   "end": 1.618374
+  },
+  {
+   "text": "para",
+   "start": 1.689166,
+   "end": 1.807082
+  },
+  {
+   "text": "el",
+   "start": 1.842458,
+   "end": 1.901416
+  },
+  {
+   "text": "final",
+   "start": 1.901416,
+   "end": 2.290582
+  },
+  {
+   "text": "deja",
+   "start": 2.585375,
+   "end": 2.833
+  },
+  {
+   "text": "solo",
+   "start": 2.856583,
+   "end": 3.104208
+  },
+  {
+   "text": "tres",
+   "start": 3.175,
+   "end": 3.517
+  }
+ ]
+}

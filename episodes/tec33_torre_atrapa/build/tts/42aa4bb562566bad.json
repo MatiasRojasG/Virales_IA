@@ -1,0 +1,81 @@
+{
+ "text": "Pero esta semana, la torre atrapó las dos partes del cohete en una misma misión.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "esta",
+   "start": 0.267375,
+   "end": 0.463041
+  },
+  {
+   "text": "semana",
+   "start": 0.473916,
+   "end": 0.876082
+  },
+  {
+   "text": "la",
+   "start": 1.104333,
+   "end": 1.213041
+  },
+  {
+   "text": "torre",
+   "start": 1.3,
+   "end": 1.452166
+  },
+  {
+   "text": "atrapó",
+   "start": 1.452166,
+   "end": 1.767374
+  },
+  {
+   "text": "las",
+   "start": 1.789125,
+   "end": 1.919541
+  },
+  {
+   "text": "dos",
+   "start": 1.963041,
+   "end": 2.104332
+  },
+  {
+   "text": "partes",
+   "start": 2.169583,
+   "end": 2.441333
+  },
+  {
+   "text": "del",
+   "start": 2.473916,
+   "end": 2.571749
+  },
+  {
+   "text": "cohete",
+   "start": 2.626083,
+   "end": 2.941291
+  },
+  {
+   "text": "en",
+   "start": 3.039125,
+   "end": 3.07175
+  },
+  {
+   "text": "una",
+   "start": 3.104333,
+   "end": 3.256499
+  },
+  {
+   "text": "misma",
+   "start": 3.27825,
+   "end": 3.560875
+  },
+  {
+   "text": "misión",
+   "start": 3.582625,
+   "end": 3.941333
+  }
+ ]
+}

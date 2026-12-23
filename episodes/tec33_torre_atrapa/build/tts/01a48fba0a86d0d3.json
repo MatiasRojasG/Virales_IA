@@ -1,0 +1,26 @@
+{
+ "text": "¿Y si algo falla?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.332582
+  },
+  {
+   "text": "algo",
+   "start": 0.354333,
+   "end": 0.560874
+  },
+  {
+   "text": "falla",
+   "start": 0.582625,
+   "end": 0.908708
+  }
+ ]
+}

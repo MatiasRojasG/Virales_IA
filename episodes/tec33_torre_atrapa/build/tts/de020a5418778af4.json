@@ -1,0 +1,46 @@
+{
+ "text": "Así llega, casi flotando, entre los dos brazos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.354333
+  },
+  {
+   "text": "llega",
+   "start": 0.408708,
+   "end": 0.713041
+  },
+  {
+   "text": "casi",
+   "start": 0.973916,
+   "end": 1.180457
+  },
+  {
+   "text": "flotando",
+   "start": 1.213041,
+   "end": 1.669582
+  },
+  {
+   "text": "entre",
+   "start": 1.919583,
+   "end": 2.169583
+  },
+  {
+   "text": "los",
+   "start": 2.191291,
+   "end": 2.332582
+  },
+  {
+   "text": "dos",
+   "start": 2.376083,
+   "end": 2.539124
+  },
+  {
+   "text": "brazos",
+   "start": 2.560875,
+   "end": 3.017416
+  }
+ ]
+}

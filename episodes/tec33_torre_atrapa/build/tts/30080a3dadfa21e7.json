@@ -1,0 +1,66 @@
+{
+ "text": "Arriba, unas rejillas giran contra el aire. Abajo, los motores se inclinan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Arriba",
+   "start": 0.093458,
+   "end": 0.539124
+  },
+  {
+   "text": "unas",
+   "start": 0.767375,
+   "end": 0.952166
+  },
+  {
+   "text": "rejillas",
+   "start": 0.973916,
+   "end": 1.419582
+  },
+  {
+   "text": "giran",
+   "start": 1.441291,
+   "end": 1.745624
+  },
+  {
+   "text": "contra",
+   "start": 1.745666,
+   "end": 1.973916
+  },
+  {
+   "text": "el",
+   "start": 2.017375,
+   "end": 2.082583
+  },
+  {
+   "text": "aire",
+   "start": 2.093458,
+   "end": 2.354333
+  },
+  {
+   "text": "Abajo",
+   "start": 3.130416,
+   "end": 3.554332
+  },
+  {
+   "text": "los",
+   "start": 3.782625,
+   "end": 3.913041
+  },
+  {
+   "text": "motores",
+   "start": 3.945666,
+   "end": 4.304332
+  },
+  {
+   "text": "se",
+   "start": 4.304333,
+   "end": 4.380416
+  },
+  {
+   "text": "inclinan",
+   "start": 4.413041,
+   "end": 4.869582
+  }
+ ]
+}

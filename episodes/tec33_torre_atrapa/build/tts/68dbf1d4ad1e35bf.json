@@ -1,0 +1,36 @@
+{
+ "text": "Pero los brazos… no lo aprietan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "los",
+   "start": 0.27825,
+   "end": 0.419541
+  },
+  {
+   "text": "brazos",
+   "start": 0.441291,
+   "end": 0.821707
+  },
+  {
+   "text": "no",
+   "start": 0.995666,
+   "end": 1.158707
+  },
+  {
+   "text": "lo",
+   "start": 1.191291,
+   "end": 1.267374
+  },
+  {
+   "text": "aprietan",
+   "start": 1.267375,
+   "end": 1.73475
+  }
+ ]
+}

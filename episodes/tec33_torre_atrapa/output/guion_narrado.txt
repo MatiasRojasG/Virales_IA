@@ -1,0 +1,23 @@
+[hook] (  0.1s –   5.9s)
+Un cohete de más de veinte pisos… viene cayendo. ¿Cómo lo atrapa una torre… sin aplastarlo?
+
+[patas] (  5.9s –  14.1s)
+¿Y por qué no aterriza con patas? Porque pesan, y habría que cargarlas en cada vuelo. SpaceX prefirió dejar esa parte… en tierra.
+
+[frenar] ( 14.1s –  24.3s)
+Primero, hay que frenar. A un kilómetro del suelo, todavía cae a más de mil kilómetros por hora. Enciende trece motores… y para el final, deja solo tres.
+
+[guiar] ( 24.3s –  30.8s)
+¿Y cómo apunta? Arriba, unas rejillas giran contra el aire. Abajo, los motores se inclinan.
+
+[brazos] ( 30.8s –  44.2s)
+Así llega, casi flotando, entre los dos brazos. Pero los brazos… no lo aprietan. Es un tubo de acero delgado: lo abollarían. Se cierran alrededor, el cohete baja un poco… y queda colgado de unos apoyos.
+
+[planb] ( 44.2s –  48.2s)
+¿Y si algo falla? Se desvía al mar… como pasó en noviembre.
+
+[hito] ( 48.2s –  54.1s)
+Pero esta semana, la torre atrapó las dos partes del cohete en una misma misión. Por primera vez.
+
+[cierre] ( 54.1s –  58.7s)
+¿Cómo se atrapa un cohete sin aplastarlo? No se agarra… se deja colgar.

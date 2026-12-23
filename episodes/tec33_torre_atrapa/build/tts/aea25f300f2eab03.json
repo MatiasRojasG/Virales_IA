@@ -1,0 +1,51 @@
+{
+ "text": "Porque pesan, y habría que cargarlas en cada vuelo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "pesan",
+   "start": 0.408708,
+   "end": 0.723916
+  },
+  {
+   "text": "y",
+   "start": 0.963041,
+   "end": 1.028249
+  },
+  {
+   "text": "habría",
+   "start": 1.039125,
+   "end": 1.32175
+  },
+  {
+   "text": "que",
+   "start": 1.386958,
+   "end": 1.452166
+  },
+  {
+   "text": "cargarlas",
+   "start": 1.506541,
+   "end": 1.995666
+  },
+  {
+   "text": "en",
+   "start": 1.995666,
+   "end": 2.136957
+  },
+  {
+   "text": "cada",
+   "start": 2.147833,
+   "end": 2.321749
+  },
+  {
+   "text": "vuelo",
+   "start": 2.354333,
+   "end": 2.626083
+  }
+ ]
+}

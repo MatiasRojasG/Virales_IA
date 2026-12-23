@@ -1,0 +1,56 @@
+{
+ "text": "En noviembre, el propulsor no pudo volver a la torre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.093458,
+   "end": 0.191291
+  },
+  {
+   "text": "noviembre",
+   "start": 0.213041,
+   "end": 0.669582
+  },
+  {
+   "text": "el",
+   "start": 0.919583,
+   "end": 1.006541
+  },
+  {
+   "text": "propulsor",
+   "start": 1.07175,
+   "end": 1.473916
+  },
+  {
+   "text": "no",
+   "start": 1.495666,
+   "end": 1.593499
+  },
+  {
+   "text": "pudo",
+   "start": 1.680416,
+   "end": 1.865207
+  },
+  {
+   "text": "volver",
+   "start": 1.886958,
+   "end": 2.180416
+  },
+  {
+   "text": "a",
+   "start": 2.180416,
+   "end": 2.245624
+  },
+  {
+   "text": "la",
+   "start": 2.256541,
+   "end": 2.332624
+  },
+  {
+   "text": "torre",
+   "start": 2.397833,
+   "end": 2.636958
+  }
+ ]
+}

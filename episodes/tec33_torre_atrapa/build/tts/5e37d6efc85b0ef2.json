@@ -1,0 +1,76 @@
+{
+ "text": "A un kilómetro del suelo, todavía cae a más de mil kilómetros por hora.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.097166,
+   "end": 0.167916
+  },
+  {
+   "text": "un",
+   "start": 0.203291,
+   "end": 0.368374
+  },
+  {
+   "text": "kilómetro",
+   "start": 0.380208,
+   "end": 0.851916
+  },
+  {
+   "text": "del",
+   "start": 0.875458,
+   "end": 1.005166
+  },
+  {
+   "text": "suelo",
+   "start": 1.028791,
+   "end": 1.382582
+  },
+  {
+   "text": "todavía",
+   "start": 1.700958,
+   "end": 2.078333
+  },
+  {
+   "text": "cae",
+   "start": 2.172625,
+   "end": 2.3495
+  },
+  {
+   "text": "a",
+   "start": 2.373125,
+   "end": 2.432083
+  },
+  {
+   "text": "más",
+   "start": 2.455666,
+   "end": 2.691499
+  },
+  {
+   "text": "de",
+   "start": 2.726875,
+   "end": 2.797625
+  },
+  {
+   "text": "mil",
+   "start": 2.821208,
+   "end": 3.033458
+  },
+  {
+   "text": "kilómetros",
+   "start": 3.092458,
+   "end": 3.611333
+  },
+  {
+   "text": "por",
+   "start": 3.682083,
+   "end": 3.776416
+  },
+  {
+   "text": "hora",
+   "start": 3.788208,
+   "end": 4.024041
+  }
+ ]
+}

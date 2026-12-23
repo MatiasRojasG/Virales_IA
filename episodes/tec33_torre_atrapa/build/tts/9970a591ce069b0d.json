@@ -1,0 +1,36 @@
+{
+ "text": "No se agarra… se deja colgar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.256499
+  },
+  {
+   "text": "se",
+   "start": 0.27825,
+   "end": 0.365208
+  },
+  {
+   "text": "agarra",
+   "start": 0.365208,
+   "end": 0.756499
+  },
+  {
+   "text": "se",
+   "start": 0.973916,
+   "end": 1.126082
+  },
+  {
+   "text": "deja",
+   "start": 1.158708,
+   "end": 1.376083
+  },
+  {
+   "text": "colgar",
+   "start": 1.441291,
+   "end": 1.789124
+  }
+ ]
+}

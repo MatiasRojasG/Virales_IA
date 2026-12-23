@@ -1,0 +1,76 @@
+{
+ "text": "Se cierran alrededor, el cohete baja un poco… y queda colgado de unos apoyos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "cierran",
+   "start": 0.27825,
+   "end": 0.571708
+  },
+  {
+   "text": "alrededor",
+   "start": 0.582625,
+   "end": 1.0935
+  },
+  {
+   "text": "el",
+   "start": 1.376083,
+   "end": 1.473916
+  },
+  {
+   "text": "cohete",
+   "start": 1.52825,
+   "end": 1.8
+  },
+  {
+   "text": "baja",
+   "start": 1.82175,
+   "end": 2.039125
+  },
+  {
+   "text": "un",
+   "start": 2.07175,
+   "end": 2.213041
+  },
+  {
+   "text": "poco",
+   "start": 2.223916,
+   "end": 2.495666
+  },
+  {
+   "text": "y",
+   "start": 2.745666,
+   "end": 2.799999
+  },
+  {
+   "text": "queda",
+   "start": 2.876083,
+   "end": 3.039124
+  },
+  {
+   "text": "colgado",
+   "start": 3.104333,
+   "end": 3.463041
+  },
+  {
+   "text": "de",
+   "start": 3.495666,
+   "end": 3.571749
+  },
+  {
+   "text": "unos",
+   "start": 3.615208,
+   "end": 3.876083
+  },
+  {
+   "text": "apoyos",
+   "start": 3.876083,
+   "end": 4.365208
+  }
+ ]
+}

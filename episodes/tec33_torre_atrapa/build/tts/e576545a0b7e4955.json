@@ -1,0 +1,41 @@
+{
+ "text": "SpaceX prefirió dejar esa parte… en tierra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "SpaceX",
+   "start": 0.093458,
+   "end": 0.713041
+  },
+  {
+   "text": "prefirió",
+   "start": 0.77825,
+   "end": 1.104333
+  },
+  {
+   "text": "dejar",
+   "start": 1.126083,
+   "end": 1.354333
+  },
+  {
+   "text": "esa",
+   "start": 1.365208,
+   "end": 1.517374
+  },
+  {
+   "text": "parte",
+   "start": 1.593458,
+   "end": 1.886916
+  },
+  {
+   "text": "en",
+   "start": 2.082625,
+   "end": 2.245666
+  },
+  {
+   "text": "tierra",
+   "start": 2.256541,
+   "end": 2.560874
+  }
+ ]
+}
