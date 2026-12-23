@@ -34,3 +34,9 @@ Fuentes: Spaceflight Now, Space.com y CNBC (dic. 2026); Institution of Mechanica
 Animación original de stheq.ia.
 
 #stheqia #spacex #starship #cohetes #espacio #tecnologia #ciencia #ingenieria
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `d64340bf348d7447a7569d86e7e39e7a7e40ba3e`.
+- Instagram Reel: 23-dic-2026 11:00 (America/Santiago), post 482242941.
+- YouTube Short: 23-dic-2026 16:00 (America/Santiago), post 482243062.
+- Aviso: la cuenta de Metricool está en su tope mensual desde el 9-dic; sin subir de plan, estas publicaciones quedarán en ERROR.
