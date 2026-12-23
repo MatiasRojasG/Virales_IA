@@ -1,0 +1,78 @@
+{
+ "fecha": "23 DIC 2026",
+ "hora_publicacion": "2026-12-23 10:00 America/Santiago (13:00 UTC); ventana de noticias desde 2026-12-22 13:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/waymo.jpg", "img/capitolio.jpg", "img/torre.jpg", "img/semi.jpg"],
+  "focos": [[0.62, 0.55], [0.5, 0.5], [0.5, 0.5], [0.5, 0.35]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "ESPACIO",
+   "titulo": "SpaceX atrapa las dos partes de Starship por primera vez",
+   "texto": "Los brazos de la torre de Starbase, en Texas, atraparon el martes la nave Starship unas 22 horas después de hacer lo mismo con su propulsor. El vuelo 16 dejó en órbita 24 satélites Starlink V3.",
+   "importa": "Es la primera vez que recupera el cohete completo en una misma misión. Elon Musk dice que ambas partes están en buen estado y volverán a volar.",
+   "fuente": "SpaceX vía Spaceflight Now y CNBC · 22 dic 2026",
+   "publicada": "2026-12-22 19:45 UTC (captura de la nave, 13:45–13:46 CST; Space.com, Spaceflight Now, CNBC, Scientific American)",
+   "img": "img/torre.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+  },
+  {
+   "cat": "MOVILIDAD",
+   "titulo": "Waymo pasó de 5 a 15 ciudades en un año",
+   "texto": "En su balance de 2026, la empresa de taxis sin conductor de Alphabet dice que ya tiene más de 7.000 autos en EE. UU. y que la semana pasada hizo más de 925.000 viajes.",
+   "importa": "Asegura tener 84 % menos choques con heridos que los conductores humanos en la misma distancia. Es un cálculo de la propia empresa, con datos de 11 ciudades hasta septiembre.",
+   "fuente": "Blog de Waymo · 22 dic 2026",
+   "publicada": "2026-12-22 (blog de Waymo; Seeking Alpha; hora no visible)",
+   "img": "img/waymo.jpg", "foco": [0.62, 0.55], "pie": "Un auto autónomo de Waymo en San Francisco (2023)",
+   "url_fuente": "https://waymo.com/blog/2026/12/2026-year-in-review/"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "Trump no confirma si firmará la ley de chips contra China",
+   "texto": "«Ya veremos», respondió el presidente de EE. UU. sobre la ley que limita la venta de chips avanzados de IA a China. La Cámara de Representantes la aprobó el lunes por 331 votos a 0, un día después del Senado.",
+   "importa": "Trump dijo a The Wall Street Journal que la ley podría hacer caer con fuerza las acciones de los fabricantes de chips. Tiene 10 días para decidir.",
+   "fuente": "CNBC, The Hill y Yahoo Finance · 22 dic 2026",
+   "publicada": "2026-12-22 (CNBC, The Hill; Yahoo Finance 23:08 UTC)",
+   "img": "img/capitolio.jpg", "foco": [0.5, 0.5], "pie": "El Capitolio, en Washington",
+   "url_fuente": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "cat": "VIDEOJUEGOS",
+   "titulo": "Xbox vuelve tras una caída de más de seis horas",
+   "texto": "El martes falló el inicio de sesión en consolas, PC, celulares y juego en la nube. Según el director de tecnología de Xbox, algunos servidores dejaron de sincronizarse entre sí. El servicio ya fue restablecido.",
+   "importa": "Hubo jugadores que no pudieron abrir juegos digitales que ya habían comprado, como GTA VI. Haberlos pagado no bastó: sin los servidores, no abrían.",
+   "fuente": "Xbox vía Windows Central y The Escapist · 22 dic 2026",
+   "publicada": "2026-12-22 ≈ 17:00 UTC (servicio restablecido; caída desde 10:30 UTC)",
+   "img": "img/control.jpg", "foco": [0.5, 0.55], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue"
+  },
+  {
+   "cat": "ROBÓTICA",
+   "titulo": "Foxconn y Kawasaki se unen para fabricar robots con IA",
+   "texto": "La mayor ensambladora de iPhone y la japonesa Kawasaki Heavy Industries firmaron un acuerdo para crear una empresa en Taiwán. Partirán con robots semihumanoides para fábricas y hospitales.",
+   "importa": "El grupo Foxconn tendría el 51 % y Kawasaki el 49 %. Es un acuerdo preliminar: no informaron cuánto invertirán.",
+   "fuente": "Kawasaki, Focus Taiwan y Taipei Times · 22–23 dic 2026",
+   "publicada": "2026-12-22 (comunicado de Kawasaki y Focus Taiwan; hora no visible); Taipei Times 2026-12-23",
+   "img": "img/semi.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://global.kawasaki.com/news_261222-2e.pdf"
+  },
+  {
+   "cat": "REDES SOCIALES",
+   "titulo": "X endurece sus reglas: responderás por lo que publique tu IA",
+   "texto": "Desde el 1 de enero, los nuevos términos de X hacen responsable a cada usuario de lo que publica, también si lo creó una IA o una función automática. El resto de los cambios rige desde el 17 de enero.",
+   "importa": "Seguir usando la red cuenta como aceptarlos. Según Euronews, los usuarios europeos no pierden su derecho a ir a tribunales.",
+   "fuente": "Euronews · 22 dic 2026",
+   "publicada": "2026-12-22 (Euronews; en Yahoo 13:09 UTC). Los términos vigentes se leyeron también en ai.info (19-dic)",
+   "img": "img/contrato.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.euronews.com/2026/12/22/x-tightens-terms-of-use-from-january-2027-boosting-user-liability-and-reshaping-legal-reco"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
