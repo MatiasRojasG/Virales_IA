@@ -1,0 +1,46 @@
+{
+ "text": "Puede prender cualquiera… pero no sabe dónde quedó.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Puede",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "prender",
+   "start": 0.343458,
+   "end": 0.571708
+  },
+  {
+   "text": "cualquiera",
+   "start": 0.626083,
+   "end": 1.060874
+  },
+  {
+   "text": "pero",
+   "start": 1.310875,
+   "end": 1.463041
+  },
+  {
+   "text": "no",
+   "start": 1.484791,
+   "end": 1.626082
+  },
+  {
+   "text": "sabe",
+   "start": 1.647833,
+   "end": 1.886958
+  },
+  {
+   "text": "dónde",
+   "start": 1.919583,
+   "end": 2.126124
+  },
+  {
+   "text": "quedó",
+   "start": 2.191291,
+   "end": 2.408666
+  }
+ ]
+}

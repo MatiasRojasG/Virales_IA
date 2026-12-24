@@ -1,0 +1,86 @@
+{
+ "text": "Hay un truco mejor: que parpadeen todas a la vez… cada una con su propio ritmo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hay",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "un",
+   "start": 0.234791,
+   "end": 0.365207
+  },
+  {
+   "text": "truco",
+   "start": 0.376083,
+   "end": 0.571749
+  },
+  {
+   "text": "mejor",
+   "start": 0.593458,
+   "end": 0.897791
+  },
+  {
+   "text": "que",
+   "start": 1.191291,
+   "end": 1.245624
+  },
+  {
+   "text": "parpadeen",
+   "start": 1.310875,
+   "end": 1.8
+  },
+  {
+   "text": "todas",
+   "start": 1.843458,
+   "end": 2.115208
+  },
+  {
+   "text": "a",
+   "start": 2.115208,
+   "end": 2.158666
+  },
+  {
+   "text": "la",
+   "start": 2.169583,
+   "end": 2.245666
+  },
+  {
+   "text": "vez",
+   "start": 2.267375,
+   "end": 2.517375
+  },
+  {
+   "text": "cada",
+   "start": 2.745666,
+   "end": 2.941332
+  },
+  {
+   "text": "una",
+   "start": 2.973916,
+   "end": 3.126082
+  },
+  {
+   "text": "con",
+   "start": 3.180416,
+   "end": 3.278249
+  },
+  {
+   "text": "su",
+   "start": 3.3,
+   "end": 3.376083
+  },
+  {
+   "text": "propio",
+   "start": 3.441291,
+   "end": 3.680416
+  },
+  {
+   "text": "ritmo",
+   "start": 3.702166,
+   "end": 4.039124
+  }
+ ]
+}

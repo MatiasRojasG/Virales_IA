@@ -1,0 +1,46 @@
+{
+ "text": "Enrollas las luces en el árbol… como caigan.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Enrollas",
+   "start": 0.093458,
+   "end": 0.539124
+  },
+  {
+   "text": "las",
+   "start": 0.560875,
+   "end": 0.702166
+  },
+  {
+   "text": "luces",
+   "start": 0.723916,
+   "end": 1.049999
+  },
+  {
+   "text": "en",
+   "start": 1.05,
+   "end": 1.115208
+  },
+  {
+   "text": "el",
+   "start": 1.126083,
+   "end": 1.223916
+  },
+  {
+   "text": "árbol",
+   "start": 1.234791,
+   "end": 1.560874
+  },
+  {
+   "text": "como",
+   "start": 1.789125,
+   "end": 1.952166
+  },
+  {
+   "text": "caigan",
+   "start": 2.017375,
+   "end": 2.376083
+  }
+ ]
+}

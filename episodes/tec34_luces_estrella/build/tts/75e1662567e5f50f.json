@@ -1,0 +1,71 @@
+{
+ "text": "Ahora pones una estrella encima… y se prenden solo las luces de adentro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahora",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "pones",
+   "start": 0.441291,
+   "end": 0.691291
+  },
+  {
+   "text": "una",
+   "start": 0.723916,
+   "end": 0.832624
+  },
+  {
+   "text": "estrella",
+   "start": 0.843458,
+   "end": 1.169541
+  },
+  {
+   "text": "encima",
+   "start": 1.202166,
+   "end": 1.593457
+  },
+  {
+   "text": "y",
+   "start": 1.832625,
+   "end": 1.876083
+  },
+  {
+   "text": "se",
+   "start": 1.908708,
+   "end": 1.995666
+  },
+  {
+   "text": "prenden",
+   "start": 2.07175,
+   "end": 2.365208
+  },
+  {
+   "text": "solo",
+   "start": 2.397833,
+   "end": 2.647833
+  },
+  {
+   "text": "las",
+   "start": 2.669583,
+   "end": 2.843499
+  },
+  {
+   "text": "luces",
+   "start": 2.865208,
+   "end": 3.169541
+  },
+  {
+   "text": "de",
+   "start": 3.202166,
+   "end": 3.234791
+  },
+  {
+   "text": "adentro",
+   "start": 3.234791,
+   "end": 3.636957
+  }
+ ]
+}

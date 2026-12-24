@@ -1,0 +1,46 @@
+{
+ "text": "¿Cómo logra una app dibujar ahí… una estrella?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "logra",
+   "start": 0.32175,
+   "end": 0.5935
+  },
+  {
+   "text": "una",
+   "start": 0.626083,
+   "end": 0.799999
+  },
+  {
+   "text": "app",
+   "start": 0.832625,
+   "end": 0.919583
+  },
+  {
+   "text": "dibujar",
+   "start": 0.963041,
+   "end": 1.310874
+  },
+  {
+   "text": "ahí",
+   "start": 1.310875,
+   "end": 1.52825
+  },
+  {
+   "text": "una",
+   "start": 1.713041,
+   "end": 1.854332
+  },
+  {
+   "text": "estrella",
+   "start": 1.876083,
+   "end": 2.299999
+  }
+ ]
+}

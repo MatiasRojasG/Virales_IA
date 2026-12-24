@@ -1,0 +1,56 @@
+{
+ "text": "Puede prender la que quiera. Pero no sabe dónde quedó.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Puede",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "prender",
+   "start": 0.354333,
+   "end": 0.680416
+  },
+  {
+   "text": "la",
+   "start": 0.691291,
+   "end": 0.767374
+  },
+  {
+   "text": "que",
+   "start": 0.832625,
+   "end": 0.897833
+  },
+  {
+   "text": "quiera",
+   "start": 0.963041,
+   "end": 1.223916
+  },
+  {
+   "text": "Pero",
+   "start": 1.989125,
+   "end": 2.163041
+  },
+  {
+   "text": "no",
+   "start": 2.195666,
+   "end": 2.315249
+  },
+  {
+   "text": "sabe",
+   "start": 2.347833,
+   "end": 2.576083
+  },
+  {
+   "text": "dónde",
+   "start": 2.608708,
+   "end": 2.815249
+  },
+  {
+   "text": "quedó",
+   "start": 2.869583,
+   "end": 3.097833
+  }
+ ]
+}

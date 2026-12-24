@@ -1,0 +1,81 @@
+{
+ "text": "Para el celular, las luces son solo un cable: la uno, la dos, la tres…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "el",
+   "start": 0.245666,
+   "end": 0.332624
+  },
+  {
+   "text": "celular",
+   "start": 0.354333,
+   "end": 0.723916
+  },
+  {
+   "text": "las",
+   "start": 0.984791,
+   "end": 1.158707
+  },
+  {
+   "text": "luces",
+   "start": 1.180416,
+   "end": 1.441291
+  },
+  {
+   "text": "son",
+   "start": 1.441291,
+   "end": 1.626082
+  },
+  {
+   "text": "solo",
+   "start": 1.647833,
+   "end": 1.876083
+  },
+  {
+   "text": "un",
+   "start": 1.897833,
+   "end": 2.049999
+  },
+  {
+   "text": "cable",
+   "start": 2.060875,
+   "end": 2.3435
+  },
+  {
+   "text": "la",
+   "start": 2.539125,
+   "end": 2.669541
+  },
+  {
+   "text": "uno",
+   "start": 2.713041,
+   "end": 2.995666
+  },
+  {
+   "text": "la",
+   "start": 3.158708,
+   "end": 3.278291
+  },
+  {
+   "text": "dos",
+   "start": 3.3,
+   "end": 3.604333
+  },
+  {
+   "text": "la",
+   "start": 3.789125,
+   "end": 3.897833
+  },
+  {
+   "text": "tres",
+   "start": 3.973916,
+   "end": 4.267374
+  }
+ ]
+}

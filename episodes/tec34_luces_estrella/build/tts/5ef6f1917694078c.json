@@ -1,0 +1,51 @@
+{
+ "text": "Entonces, ¿cómo se dibuja en un enredo de luces?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Entonces",
+   "start": 0.093458,
+   "end": 0.647791
+  },
+  {
+   "text": "cómo",
+   "start": 0.897833,
+   "end": 1.082624
+  },
+  {
+   "text": "se",
+   "start": 1.093458,
+   "end": 1.191291
+  },
+  {
+   "text": "dibuja",
+   "start": 1.213041,
+   "end": 1.560874
+  },
+  {
+   "text": "en",
+   "start": 1.582625,
+   "end": 1.636958
+  },
+  {
+   "text": "un",
+   "start": 1.658708,
+   "end": 1.767416
+  },
+  {
+   "text": "enredo",
+   "start": 1.77825,
+   "end": 2.126083
+  },
+  {
+   "text": "de",
+   "start": 2.147833,
+   "end": 2.234791
+  },
+  {
+   "text": "luces",
+   "start": 2.256541,
+   "end": 2.669582
+  }
+ ]
+}

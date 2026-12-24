@@ -1,0 +1,26 @@
+{
+ "text": "¿Cuántos destellos hacen falta?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cuántos",
+   "start": 0.093458,
+   "end": 0.408666
+  },
+  {
+   "text": "destellos",
+   "start": 0.419583,
+   "end": 0.865208
+  },
+  {
+   "text": "hacen",
+   "start": 0.865208,
+   "end": 1.104333
+  },
+  {
+   "text": "falta",
+   "start": 1.104333,
+   "end": 1.452166
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Cada destello duplica… y con nueve, alcanza para más de quinientas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.097166,
+   "end": 0.321207
+  },
+  {
+   "text": "destello",
+   "start": 0.333,
+   "end": 0.722166
+  },
+  {
+   "text": "duplica",
+   "start": 0.757541,
+   "end": 1.217457
+  },
+  {
+   "text": "y",
+   "start": 1.488666,
+   "end": 1.547624
+  },
+  {
+   "text": "con",
+   "start": 1.606583,
+   "end": 1.712708
+  },
+  {
+   "text": "nueve",
+   "start": 1.71275,
+   "end": 2.066541
+  },
+  {
+   "text": "alcanza",
+   "start": 2.325958,
+   "end": 2.774083
+  },
+  {
+   "text": "para",
+   "start": 2.856583,
+   "end": 3.009874
+  },
+  {
+   "text": "más",
+   "start": 3.0335,
+   "end": 3.269333
+  },
+  {
+   "text": "de",
+   "start": 3.281125,
+   "end": 3.340083
+  },
+  {
+   "text": "quinientas",
+   "start": 3.410833,
+   "end": 4.000458
+  }
+ ]
+}

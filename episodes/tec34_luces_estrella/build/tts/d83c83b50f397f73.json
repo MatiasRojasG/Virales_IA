@@ -1,0 +1,91 @@
+{
+ "text": "Ahora sí: pones una estrella sobre el mapa… y se prenden solo las luces que caen adentro.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahora",
+   "start": 0.093458,
+   "end": 0.397791
+  },
+  {
+   "text": "sí",
+   "start": 0.419583,
+   "end": 0.582624
+  },
+  {
+   "text": "pones",
+   "start": 0.908708,
+   "end": 1.147833
+  },
+  {
+   "text": "una",
+   "start": 1.180416,
+   "end": 1.278249
+  },
+  {
+   "text": "estrella",
+   "start": 1.289125,
+   "end": 1.647833
+  },
+  {
+   "text": "sobre",
+   "start": 1.658708,
+   "end": 1.832624
+  },
+  {
+   "text": "el",
+   "start": 1.854333,
+   "end": 1.908666
+  },
+  {
+   "text": "mapa",
+   "start": 1.930416,
+   "end": 2.245624
+  },
+  {
+   "text": "y",
+   "start": 2.495666,
+   "end": 2.549999
+  },
+  {
+   "text": "se",
+   "start": 2.582625,
+   "end": 2.669583
+  },
+  {
+   "text": "prenden",
+   "start": 2.745666,
+   "end": 3.028291
+  },
+  {
+   "text": "solo",
+   "start": 3.05,
+   "end": 3.3
+  },
+  {
+   "text": "las",
+   "start": 3.32175,
+   "end": 3.495666
+  },
+  {
+   "text": "luces",
+   "start": 3.52825,
+   "end": 3.832583
+  },
+  {
+   "text": "que",
+   "start": 3.876083,
+   "end": 3.941291
+  },
+  {
+   "text": "caen",
+   "start": 4.017375,
+   "end": 4.23475
+  },
+  {
+   "text": "adentro",
+   "start": 4.256541,
+   "end": 4.669582
+  }
+ ]
+}

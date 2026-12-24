@@ -1,0 +1,66 @@
+{
+ "text": "¿Y si las prende de a una, con una foto cada vez?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "si",
+   "start": 0.191291,
+   "end": 0.289124
+  },
+  {
+   "text": "las",
+   "start": 0.310875,
+   "end": 0.441291
+  },
+  {
+   "text": "prende",
+   "start": 0.495666,
+   "end": 0.713041
+  },
+  {
+   "text": "de",
+   "start": 0.734791,
+   "end": 0.821749
+  },
+  {
+   "text": "a",
+   "start": 0.843458,
+   "end": 0.919541
+  },
+  {
+   "text": "una",
+   "start": 0.963041,
+   "end": 1.202166
+  },
+  {
+   "text": "con",
+   "start": 1.408708,
+   "end": 1.506541
+  },
+  {
+   "text": "una",
+   "start": 1.517375,
+   "end": 1.680416
+  },
+  {
+   "text": "foto",
+   "start": 1.702166,
+   "end": 1.941291
+  },
+  {
+   "text": "cada",
+   "start": 2.006541,
+   "end": 2.180457
+  },
+  {
+   "text": "vez",
+   "start": 2.202166,
+   "end": 2.463041
+  }
+ ]
+}

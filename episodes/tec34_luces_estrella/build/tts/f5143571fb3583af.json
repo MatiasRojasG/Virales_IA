@@ -1,0 +1,36 @@
+{
+ "text": "Con cuatrocientas luces… serían cuatrocientas fotos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.285832
+  },
+  {
+   "text": "cuatrocientas",
+   "start": 0.297625,
+   "end": 0.910833
+  },
+  {
+   "text": "luces",
+   "start": 0.934416,
+   "end": 1.335374
+  },
+  {
+   "text": "serían",
+   "start": 1.51225,
+   "end": 1.983958
+  },
+  {
+   "text": "cuatrocientas",
+   "start": 1.99575,
+   "end": 2.632541
+  },
+  {
+   "text": "fotos",
+   "start": 2.656125,
+   "end": 3.080666
+  }
+ ]
+}

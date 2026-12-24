@@ -1,0 +1,46 @@
+{
+ "text": "Así, el enredo se convierte en un mapa.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "el",
+   "start": 0.702166,
+   "end": 0.810874
+  },
+  {
+   "text": "enredo",
+   "start": 0.810875,
+   "end": 1.169583
+  },
+  {
+   "text": "se",
+   "start": 1.180416,
+   "end": 1.267374
+  },
+  {
+   "text": "convierte",
+   "start": 1.32175,
+   "end": 1.756541
+  },
+  {
+   "text": "en",
+   "start": 1.82175,
+   "end": 1.854375
+  },
+  {
+   "text": "un",
+   "start": 1.876083,
+   "end": 1.995666
+  },
+  {
+   "text": "mapa",
+   "start": 2.039125,
+   "end": 2.343458
+  }
+ ]
+}

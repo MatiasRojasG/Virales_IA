@@ -1,0 +1,26 @@
+[hook] (  0.1s –   5.7s)
+Enrollas las luces en el árbol… como caigan. ¿Cómo logra una app dibujar ahí… una estrella?
+
+[cable] (  5.7s –  13.1s)
+Para el celular, son solo un cable: la luz uno, la dos, la tres… Puede prender cualquiera… pero no sabe dónde quedó.
+
+[una] ( 13.1s –  18.1s)
+¿Y si prende una por foto? Con cuatrocientas luces… son cuatrocientas fotos.
+
+[ritmo] ( 18.1s –  26.6s)
+Mejor, que parpadeen todas a la vez… cada una con su propio ritmo. Prendida, apagada, prendida… Ese ritmo es su nombre.
+
+[cuantos] ( 26.6s –  38.4s)
+¿Cuántos destellos hacen falta? Con uno, distingues dos luces. Con dos, cuatro. Con tres, ocho. Se va duplicando… y con nueve, pasas de quinientas.
+
+[mapa] ( 38.4s –  44.8s)
+La cámara lee el ritmo de cada punto… y anota dónde está. Así, el enredo se convierte en un mapa.
+
+[dibujo] ( 44.8s –  49.0s)
+Ahora pones una estrella encima… y se prenden solo las luces de adentro.
+
+[mover] ( 49.0s –  53.5s)
+¿Y si alguien mueve el cable? El mapa ya no sirve: a escanear de nuevo.
+
+[cierre] ( 53.5s –  59.2s)
+¿Cómo se dibuja en un enredo de luces? No ordenas el cable… le preguntas a cada luz dónde está.

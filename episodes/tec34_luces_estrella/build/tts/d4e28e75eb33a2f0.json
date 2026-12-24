@@ -1,0 +1,36 @@
+{
+ "text": "¿Y si alguien mueve el cable?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.332582
+  },
+  {
+   "text": "alguien",
+   "start": 0.365208,
+   "end": 0.647833
+  },
+  {
+   "text": "mueve",
+   "start": 0.680416,
+   "end": 0.908666
+  },
+  {
+   "text": "el",
+   "start": 0.941291,
+   "end": 1.006499
+  },
+  {
+   "text": "cable",
+   "start": 1.060875,
+   "end": 1.332625
+  }
+ ]
+}

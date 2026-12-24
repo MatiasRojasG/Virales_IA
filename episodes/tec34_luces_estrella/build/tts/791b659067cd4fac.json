@@ -1,0 +1,36 @@
+{
+ "text": "¿Y si prende una por foto?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "si",
+   "start": 0.191291,
+   "end": 0.278249
+  },
+  {
+   "text": "prende",
+   "start": 0.343458,
+   "end": 0.571708
+  },
+  {
+   "text": "una",
+   "start": 0.604333,
+   "end": 0.745624
+  },
+  {
+   "text": "por",
+   "start": 0.810875,
+   "end": 0.897833
+  },
+  {
+   "text": "foto",
+   "start": 0.930416,
+   "end": 1.245624
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "text": "Para el celular, son solo un cable: la luz uno, la dos, la tres…",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Para",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "el",
+   "start": 0.245666,
+   "end": 0.332624
+  },
+  {
+   "text": "celular",
+   "start": 0.354333,
+   "end": 0.745624
+  },
+  {
+   "text": "son",
+   "start": 1.006541,
+   "end": 1.223916
+  },
+  {
+   "text": "solo",
+   "start": 1.245666,
+   "end": 1.463041
+  },
+  {
+   "text": "un",
+   "start": 1.473916,
+   "end": 1.626082
+  },
+  {
+   "text": "cable",
+   "start": 1.636958,
+   "end": 1.919583
+  },
+  {
+   "text": "la",
+   "start": 2.136958,
+   "end": 2.256541
+  },
+  {
+   "text": "luz",
+   "start": 2.27825,
+   "end": 2.463041
+  },
+  {
+   "text": "uno",
+   "start": 2.484791,
+   "end": 2.745666
+  },
+  {
+   "text": "la",
+   "start": 2.908708,
+   "end": 3.028291
+  },
+  {
+   "text": "dos",
+   "start": 3.05,
+   "end": 3.354333
+  },
+  {
+   "text": "la",
+   "start": 3.52825,
+   "end": 3.636958
+  },
+  {
+   "text": "tres",
+   "start": 3.713041,
+   "end": 4.006499
+  }
+ ]
+}

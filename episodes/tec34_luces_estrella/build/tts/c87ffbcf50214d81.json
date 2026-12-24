@@ -1,0 +1,61 @@
+{
+ "text": "No ordenas el cable… le preguntas a cada luz dónde está.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.267374
+  },
+  {
+   "text": "ordenas",
+   "start": 0.27825,
+   "end": 0.658666
+  },
+  {
+   "text": "el",
+   "start": 0.658708,
+   "end": 0.723916
+  },
+  {
+   "text": "cable",
+   "start": 0.77825,
+   "end": 1.039125
+  },
+  {
+   "text": "le",
+   "start": 1.27825,
+   "end": 1.365208
+  },
+  {
+   "text": "preguntas",
+   "start": 1.430416,
+   "end": 1.843457
+  },
+  {
+   "text": "a",
+   "start": 1.843458,
+   "end": 1.876083
+  },
+  {
+   "text": "cada",
+   "start": 1.941291,
+   "end": 2.126082
+  },
+  {
+   "text": "luz",
+   "start": 2.147833,
+   "end": 2.310874
+  },
+  {
+   "text": "dónde",
+   "start": 2.343458,
+   "end": 2.517374
+  },
+  {
+   "text": "está",
+   "start": 2.55,
+   "end": 2.8
+  }
+ ]
+}

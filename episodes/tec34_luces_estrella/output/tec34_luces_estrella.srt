@@ -1,0 +1,174 @@
+1
+00:00:00,150 --> 00:00:01,183
+Enrollas las luces en
+
+2
+00:00:01,183 --> 00:00:02,923
+el árbol… como caigan.
+
+3
+00:00:02,923 --> 00:00:03,792
+¿Cómo logra una app
+
+4
+00:00:03,792 --> 00:00:05,769
+dibujar ahí… una estrella?
+
+5
+00:00:05,769 --> 00:00:06,682
+Para el celular,
+
+6
+00:00:06,682 --> 00:00:07,813
+son solo un cable:
+
+7
+00:00:07,813 --> 00:00:08,584
+la luz uno,
+
+8
+00:00:08,584 --> 00:00:10,172
+la dos, la tres…
+
+9
+00:00:10,172 --> 00:00:11,564
+Puede prender
+cualquiera… pero
+
+10
+00:00:11,564 --> 00:00:13,127
+no sabe dónde quedó.
+
+11
+00:00:13,127 --> 00:00:13,845
+¿Y si prende una
+
+12
+00:00:13,845 --> 00:00:14,720
+por foto?
+
+13
+00:00:14,720 --> 00:00:16,441
+Con cuatrocientas
+luces… son
+
+14
+00:00:16,441 --> 00:00:18,190
+cuatrocientas fotos.
+
+15
+00:00:18,190 --> 00:00:19,722
+Mejor, que
+parpadeen todas
+
+16
+00:00:19,722 --> 00:00:20,625
+a la vez… cada
+
+17
+00:00:20,625 --> 00:00:22,230
+una con su propio ritmo.
+
+18
+00:00:22,230 --> 00:00:25,115
+Prendida, apagada,
+prendida… Ese
+
+19
+00:00:25,115 --> 00:00:26,609
+ritmo es su nombre.
+
+20
+00:00:26,609 --> 00:00:28,408
+¿Cuántos destellos
+hacen falta?
+
+21
+00:00:28,408 --> 00:00:31,006
+Con uno, distingues
+dos luces.
+
+22
+00:00:31,153 --> 00:00:32,961
+Con dos, cuatro.
+
+23
+00:00:33,122 --> 00:00:34,673
+Con tres, ocho.
+
+24
+00:00:34,673 --> 00:00:35,982
+Se va duplicando… y
+
+25
+00:00:35,982 --> 00:00:38,429
+con nueve, pasas
+de quinientas.
+
+26
+00:00:38,429 --> 00:00:39,255
+La cámara lee el
+
+27
+00:00:39,255 --> 00:00:40,473
+ritmo de cada punto…
+
+28
+00:00:40,473 --> 00:00:41,915
+y anota dónde está.
+
+29
+00:00:41,915 --> 00:00:43,143
+Así, el enredo se
+
+30
+00:00:43,143 --> 00:00:44,855
+convierte en un mapa.
+
+31
+00:00:44,855 --> 00:00:45,964
+Ahora pones una estrella
+
+32
+00:00:45,964 --> 00:00:47,159
+encima… y se prenden
+
+33
+00:00:47,159 --> 00:00:49,038
+solo las luces de adentro.
+
+34
+00:00:49,038 --> 00:00:49,886
+¿Y si alguien mueve
+
+35
+00:00:49,886 --> 00:00:50,668
+el cable?
+
+36
+00:00:50,668 --> 00:00:51,950
+El mapa ya no sirve:
+
+37
+00:00:51,950 --> 00:00:53,525
+a escanear de nuevo.
+
+38
+00:00:53,525 --> 00:00:54,297
+¿Cómo se dibuja en
+
+39
+00:00:54,297 --> 00:00:55,798
+un enredo de luces?
+
+40
+00:00:55,798 --> 00:00:56,982
+No ordenas el cable…
+
+41
+00:00:56,982 --> 00:00:57,852
+le preguntas a cada
+
+42
+00:00:57,852 --> 00:00:59,104
+luz dónde está.

@@ -1,0 +1,46 @@
+{
+ "text": "Prendida, apagada, prendida… Ese ritmo es su nombre.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Prendida",
+   "start": 0.093458,
+   "end": 0.560833
+  },
+  {
+   "text": "apagada",
+   "start": 0.756541,
+   "end": 1.278291
+  },
+  {
+   "text": "prendida",
+   "start": 1.517375,
+   "end": 1.963041
+  },
+  {
+   "text": "Ese",
+   "start": 2.72825,
+   "end": 2.945625
+  },
+  {
+   "text": "ritmo",
+   "start": 2.97825,
+   "end": 3.282583
+  },
+  {
+   "text": "es",
+   "start": 3.315208,
+   "end": 3.391291
+  },
+  {
+   "text": "su",
+   "start": 3.391291,
+   "end": 3.489124
+  },
+  {
+   "text": "nombre",
+   "start": 3.510875,
+   "end": 3.782625
+  }
+ ]
+}

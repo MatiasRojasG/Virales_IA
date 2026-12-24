@@ -1,0 +1,51 @@
+{
+ "text": "El mapa ya no sirve: a escanear de nuevo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "mapa",
+   "start": 0.256541,
+   "end": 0.506541
+  },
+  {
+   "text": "ya",
+   "start": 0.560875,
+   "end": 0.647833
+  },
+  {
+   "text": "no",
+   "start": 0.680416,
+   "end": 0.756499
+  },
+  {
+   "text": "sirve",
+   "start": 0.8,
+   "end": 1.115208
+  },
+  {
+   "text": "a",
+   "start": 1.376083,
+   "end": 1.441291
+  },
+  {
+   "text": "escanear",
+   "start": 1.463041,
+   "end": 1.886957
+  },
+  {
+   "text": "de",
+   "start": 1.919583,
+   "end": 1.995666
+  },
+  {
+   "text": "nuevo",
+   "start": 2.02825,
+   "end": 2.310875
+  }
+ ]
+}

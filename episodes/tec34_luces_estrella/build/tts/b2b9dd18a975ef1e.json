@@ -1,0 +1,66 @@
+{
+ "text": "La cámara mira cada punto, lee su ritmo… y anota dónde está.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "La",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "cámara",
+   "start": 0.3,
+   "end": 0.560875
+  },
+  {
+   "text": "mira",
+   "start": 0.582625,
+   "end": 0.789166
+  },
+  {
+   "text": "cada",
+   "start": 0.854333,
+   "end": 1.017374
+  },
+  {
+   "text": "punto",
+   "start": 1.093458,
+   "end": 1.397791
+  },
+  {
+   "text": "lee",
+   "start": 1.626083,
+   "end": 1.810874
+  },
+  {
+   "text": "su",
+   "start": 1.843458,
+   "end": 1.973874
+  },
+  {
+   "text": "ritmo",
+   "start": 1.995666,
+   "end": 2.343499
+  },
+  {
+   "text": "y",
+   "start": 2.582625,
+   "end": 2.647833
+  },
+  {
+   "text": "anota",
+   "start": 2.658708,
+   "end": 2.984791
+  },
+  {
+   "text": "dónde",
+   "start": 3.006541,
+   "end": 3.202207
+  },
+  {
+   "text": "está",
+   "start": 3.223916,
+   "end": 3.473916
+  }
+ ]
+}

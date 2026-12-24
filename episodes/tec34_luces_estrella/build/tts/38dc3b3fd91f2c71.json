@@ -1,0 +1,51 @@
+{
+ "text": "Se va duplicando… y con nueve, pasas de quinientas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Se",
+   "start": 0.097166,
+   "end": 0.262249
+  },
+  {
+   "text": "va",
+   "start": 0.285833,
+   "end": 0.391958
+  },
+  {
+   "text": "duplicando",
+   "start": 0.415583,
+   "end": 1.016999
+  },
+  {
+   "text": "y",
+   "start": 1.276416,
+   "end": 1.335374
+  },
+  {
+   "text": "con",
+   "start": 1.406125,
+   "end": 1.51225
+  },
+  {
+   "text": "nueve",
+   "start": 1.51225,
+   "end": 1.866041
+  },
+  {
+   "text": "pasas",
+   "start": 2.13725,
+   "end": 2.432041
+  },
+  {
+   "text": "de",
+   "start": 2.443875,
+   "end": 2.502833
+  },
+  {
+   "text": "quinientas",
+   "start": 2.573583,
+   "end": 3.163208
+  }
+ ]
+}

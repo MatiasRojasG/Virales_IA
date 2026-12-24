@@ -1,0 +1,61 @@
+{
+ "text": "Con uno, distingues dos luces. Con dos, cuatro. Con tres, ocho.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "uno",
+   "start": 0.250458,
+   "end": 0.509874
+  },
+  {
+   "text": "distingues",
+   "start": 0.804708,
+   "end": 1.311791
+  },
+  {
+   "text": "dos",
+   "start": 1.347166,
+   "end": 1.524041
+  },
+  {
+   "text": "luces",
+   "start": 1.547625,
+   "end": 1.99575
+  },
+  {
+   "text": "Con",
+   "start": 2.842,
+   "end": 3.007083
+  },
+  {
+   "text": "dos",
+   "start": 3.066041,
+   "end": 3.349041
+  },
+  {
+   "text": "cuatro",
+   "start": 3.6085,
+   "end": 3.9505
+  },
+  {
+   "text": "Con",
+   "start": 4.811333,
+   "end": 5.035374
+  },
+  {
+   "text": "tres",
+   "start": 5.047166,
+   "end": 5.365582
+  },
+  {
+   "text": "ocho",
+   "start": 5.577833,
+   "end": 5.872624
+  }
+ ]
+}

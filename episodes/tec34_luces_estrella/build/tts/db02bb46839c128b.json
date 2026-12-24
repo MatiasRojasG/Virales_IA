@@ -1,0 +1,71 @@
+{
+ "text": "Mejor, que parpadeen todas a la vez… cada una con su propio ritmo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Mejor",
+   "start": 0.093458,
+   "end": 0.452166
+  },
+  {
+   "text": "que",
+   "start": 0.734791,
+   "end": 0.789124
+  },
+  {
+   "text": "parpadeen",
+   "start": 0.854333,
+   "end": 1.321708
+  },
+  {
+   "text": "todas",
+   "start": 1.354333,
+   "end": 1.626083
+  },
+  {
+   "text": "a",
+   "start": 1.626083,
+   "end": 1.669541
+  },
+  {
+   "text": "la",
+   "start": 1.680416,
+   "end": 1.756499
+  },
+  {
+   "text": "vez",
+   "start": 1.77825,
+   "end": 2.039125
+  },
+  {
+   "text": "cada",
+   "start": 2.289125,
+   "end": 2.484791
+  },
+  {
+   "text": "una",
+   "start": 2.52825,
+   "end": 2.680416
+  },
+  {
+   "text": "con",
+   "start": 2.734791,
+   "end": 2.832624
+  },
+  {
+   "text": "su",
+   "start": 2.854333,
+   "end": 2.930416
+  },
+  {
+   "text": "propio",
+   "start": 2.995666,
+   "end": 3.234791
+  },
+  {
+   "text": "ritmo",
+   "start": 3.256541,
+   "end": 3.593499
+  }
+ ]
+}
