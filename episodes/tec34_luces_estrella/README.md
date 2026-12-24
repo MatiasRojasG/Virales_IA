@@ -35,3 +35,9 @@ Fuentes: centro de ayuda de Twinkly; leds.shop; Wiley y Gaitskell, ADULI-LED (MI
 Animación original de stheq.ia.
 
 #stheqia #navidad #lucesdenavidad #tecnologia #comofunciona #datoscuriosos #ciencia #led
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `d75c17e868d0d7832fb21308624e49932c7ee5db`.
+- Instagram Reel: 24-dic-2026 10:00 (America/Santiago), post 484088025.
+- YouTube Short: 24-dic-2026 16:00 (America/Santiago), post 484088113.
+- Aviso: Metricool rechaza las publicaciones por límite de la cuenta («You have reached your Metricool account limit») desde el 9-dic; si sigue igual, estas quedarán en ERROR.
