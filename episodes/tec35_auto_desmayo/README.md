@@ -34,3 +34,9 @@ Fuentes: Volkswagen (Emergency Assist), Volvo (Emergency stop assist), Euro NCAP
 Animación original de stheq.ia.
 
 #stheqia #autos #tecnologia #seguridadvial #comofunciona #manejar #datoscuriosos #volkswagen
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `ff97467defc6b2d84b4f5c97e54f3e8bf9e39c9b`.
+- Instagram Reel: 25-dic-2026 11:00 (America/Santiago), post 485462368.
+- YouTube Short: 25-dic-2026 16:00 (America/Santiago), post 485462425.
+- Aviso: Metricool rechaza las publicaciones por límite de la cuenta desde el 9-dic; si sigue igual, estas quedarán en ERROR.
