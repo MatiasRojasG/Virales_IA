@@ -1,0 +1,26 @@
+{
+ "text": "¿Quién frena el auto?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Quién",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "frena",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "el",
+   "start": 0.593458,
+   "end": 0.658666
+  },
+  {
+   "text": "auto",
+   "start": 0.669583,
+   "end": 0.952208
+  }
+ ]
+}

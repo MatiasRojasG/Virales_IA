@@ -1,0 +1,46 @@
+{
+ "text": "El auto… pero después de preguntarte varias veces.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "auto",
+   "start": 0.234791,
+   "end": 0.539124
+  },
+  {
+   "text": "pero",
+   "start": 0.82175,
+   "end": 0.941333
+  },
+  {
+   "text": "después",
+   "start": 0.963041,
+   "end": 1.256499
+  },
+  {
+   "text": "de",
+   "start": 1.267375,
+   "end": 1.310833
+  },
+  {
+   "text": "preguntarte",
+   "start": 1.376083,
+   "end": 1.897833
+  },
+  {
+   "text": "varias",
+   "start": 1.930416,
+   "end": 2.245624
+  },
+  {
+   "text": "veces",
+   "start": 2.267375,
+   "end": 2.680416
+  }
+ ]
+}

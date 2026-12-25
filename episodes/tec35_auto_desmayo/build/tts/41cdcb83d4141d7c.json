@@ -1,0 +1,101 @@
+{
+ "text": "En un estudio de choques en Estados Unidos, le pasó al uno coma tres por ciento de los conductores.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "un",
+   "start": 0.238666,
+   "end": 0.332999
+  },
+  {
+   "text": "estudio",
+   "start": 0.344791,
+   "end": 0.722166
+  },
+  {
+   "text": "de",
+   "start": 0.74575,
+   "end": 0.804708
+  },
+  {
+   "text": "choques",
+   "start": 0.875458,
+   "end": 1.193874
+  },
+  {
+   "text": "en",
+   "start": 1.193875,
+   "end": 1.264625
+  },
+  {
+   "text": "Estados",
+   "start": 1.276416,
+   "end": 1.653791
+  },
+  {
+   "text": "Unidos",
+   "start": 1.677375,
+   "end": 2.078333
+  },
+  {
+   "text": "le",
+   "start": 2.361333,
+   "end": 2.455666
+  },
+  {
+   "text": "pasó",
+   "start": 2.526416,
+   "end": 2.750457
+  },
+  {
+   "text": "al",
+   "start": 2.76225,
+   "end": 2.844791
+  },
+  {
+   "text": "uno",
+   "start": 2.868416,
+   "end": 3.033499
+  },
+  {
+   "text": "coma",
+   "start": 3.092458,
+   "end": 3.269333
+  },
+  {
+   "text": "tres",
+   "start": 3.351875,
+   "end": 3.52875
+  },
+  {
+   "text": "por",
+   "start": 3.599541,
+   "end": 3.705666
+  },
+  {
+   "text": "ciento",
+   "start": 3.72925,
+   "end": 4.059458
+  },
+  {
+   "text": "de",
+   "start": 4.083,
+   "end": 4.165541
+  },
+  {
+   "text": "los",
+   "start": 4.189166,
+   "end": 4.318874
+  },
+  {
+   "text": "conductores",
+   "start": 4.366041,
+   "end": 5.014624
+  }
+ ]
+}

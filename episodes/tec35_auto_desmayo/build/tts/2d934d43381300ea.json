@@ -1,0 +1,51 @@
+{
+ "text": "nadie mueve el volante… y nadie toca los pedales.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "nadie",
+   "start": 0.093458,
+   "end": 0.386916
+  },
+  {
+   "text": "mueve",
+   "start": 0.419583,
+   "end": 0.658708
+  },
+  {
+   "text": "el",
+   "start": 0.691291,
+   "end": 0.734749
+  },
+  {
+   "text": "volante",
+   "start": 0.767375,
+   "end": 1.191291
+  },
+  {
+   "text": "y",
+   "start": 1.419583,
+   "end": 1.495666
+  },
+  {
+   "text": "nadie",
+   "start": 1.517375,
+   "end": 1.8
+  },
+  {
+   "text": "toca",
+   "start": 1.897833,
+   "end": 2.082624
+  },
+  {
+   "text": "los",
+   "start": 2.093458,
+   "end": 2.223874
+  },
+  {
+   "text": "pedales",
+   "start": 2.27825,
+   "end": 2.745625
+  }
+ ]
+}

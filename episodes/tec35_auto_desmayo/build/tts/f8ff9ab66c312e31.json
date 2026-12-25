@@ -1,0 +1,36 @@
+{
+ "text": "¿Te desmayaste, o solo vas relajado?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Te",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "desmayaste",
+   "start": 0.180416,
+   "end": 0.789124
+  },
+  {
+   "text": "o",
+   "start": 1.02825,
+   "end": 1.093458
+  },
+  {
+   "text": "solo",
+   "start": 1.104333,
+   "end": 1.343458
+  },
+  {
+   "text": "vas",
+   "start": 1.365208,
+   "end": 1.495624
+  },
+  {
+   "text": "relajado",
+   "start": 1.517375,
+   "end": 1.973916
+  }
+ ]
+}

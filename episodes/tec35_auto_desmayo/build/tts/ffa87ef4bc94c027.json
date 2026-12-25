@@ -1,0 +1,36 @@
+{
+ "text": "Da un frenazo corto, para despertarte.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Da",
+   "start": 0.095125,
+   "end": 0.225541
+  },
+  {
+   "text": "un",
+   "start": 0.258166,
+   "end": 0.377707
+  },
+  {
+   "text": "frenazo",
+   "start": 0.377708,
+   "end": 0.758124
+  },
+  {
+   "text": "corto",
+   "start": 0.823375,
+   "end": 1.127708
+  },
+  {
+   "text": "para",
+   "start": 1.399458,
+   "end": 1.540749
+  },
+  {
+   "text": "despertarte",
+   "start": 1.5625,
+   "end": 2.182083
+  }
+ ]
+}

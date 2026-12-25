@@ -1,0 +1,29 @@
+[hook] (  0.1s –   4.1s)
+Vas manejando… y te desmayas. ¿Quién frena el auto?
+
+[suelto] (  4.1s –   7.4s)
+Tus manos sueltan el volante… y el auto sigue avanzando.
+
+[nota] (  7.4s –  12.5s)
+Pero algunos autos lo notan: nadie mueve el volante… y nadie toca los pedales.
+
+[duda] ( 12.5s –  18.2s)
+¿Te desmayaste, o solo vas relajado? El auto no lo sabe. Así que te pregunta.
+
+[avisos] ( 18.2s –  25.9s)
+Primero, un aviso en pantalla. Después, una alarma. ¿Nada? Da un frenazo corto, para despertarte.
+
+[decide] ( 25.9s –  33.6s)
+Si no respondes… deja de esperar. Prende las intermitentes, se mantiene en su pista… y frena de a poco, hasta detenerse.
+
+[extra] ( 33.6s –  37.1s)
+Algunos modelos buscan la orilla… o llaman a emergencias.
+
+[dato] ( 37.1s –  47.7s)
+¿Pasa seguido? No. En un estudio de choques en Estados Unidos, le pasó al 1,3% de los conductores. Y cuando pasa, el auto suele salirse del camino.
+
+[limite] ( 47.7s –  54.2s)
+Ojo: no todos lo traen, y a veces hay que activarlo. Si despiertas, mueves el volante y mandas tú.
+
+[cierre] ( 54.2s –  59.2s)
+¿Quién frena si te desmayas? El auto… pero después de preguntarte varias veces.

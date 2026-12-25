@@ -1,0 +1,31 @@
+{
+ "text": "Vas manejando… y te desmayas.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Vas",
+   "start": 0.09675,
+   "end": 0.303291
+  },
+  {
+   "text": "manejando",
+   "start": 0.325,
+   "end": 0.835875
+  },
+  {
+   "text": "y",
+   "start": 1.064125,
+   "end": 1.118458
+  },
+  {
+   "text": "te",
+   "start": 1.183708,
+   "end": 1.248916
+  },
+  {
+   "text": "desmayas",
+   "start": 1.270666,
+   "end": 1.857624
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "text": "Después, una alarma.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Después",
+   "start": 0.095125,
+   "end": 0.58425
+  },
+  {
+   "text": "una",
+   "start": 0.79075,
+   "end": 0.932041
+  },
+  {
+   "text": "alarma",
+   "start": 1.008166,
+   "end": 1.355999
+  }
+ ]
+}

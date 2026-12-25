@@ -1,0 +1,51 @@
+{
+ "text": "El auto no lo sabe. Así que te pregunta.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "auto",
+   "start": 0.213041,
+   "end": 0.484791
+  },
+  {
+   "text": "no",
+   "start": 0.506541,
+   "end": 0.626124
+  },
+  {
+   "text": "lo",
+   "start": 0.647833,
+   "end": 0.734791
+  },
+  {
+   "text": "sabe",
+   "start": 0.77825,
+   "end": 1.02825
+  },
+  {
+   "text": "Así",
+   "start": 1.815208,
+   "end": 2.043458
+  },
+  {
+   "text": "que",
+   "start": 2.108708,
+   "end": 2.173916
+  },
+  {
+   "text": "te",
+   "start": 2.239125,
+   "end": 2.282583
+  },
+  {
+   "text": "pregunta",
+   "start": 2.347833,
+   "end": 2.771749
+  }
+ ]
+}

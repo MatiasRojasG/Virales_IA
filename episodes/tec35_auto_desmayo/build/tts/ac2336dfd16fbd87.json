@@ -1,0 +1,21 @@
+{
+ "text": "¿Pasa seguido? No.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pasa",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "seguido",
+   "start": 0.332625,
+   "end": 0.713041
+  },
+  {
+   "text": "No.",
+   "start": 1.481541,
+   "end": 1.698916
+  }
+ ]
+}

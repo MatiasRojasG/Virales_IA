@@ -1,0 +1,36 @@
+{
+ "text": "Primero, un aviso en la pantalla.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Primero",
+   "start": 0.093458,
+   "end": 0.506499
+  },
+  {
+   "text": "un",
+   "start": 0.745666,
+   "end": 0.843499
+  },
+  {
+   "text": "aviso",
+   "start": 0.854333,
+   "end": 1.158666
+  },
+  {
+   "text": "en",
+   "start": 1.180416,
+   "end": 1.223874
+  },
+  {
+   "text": "la",
+   "start": 1.245666,
+   "end": 1.310874
+  },
+  {
+   "text": "pantalla",
+   "start": 1.365208,
+   "end": 1.778249
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Pero algunos autos notan algo raro:",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "algunos",
+   "start": 0.223916,
+   "end": 0.604332
+  },
+  {
+   "text": "autos",
+   "start": 0.604333,
+   "end": 0.919541
+  },
+  {
+   "text": "notan",
+   "start": 0.941291,
+   "end": 1.223916
+  },
+  {
+   "text": "algo",
+   "start": 1.234791,
+   "end": 1.463041
+  },
+  {
+   "text": "raro",
+   "start": 1.484791,
+   "end": 1.713041
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Si no respondes… deja de esperar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "no",
+   "start": 0.267375,
+   "end": 0.386958
+  },
+  {
+   "text": "respondes",
+   "start": 0.408708,
+   "end": 0.963041
+  },
+  {
+   "text": "deja",
+   "start": 1.223916,
+   "end": 1.441291
+  },
+  {
+   "text": "de",
+   "start": 1.463041,
+   "end": 1.506499
+  },
+  {
+   "text": "esperar",
+   "start": 1.55,
+   "end": 1.963041
+  }
+ ]
+}

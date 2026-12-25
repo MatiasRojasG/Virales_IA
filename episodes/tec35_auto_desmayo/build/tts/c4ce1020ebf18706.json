@@ -1,0 +1,71 @@
+{
+ "text": "Pero cuando pasa, lo típico es que el auto se salga del camino.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "cuando",
+   "start": 0.289125,
+   "end": 0.473916
+  },
+  {
+   "text": "pasa",
+   "start": 0.55,
+   "end": 0.832625
+  },
+  {
+   "text": "lo",
+   "start": 1.082625,
+   "end": 1.180458
+  },
+  {
+   "text": "típico",
+   "start": 1.256541,
+   "end": 1.615249
+  },
+  {
+   "text": "es",
+   "start": 1.647833,
+   "end": 1.756541
+  },
+  {
+   "text": "que",
+   "start": 1.8,
+   "end": 1.854333
+  },
+  {
+   "text": "el",
+   "start": 1.897833,
+   "end": 1.973916
+  },
+  {
+   "text": "auto",
+   "start": 1.984791,
+   "end": 2.245666
+  },
+  {
+   "text": "se",
+   "start": 2.267375,
+   "end": 2.365208
+  },
+  {
+   "text": "salga",
+   "start": 2.397833,
+   "end": 2.680458
+  },
+  {
+   "text": "del",
+   "start": 2.702166,
+   "end": 2.810874
+  },
+  {
+   "text": "camino",
+   "start": 2.843458,
+   "end": 3.169541
+  }
+ ]
+}

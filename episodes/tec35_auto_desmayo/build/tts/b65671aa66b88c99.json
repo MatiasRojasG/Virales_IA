@@ -1,0 +1,81 @@
+{
+ "text": "Prende las intermitentes, se mantiene en su pista… y frena de a poco, hasta detenerse.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Prende",
+   "start": 0.093458,
+   "end": 0.343458
+  },
+  {
+   "text": "las",
+   "start": 0.365208,
+   "end": 0.484791
+  },
+  {
+   "text": "intermitentes",
+   "start": 0.506541,
+   "end": 1.169582
+  },
+  {
+   "text": "se",
+   "start": 1.408708,
+   "end": 1.517416
+  },
+  {
+   "text": "mantiene",
+   "start": 1.539125,
+   "end": 1.897833
+  },
+  {
+   "text": "en",
+   "start": 1.919583,
+   "end": 1.973916
+  },
+  {
+   "text": "su",
+   "start": 1.995666,
+   "end": 2.082624
+  },
+  {
+   "text": "pista",
+   "start": 2.147833,
+   "end": 2.463041
+  },
+  {
+   "text": "y",
+   "start": 2.702166,
+   "end": 2.767374
+  },
+  {
+   "text": "frena",
+   "start": 2.789125,
+   "end": 3.07175
+  },
+  {
+   "text": "de",
+   "start": 3.093458,
+   "end": 3.158666
+  },
+  {
+   "text": "a",
+   "start": 3.191291,
+   "end": 3.245624
+  },
+  {
+   "text": "poco",
+   "start": 3.332625,
+   "end": 3.5935
+  },
+  {
+   "text": "hasta",
+   "start": 3.810875,
+   "end": 4.060875
+  },
+  {
+   "text": "detenerse",
+   "start": 4.082625,
+   "end": 4.61525
+  }
+ ]
+}

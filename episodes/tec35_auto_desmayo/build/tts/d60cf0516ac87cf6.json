@@ -1,0 +1,56 @@
+{
+ "text": "Algunos modelos incluso buscan la orilla… o llaman a emergencias.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Algunos",
+   "start": 0.093458,
+   "end": 0.452166
+  },
+  {
+   "text": "modelos",
+   "start": 0.484791,
+   "end": 0.832624
+  },
+  {
+   "text": "incluso",
+   "start": 0.854333,
+   "end": 1.223916
+  },
+  {
+   "text": "buscan",
+   "start": 1.256541,
+   "end": 1.528291
+  },
+  {
+   "text": "la",
+   "start": 1.560875,
+   "end": 1.604333
+  },
+  {
+   "text": "orilla",
+   "start": 1.636958,
+   "end": 1.995666
+  },
+  {
+   "text": "o",
+   "start": 2.191291,
+   "end": 2.256499
+  },
+  {
+   "text": "llaman",
+   "start": 2.310875,
+   "end": 2.560875
+  },
+  {
+   "text": "a",
+   "start": 2.57175,
+   "end": 2.615208
+  },
+  {
+   "text": "emergencias",
+   "start": 2.702166,
+   "end": 3.343457
+  }
+ ]
+}

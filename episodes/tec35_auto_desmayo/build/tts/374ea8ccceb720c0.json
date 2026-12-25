@@ -1,0 +1,111 @@
+{
+ "text": "En un estudio de choques en Estados Unidos, solo uno coma tres por ciento de los conductores tuvo una emergencia médica.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "En",
+   "start": 0.097166,
+   "end": 0.203291
+  },
+  {
+   "text": "un",
+   "start": 0.226875,
+   "end": 0.321208
+  },
+  {
+   "text": "estudio",
+   "start": 0.333,
+   "end": 0.710375
+  },
+  {
+   "text": "de",
+   "start": 0.733958,
+   "end": 0.792916
+  },
+  {
+   "text": "choques",
+   "start": 0.875458,
+   "end": 1.205666
+  },
+  {
+   "text": "en",
+   "start": 1.205666,
+   "end": 1.276416
+  },
+  {
+   "text": "Estados",
+   "start": 1.288208,
+   "end": 1.689166
+  },
+  {
+   "text": "Unidos",
+   "start": 1.71275,
+   "end": 2.113708
+  },
+  {
+   "text": "solo",
+   "start": 2.396708,
+   "end": 2.679708
+  },
+  {
+   "text": "uno",
+   "start": 2.715083,
+   "end": 2.891958
+  },
+  {
+   "text": "coma",
+   "start": 2.950958,
+   "end": 3.116041
+  },
+  {
+   "text": "tres",
+   "start": 3.198583,
+   "end": 3.351874
+  },
+  {
+   "text": "por",
+   "start": 3.422625,
+   "end": 3.52875
+  },
+  {
+   "text": "ciento",
+   "start": 3.552375,
+   "end": 3.870791
+  },
+  {
+   "text": "de",
+   "start": 3.894333,
+   "end": 3.965083
+  },
+  {
+   "text": "los",
+   "start": 3.988666,
+   "end": 4.106582
+  },
+  {
+   "text": "conductores",
+   "start": 4.153791,
+   "end": 4.684457
+  },
+  {
+   "text": "tuvo",
+   "start": 4.743416,
+   "end": 4.967457
+  },
+  {
+   "text": "una",
+   "start": 4.97925,
+   "end": 5.12075
+  },
+  {
+   "text": "emergencia",
+   "start": 5.215083,
+   "end": 5.769333
+  },
+  {
+   "text": "médica",
+   "start": 5.792916,
+   "end": 6.217457
+  }
+ ]
+}

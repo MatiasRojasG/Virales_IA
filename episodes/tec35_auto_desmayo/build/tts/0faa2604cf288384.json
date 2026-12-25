@@ -1,0 +1,51 @@
+{
+ "text": "Y cuando pasa, el auto suele salirse del camino.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "cuando",
+   "start": 0.223916,
+   "end": 0.419582
+  },
+  {
+   "text": "pasa",
+   "start": 0.495666,
+   "end": 0.789124
+  },
+  {
+   "text": "el",
+   "start": 1.02825,
+   "end": 1.147833
+  },
+  {
+   "text": "auto",
+   "start": 1.158708,
+   "end": 1.397833
+  },
+  {
+   "text": "suele",
+   "start": 1.408708,
+   "end": 1.680458
+  },
+  {
+   "text": "salirse",
+   "start": 1.713041,
+   "end": 2.115207
+  },
+  {
+   "text": "del",
+   "start": 2.136958,
+   "end": 2.245666
+  },
+  {
+   "text": "camino",
+   "start": 2.27825,
+   "end": 2.604333
+  }
+ ]
+}

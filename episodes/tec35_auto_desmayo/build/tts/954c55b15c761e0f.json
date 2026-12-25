@@ -1,0 +1,51 @@
+{
+ "text": "Y si despiertas, mueves el volante… y mandas tú.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "si",
+   "start": 0.202166,
+   "end": 0.299999
+  },
+  {
+   "text": "despiertas",
+   "start": 0.332625,
+   "end": 0.930458
+  },
+  {
+   "text": "mueves",
+   "start": 1.158708,
+   "end": 1.452166
+  },
+  {
+   "text": "el",
+   "start": 1.452166,
+   "end": 1.517374
+  },
+  {
+   "text": "volante",
+   "start": 1.55,
+   "end": 1.984791
+  },
+  {
+   "text": "y",
+   "start": 2.158708,
+   "end": 2.234791
+  },
+  {
+   "text": "mandas",
+   "start": 2.256541,
+   "end": 2.615249
+  },
+  {
+   "text": "tú",
+   "start": 2.669583,
+   "end": 2.767416
+  }
+ ]
+}
