@@ -1,0 +1,141 @@
+{
+ "fecha": "25 DIC 2026",
+ "hora_publicacion": "2026-12-25 10:00 America/Santiago (13:00 UTC); ventana de noticias desde 2026-12-24 13:00 UTC",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": [
+   "LO QUE PASÓ",
+   "EN TECNOLOGÍA",
+   "EN 24 HORAS"
+  ],
+  "rojo": [
+   2
+  ],
+  "imagenes": [
+   "img/lentes.jpg",
+   "img/estacion.jpg",
+   "img/celular.jpg",
+   "img/chip.jpg"
+  ],
+  "focos": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "zooms": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "noticias": [
+  {
+   "cat": "PRIVACIDAD",
+   "titulo": "Un tribunal prohíbe vender los lentes con cámara de Meta en Países Bajos",
+   "texto": "El tribunal de Ámsterdam dijo que facilitan demasiado grabar a otros sin que se note: por su diseño discreto y porque la luz que avisa sirve poco. Meta no está de acuerdo y apelará.",
+   "importa": "Tampoco podrá entrenar su IA con grabaciones de residentes de ese país. Si no cumple, pagará 100.000 euros al día desde el 18 de enero, con un tope de 10 millones.",
+   "fuente": "AP vía PBS y ABC News; CNBC · 24 dic 2026",
+   "publicada": "2026-12-24 (fallo del jueves; AP, PBS, CNBC; Yahoo Finance 16:42 UTC)",
+   "img": "img/lentes.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Una manguera trabada frena un arreglo urgente en el espacio",
+   "texto": "Los astronautas Anil Menon y Joshua Kutryk salieron en Nochebuena a cambiar una bomba de enfriamiento de la Estación Espacial que falló el lunes. Tras más de seis horas, no se soltó y la bomba sigue ahí.",
+   "importa": "Es uno de los dos sistemas principales que enfrían la estación, y hubo que apagar equipos para que no se recalienten. Habrá otro intento en los próximos días.",
+   "fuente": "Spaceflight Now, The Washington Post y Yahoo · 24 dic 2026",
+   "publicada": "2026-12-24 (Yahoo 20:54 UTC)",
+   "img": "img/estacion.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Hallan una falla que abría archivos en un iPhone sin tocarlo",
+   "texto": "Investigadores de la firma Calif mostraron que, desde cerca, podían enviar un PDF por AirDrop y el teléfono lo aceptaba y abría solo. Apple corrigió esa falla en iOS 27.3.1, del 21 de diciembre.",
+   "importa": "Fue una prueba de laboratorio: no se conocen ataques reales. Conviene actualizar, porque la firma dice que otra falla, ya informada a Apple, sigue abierta.",
+   "fuente": "Calif, The Hacker News y CyberInsider · 24 dic 2026",
+   "publicada": "2026-12-24 (Calif; The Hacker News; hora no visible)",
+   "img": "img/celular.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://calif.io/research/airdrop"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "Trump dice que sí firmará la ley de chips contra China",
+   "texto": "Dos días después de responder «ya veremos», el presidente de EE. UU. dijo que firmará la ley que restringe el acceso de China a chips avanzados de IA. Pekín amenazó con represalias.",
+   "importa": "La ley obliga a las empresas a rastrear sus chips para frenar el contrabando y le da al Congreso más poder sobre estas ventas. Afecta a fabricantes como Nvidia.",
+   "fuente": "Reuters vía Yahoo; Al Jazeera · 24–25 dic 2026",
+   "publicada": "2026-12-24 17:57 UTC (Reuters en Yahoo); Al Jazeera 2026-12-25",
+   "img": "img/chip.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+  },
+  {
+   "cat": "IA Y SOCIEDAD",
+   "titulo": "El Papa habla de los desafíos de la IA en la misa de Navidad",
+   "texto": "León XIV dijo que la inteligencia artificial y el progreso tecnológico plantean desafíos cada vez más complejos y urgentes, y pidió poner a la persona en el centro.",
+   "importa": "Este año dedicó su primera encíclica, «Magnifica humanitas», a cuidar a las personas en tiempos de la inteligencia artificial.",
+   "fuente": "Vida Nueva, COPE y Yahoo Noticias · 25 dic 2026",
+   "publicada": "2026-12-25 (misa del día de Navidad; Yahoo Noticias 10:57 UTC)",
+   "img": "img/cupula.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.vidanuevadigital.com/2026/12/25/leon-xiv-en-la-misa-de-navidad-las-guerras-y-las-injusticias-tienen-como-raiz-el-desconocimiento-del-rostro-humano/"
+  },
+  {
+   "cat": "SALUD",
+   "titulo": "Acceden a datos de 1,1 millones de personas en Singapur",
+   "texto": "La red pública NHG Health informó de tres accesos no autorizados entre agosto y septiembre. Quedaron expuestos nombres, contactos, números de identidad y códigos sobre enfermedades crónicas.",
+   "importa": "No accedieron a fichas médicas ni a datos bancarios, y por ahora no hay pruebas de que se hayan llevado la información. Lo detectaron recién esta semana.",
+   "fuente": "NHG Health y Synapxe vía AsiaOne y The Standard · 24 dic 2026",
+   "publicada": "2026-12-24 (comunicado conjunto; hora no visible)",
+   "img": "img/salud.jpg",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.asiaone.com/singapore/nhg-data-breach"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
