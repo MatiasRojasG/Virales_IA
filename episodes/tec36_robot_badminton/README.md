@@ -38,3 +38,9 @@ Fuentes: SCMP y Global Times (dic 2026); Ma et al., Science Robotics 2025 (ETH Z
 Animación original de stheq.ia.
 
 #stheqia #robot #badminton #tecnologia #robotica #comofunciona #datoscuriosos #ciencia
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `93fe3a276026a67969c18512bf02bce73883e140`.
+- Instagram Reel: 26-dic-2026 10:00 (America/Santiago), post 486670962.
+- YouTube Short: 26-dic-2026 16:00 (America/Santiago), post 486671019.
+- Aviso: Metricool rechaza las publicaciones por límite de la cuenta desde el 9-dic; si sigue igual, estas quedarán en ERROR.
