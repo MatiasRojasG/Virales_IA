@@ -1,0 +1,91 @@
+{
+ "text": "Pero el aire la frena muchísimo: cada tres metros y algo, pierde la mitad de su velocidad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.097166,
+   "end": 0.238666
+  },
+  {
+   "text": "el",
+   "start": 0.238666,
+   "end": 0.344791
+  },
+  {
+   "text": "aire",
+   "start": 0.356583,
+   "end": 0.568833
+  },
+  {
+   "text": "la",
+   "start": 0.60425,
+   "end": 0.686791
+  },
+  {
+   "text": "frena",
+   "start": 0.710375,
+   "end": 0.934416
+  },
+  {
+   "text": "muchísimo",
+   "start": 0.969791,
+   "end": 1.559416
+  },
+  {
+   "text": "cada",
+   "start": 1.85425,
+   "end": 2.054708
+  },
+  {
+   "text": "tres",
+   "start": 2.13725,
+   "end": 2.337708
+  },
+  {
+   "text": "metros",
+   "start": 2.361333,
+   "end": 2.738708
+  },
+  {
+   "text": "y",
+   "start": 2.76225,
+   "end": 2.797625
+  },
+  {
+   "text": "algo",
+   "start": 2.833,
+   "end": 3.127791
+  },
+  {
+   "text": "pierde",
+   "start": 3.458,
+   "end": 3.717416
+  },
+  {
+   "text": "la",
+   "start": 3.752833,
+   "end": 3.835374
+  },
+  {
+   "text": "mitad",
+   "start": 3.858958,
+   "end": 4.200958
+  },
+  {
+   "text": "de",
+   "start": 4.21275,
+   "end": 4.271708
+  },
+  {
+   "text": "su",
+   "start": 4.295291,
+   "end": 4.401416
+  },
+  {
+   "text": "velocidad",
+   "start": 4.413208,
+   "end": 4.991041
+  }
+ ]
+}

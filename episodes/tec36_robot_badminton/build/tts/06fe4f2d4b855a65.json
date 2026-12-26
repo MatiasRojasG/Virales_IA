@@ -1,0 +1,56 @@
+{
+ "text": "El robot sabe dónde va a caer, porque lo calcula.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "robot",
+   "start": 0.245666,
+   "end": 0.495666
+  },
+  {
+   "text": "sabe",
+   "start": 0.517375,
+   "end": 0.73475
+  },
+  {
+   "text": "dónde",
+   "start": 0.767375,
+   "end": 0.995625
+  },
+  {
+   "text": "va",
+   "start": 1.02825,
+   "end": 1.147833
+  },
+  {
+   "text": "a",
+   "start": 1.180416,
+   "end": 1.191291
+  },
+  {
+   "text": "caer",
+   "start": 1.267375,
+   "end": 1.495625
+  },
+  {
+   "text": "porque",
+   "start": 1.8,
+   "end": 1.984791
+  },
+  {
+   "text": "lo",
+   "start": 2.006541,
+   "end": 2.060874
+  },
+  {
+   "text": "calcula",
+   "start": 2.115208,
+   "end": 2.517374
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "text": "Un robot de la universidad e te hache de Zúrich muestra el truco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Un",
+   "start": 0.095125,
+   "end": 0.214708
+  },
+  {
+   "text": "robot",
+   "start": 0.225541,
+   "end": 0.508166
+  },
+  {
+   "text": "de",
+   "start": 0.519041,
+   "end": 0.584249
+  },
+  {
+   "text": "la",
+   "start": 0.616833,
+   "end": 0.671166
+  },
+  {
+   "text": "universidad",
+   "start": 0.714666,
+   "end": 1.301624
+  },
+  {
+   "text": "e",
+   "start": 1.3125,
+   "end": 1.355958
+  },
+  {
+   "text": "te",
+   "start": 1.432083,
+   "end": 1.486416
+  },
+  {
+   "text": "hache",
+   "start": 1.529875,
+   "end": 1.74725
+  },
+  {
+   "text": "de",
+   "start": 1.779875,
+   "end": 1.855958
+  },
+  {
+   "text": "Zúrich",
+   "start": 1.888583,
+   "end": 2.192916
+  },
+  {
+   "text": "muestra",
+   "start": 2.225541,
+   "end": 2.529874
+  },
+  {
+   "text": "el",
+   "start": 2.551625,
+   "end": 2.627708
+  },
+  {
+   "text": "truco",
+   "start": 2.660333,
+   "end": 2.953791
+  }
+ ]
+}

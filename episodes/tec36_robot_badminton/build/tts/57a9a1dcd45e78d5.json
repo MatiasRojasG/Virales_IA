@@ -1,0 +1,36 @@
+{
+ "text": "Sube… y de pronto, se desploma.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sube",
+   "start": 0.093458,
+   "end": 0.441291
+  },
+  {
+   "text": "y",
+   "start": 0.680416,
+   "end": 0.734749
+  },
+  {
+   "text": "de",
+   "start": 0.767375,
+   "end": 0.854333
+  },
+  {
+   "text": "pronto",
+   "start": 0.930416,
+   "end": 1.267374
+  },
+  {
+   "text": "se",
+   "start": 1.495666,
+   "end": 1.626082
+  },
+  {
+   "text": "desploma",
+   "start": 1.647833,
+   "end": 2.126083
+  }
+ ]
+}

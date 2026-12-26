@@ -1,0 +1,36 @@
+{
+ "text": "¿Y cómo le ganó el humano?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "cómo",
+   "start": 0.234791,
+   "end": 0.419582
+  },
+  {
+   "text": "le",
+   "start": 0.441291,
+   "end": 0.517374
+  },
+  {
+   "text": "ganó",
+   "start": 0.539125,
+   "end": 0.734791
+  },
+  {
+   "text": "el",
+   "start": 0.767375,
+   "end": 0.832583
+  },
+  {
+   "text": "humano",
+   "start": 0.843458,
+   "end": 1.169541
+  }
+ ]
+}

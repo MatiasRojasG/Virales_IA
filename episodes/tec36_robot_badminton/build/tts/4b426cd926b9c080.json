@@ -1,0 +1,56 @@
+{
+ "text": "Shi Yuchi notó que el brazo necesita tiempo para moverse.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Shi",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "Yuchi",
+   "start": 0.289125,
+   "end": 0.539125
+  },
+  {
+   "text": "notó",
+   "start": 0.57175,
+   "end": 0.8
+  },
+  {
+   "text": "que",
+   "start": 0.865208,
+   "end": 0.919541
+  },
+  {
+   "text": "el",
+   "start": 0.952166,
+   "end": 1.006499
+  },
+  {
+   "text": "brazo",
+   "start": 1.02825,
+   "end": 1.267375
+  },
+  {
+   "text": "necesita",
+   "start": 1.3,
+   "end": 1.734791
+  },
+  {
+   "text": "tiempo",
+   "start": 1.810875,
+   "end": 2.039125
+  },
+  {
+   "text": "para",
+   "start": 2.104333,
+   "end": 2.234749
+  },
+  {
+   "text": "moverse",
+   "start": 2.256541,
+   "end": 2.658707
+  }
+ ]
+}

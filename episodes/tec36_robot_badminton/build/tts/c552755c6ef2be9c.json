@@ -1,0 +1,46 @@
+{
+ "text": "¿Cómo sabía dónde iba a caer la pluma?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "sabía",
+   "start": 0.3,
+   "end": 0.593458
+  },
+  {
+   "text": "dónde",
+   "start": 0.615208,
+   "end": 0.821749
+  },
+  {
+   "text": "iba",
+   "start": 0.876083,
+   "end": 1.071749
+  },
+  {
+   "text": "a",
+   "start": 1.082625,
+   "end": 1.104375
+  },
+  {
+   "text": "caer",
+   "start": 1.180416,
+   "end": 1.408666
+  },
+  {
+   "text": "la",
+   "start": 1.419583,
+   "end": 1.495666
+  },
+  {
+   "text": "pluma",
+   "start": 1.57175,
+   "end": 1.8435
+  }
+ ]
+}

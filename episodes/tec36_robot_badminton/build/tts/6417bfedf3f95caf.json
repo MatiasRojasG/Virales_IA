@@ -1,0 +1,31 @@
+{
+ "text": "El último, veintitrés a veintiuno.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.097166,
+   "end": 0.226874
+  },
+  {
+   "text": "último",
+   "start": 0.250458,
+   "end": 0.651416
+  },
+  {
+   "text": "veintitrés",
+   "start": 0.946208,
+   "end": 1.488666
+  },
+  {
+   "text": "a",
+   "start": 1.488666,
+   "end": 1.524041
+  },
+  {
+   "text": "veintiuno",
+   "start": 1.547625,
+   "end": 2.054708
+  }
+ ]
+}

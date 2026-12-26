@@ -1,0 +1,46 @@
+{
+ "text": "Si corres hacia donde está ahora… llegas tarde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "corres",
+   "start": 0.3,
+   "end": 0.604333
+  },
+  {
+   "text": "hacia",
+   "start": 0.604333,
+   "end": 0.799999
+  },
+  {
+   "text": "donde",
+   "start": 0.82175,
+   "end": 1.017416
+  },
+  {
+   "text": "está",
+   "start": 1.02825,
+   "end": 1.267375
+  },
+  {
+   "text": "ahora",
+   "start": 1.289125,
+   "end": 1.604333
+  },
+  {
+   "text": "llegas",
+   "start": 1.854333,
+   "end": 2.136958
+  },
+  {
+   "text": "tarde",
+   "start": 2.191291,
+   "end": 2.441291
+  }
+ ]
+}

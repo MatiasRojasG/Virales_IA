@@ -1,0 +1,29 @@
+[hook] (  0.1s –   7.3s)
+Este robot le ganó un set de bádminton a un campeón mundial: 21-4. ¿Cómo sabía dónde iba a caer la pluma?
+
+[rapido] (  7.3s –  17.2s)
+No es fácil: la pluma puede salir a más de 500 kilómetros por hora. Pero el aire la frena muchísimo: cada tres metros y algo, pierde la mitad de su velocidad.
+
+[cae] ( 17.2s –  21.9s)
+Por eso no vuela como una pelota. Sube… y de pronto, se desploma.
+
+[tarde] ( 21.9s –  24.9s)
+Si corres hacia donde está ahora… llegas tarde.
+
+[truco] ( 24.9s –  29.5s)
+¿Entonces? Un robot de la universidad ETH de Zúrich muestra el truco.
+
+[calcula] ( 29.5s –  38.8s)
+Sus cámaras ven apenas el comienzo del vuelo. Con eso, calcula cuánto la va a frenar el aire… y dibuja el camino que falta. Con cada imagen nueva, lo corrige.
+
+[llega] ( 38.8s –  41.8s)
+Así, no persigue la pluma: la espera.
+
+[humano] ( 41.8s –  46.6s)
+¿Y cómo le ganó el humano? Shi Yuqi notó que el brazo necesita tiempo para moverse.
+
+[gana] ( 46.6s –  52.6s)
+Así que cambió el ritmo… y ganó los dos sets que quedaban. El último, 23-21.
+
+[cierre] ( 52.6s –  58.3s)
+El robot sabe dónde va a caer, porque lo calcula. Pero saber dónde… no es lo mismo que llegar.

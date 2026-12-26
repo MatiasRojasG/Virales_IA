@@ -1,0 +1,51 @@
+{
+ "text": "Porque la pluma puede salir a más de 500 kilómetros por hora.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.097166,
+   "end": 0.356582
+  },
+  {
+   "text": "la",
+   "start": 0.392,
+   "end": 0.474541
+  },
+  {
+   "text": "pluma",
+   "start": 0.557083,
+   "end": 0.769333
+  },
+  {
+   "text": "puede",
+   "start": 0.851875,
+   "end": 1.040541
+  },
+  {
+   "text": "salir",
+   "start": 1.064166,
+   "end": 1.347166
+  },
+  {
+   "text": "a",
+   "start": 1.347166,
+   "end": 1.417916
+  },
+  {
+   "text": "más",
+   "start": 1.4415,
+   "end": 1.665541
+  },
+  {
+   "text": "de",
+   "start": 1.677375,
+   "end": 1.736333
+  },
+  {
+   "text": "500 kilómetros por hora.",
+   "start": 1.807083,
+   "end": 3.2221659
+  }
+ ]
+}

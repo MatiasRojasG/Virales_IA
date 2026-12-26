@@ -1,0 +1,76 @@
+{
+ "text": "No es fácil: la pluma puede salir a más de quinientos kilómetros por hora.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.097166,
+   "end": 0.262249
+  },
+  {
+   "text": "es",
+   "start": 0.285833,
+   "end": 0.403749
+  },
+  {
+   "text": "fácil",
+   "start": 0.427375,
+   "end": 0.816541
+  },
+  {
+   "text": "la",
+   "start": 1.064166,
+   "end": 1.170291
+  },
+  {
+   "text": "pluma",
+   "start": 1.264625,
+   "end": 1.465083
+  },
+  {
+   "text": "puede",
+   "start": 1.547625,
+   "end": 1.736291
+  },
+  {
+   "text": "salir",
+   "start": 1.759916,
+   "end": 2.031124
+  },
+  {
+   "text": "a",
+   "start": 2.042916,
+   "end": 2.113666
+  },
+  {
+   "text": "más",
+   "start": 2.13725,
+   "end": 2.373083
+  },
+  {
+   "text": "de",
+   "start": 2.384916,
+   "end": 2.443874
+  },
+  {
+   "text": "quinientos",
+   "start": 2.514625,
+   "end": 2.986333
+  },
+  {
+   "text": "kilómetros",
+   "start": 3.0335,
+   "end": 3.552375
+  },
+  {
+   "text": "por",
+   "start": 3.623125,
+   "end": 3.717458
+  },
+  {
+   "text": "hora",
+   "start": 3.72925,
+   "end": 3.965083
+  }
+ ]
+}

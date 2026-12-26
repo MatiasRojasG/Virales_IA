@@ -1,0 +1,36 @@
+{
+ "text": "Con cada imagen nueva, lo corrige.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "cada",
+   "start": 0.3,
+   "end": 0.463041
+  },
+  {
+   "text": "imagen",
+   "start": 0.506541,
+   "end": 0.843457
+  },
+  {
+   "text": "nueva",
+   "start": 0.843458,
+   "end": 1.180416
+  },
+  {
+   "text": "lo",
+   "start": 1.386958,
+   "end": 1.473916
+  },
+  {
+   "text": "corrige",
+   "start": 1.52825,
+   "end": 1.908666
+  }
+ ]
+}

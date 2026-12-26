@@ -1,0 +1,41 @@
+{
+ "text": "Así, no persigue la pluma: la espera.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "no",
+   "start": 0.669583,
+   "end": 0.789166
+  },
+  {
+   "text": "persigue",
+   "start": 0.854333,
+   "end": 1.191291
+  },
+  {
+   "text": "la",
+   "start": 1.213041,
+   "end": 1.289124
+  },
+  {
+   "text": "pluma",
+   "start": 1.365208,
+   "end": 1.669541
+  },
+  {
+   "text": "la",
+   "start": 1.854333,
+   "end": 1.930416
+  },
+  {
+   "text": "espera",
+   "start": 1.963041,
+   "end": 2.332624
+  }
+ ]
+}

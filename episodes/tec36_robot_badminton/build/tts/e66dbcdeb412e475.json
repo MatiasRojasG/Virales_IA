@@ -1,0 +1,51 @@
+{
+ "text": "Pero saber dónde… no es lo mismo que llegar.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "saber",
+   "start": 0.27825,
+   "end": 0.517375
+  },
+  {
+   "text": "dónde",
+   "start": 0.55,
+   "end": 0.865208
+  },
+  {
+   "text": "no",
+   "start": 1.05,
+   "end": 1.223916
+  },
+  {
+   "text": "es",
+   "start": 1.256541,
+   "end": 1.365249
+  },
+  {
+   "text": "lo",
+   "start": 1.386958,
+   "end": 1.473916
+  },
+  {
+   "text": "mismo",
+   "start": 1.495666,
+   "end": 1.789124
+  },
+  {
+   "text": "que",
+   "start": 1.843458,
+   "end": 1.908666
+  },
+  {
+   "text": "llegar",
+   "start": 1.952166,
+   "end": 2.278249
+  }
+ ]
+}

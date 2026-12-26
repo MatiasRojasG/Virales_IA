@@ -1,0 +1,46 @@
+{
+ "text": "Sus cámaras ven apenas el comienzo del vuelo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Sus",
+   "start": 0.093458,
+   "end": 0.289124
+  },
+  {
+   "text": "cámaras",
+   "start": 0.332625,
+   "end": 0.658708
+  },
+  {
+   "text": "ven",
+   "start": 0.680416,
+   "end": 0.799999
+  },
+  {
+   "text": "apenas",
+   "start": 0.810875,
+   "end": 1.202166
+  },
+  {
+   "text": "el",
+   "start": 1.202166,
+   "end": 1.267374
+  },
+  {
+   "text": "comienzo",
+   "start": 1.32175,
+   "end": 1.691333
+  },
+  {
+   "text": "del",
+   "start": 1.713041,
+   "end": 1.821749
+  },
+  {
+   "text": "vuelo",
+   "start": 1.865208,
+   "end": 2.115208
+  }
+ ]
+}
