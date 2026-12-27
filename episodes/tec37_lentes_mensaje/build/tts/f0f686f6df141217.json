@@ -1,0 +1,91 @@
+{
+ "text": "Hacia afuera, según Meta, se va apenas el dos por ciento de la luz de sus lentes.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hacia",
+   "start": 0.097166,
+   "end": 0.344791
+  },
+  {
+   "text": "afuera",
+   "start": 0.356583,
+   "end": 0.733958
+  },
+  {
+   "text": "según",
+   "start": 0.958,
+   "end": 1.3
+  },
+  {
+   "text": "Meta",
+   "start": 1.335375,
+   "end": 1.641958
+  },
+  {
+   "text": "se",
+   "start": 1.901416,
+   "end": 2.042916
+  },
+  {
+   "text": "va",
+   "start": 2.078291,
+   "end": 2.172624
+  },
+  {
+   "text": "apenas",
+   "start": 2.219791,
+   "end": 2.608957
+  },
+  {
+   "text": "el",
+   "start": 2.608958,
+   "end": 2.703291
+  },
+  {
+   "text": "dos",
+   "start": 2.750458,
+   "end": 2.915541
+  },
+  {
+   "text": "por",
+   "start": 2.986333,
+   "end": 3.080666
+  },
+  {
+   "text": "ciento",
+   "start": 3.10425,
+   "end": 3.44625
+  },
+  {
+   "text": "de",
+   "start": 3.469791,
+   "end": 3.564124
+  },
+  {
+   "text": "la",
+   "start": 3.58775,
+   "end": 3.682083
+  },
+  {
+   "text": "luz",
+   "start": 3.705666,
+   "end": 3.882541
+  },
+  {
+   "text": "de",
+   "start": 3.929708,
+   "end": 3.988666
+  },
+  {
+   "text": "sus",
+   "start": 4.01225,
+   "end": 4.189125
+  },
+  {
+   "text": "lentes",
+   "start": 4.21275,
+   "end": 4.672666
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "text": "Pero si llega bien inclinada… rebota, como en un espejo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Pero",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "si",
+   "start": 0.267375,
+   "end": 0.343458
+  },
+  {
+   "text": "llega",
+   "start": 0.397833,
+   "end": 0.593499
+  },
+  {
+   "text": "bien",
+   "start": 0.626083,
+   "end": 0.778249
+  },
+  {
+   "text": "inclinada",
+   "start": 0.8,
+   "end": 1.343458
+  },
+  {
+   "text": "rebota",
+   "start": 1.539125,
+   "end": 1.995666
+  },
+  {
+   "text": "como",
+   "start": 2.213041,
+   "end": 2.397832
+  },
+  {
+   "text": "en",
+   "start": 2.430416,
+   "end": 2.495624
+  },
+  {
+   "text": "un",
+   "start": 2.517375,
+   "end": 2.615208
+  },
+  {
+   "text": "espejo",
+   "start": 2.626083,
+   "end": 3.049999
+  }
+ ]
+}

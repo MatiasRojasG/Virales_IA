@@ -1,0 +1,61 @@
+{
+ "text": "Y la persona que tienes al frente… casi no nota nada.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.158666
+  },
+  {
+   "text": "la",
+   "start": 0.180416,
+   "end": 0.256499
+  },
+  {
+   "text": "persona",
+   "start": 0.32175,
+   "end": 0.626083
+  },
+  {
+   "text": "que",
+   "start": 0.680416,
+   "end": 0.745624
+  },
+  {
+   "text": "tienes",
+   "start": 0.82175,
+   "end": 1.115208
+  },
+  {
+   "text": "al",
+   "start": 1.115208,
+   "end": 1.191291
+  },
+  {
+   "text": "frente",
+   "start": 1.213041,
+   "end": 1.549999
+  },
+  {
+   "text": "casi",
+   "start": 1.82175,
+   "end": 2.082625
+  },
+  {
+   "text": "no",
+   "start": 2.104333,
+   "end": 2.223916
+  },
+  {
+   "text": "nota",
+   "start": 2.245666,
+   "end": 2.473916
+  },
+  {
+   "text": "nada",
+   "start": 2.495666,
+   "end": 2.767416
+  }
+ ]
+}

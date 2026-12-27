@@ -1,0 +1,81 @@
+{
+ "text": "Por eso tu ojo los enfoca, y el mensaje parece flotar más allá del lente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "eso",
+   "start": 0.213041,
+   "end": 0.386957
+  },
+  {
+   "text": "tu",
+   "start": 0.463041,
+   "end": 0.528249
+  },
+  {
+   "text": "ojo",
+   "start": 0.55,
+   "end": 0.713041
+  },
+  {
+   "text": "los",
+   "start": 0.734791,
+   "end": 0.876082
+  },
+  {
+   "text": "enfoca",
+   "start": 0.876083,
+   "end": 1.256499
+  },
+  {
+   "text": "y",
+   "start": 1.506541,
+   "end": 1.571749
+  },
+  {
+   "text": "el",
+   "start": 1.582625,
+   "end": 1.669583
+  },
+  {
+   "text": "mensaje",
+   "start": 1.691291,
+   "end": 2.060874
+  },
+  {
+   "text": "parece",
+   "start": 2.136958,
+   "end": 2.386958
+  },
+  {
+   "text": "flotar",
+   "start": 2.419583,
+   "end": 2.723916
+  },
+  {
+   "text": "más",
+   "start": 2.745666,
+   "end": 2.995666
+  },
+  {
+   "text": "allá",
+   "start": 2.995666,
+   "end": 3.180457
+  },
+  {
+   "text": "del",
+   "start": 3.202166,
+   "end": 3.310874
+  },
+  {
+   "text": "lente",
+   "start": 3.310875,
+   "end": 3.615208
+  }
+ ]
+}

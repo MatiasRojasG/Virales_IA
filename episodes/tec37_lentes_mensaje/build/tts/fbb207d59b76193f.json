@@ -1,0 +1,46 @@
+{
+ "text": "Si choca de frente contra el borde, sale.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "choca",
+   "start": 0.3,
+   "end": 0.539125
+  },
+  {
+   "text": "de",
+   "start": 0.560875,
+   "end": 0.636958
+  },
+  {
+   "text": "frente",
+   "start": 0.658708,
+   "end": 0.930458
+  },
+  {
+   "text": "contra",
+   "start": 0.984791,
+   "end": 1.191332
+  },
+  {
+   "text": "el",
+   "start": 1.213041,
+   "end": 1.278249
+  },
+  {
+   "text": "borde",
+   "start": 1.310875,
+   "end": 1.626083
+  },
+  {
+   "text": "sale",
+   "start": 1.82175,
+   "end": 2.147833
+  }
+ ]
+}

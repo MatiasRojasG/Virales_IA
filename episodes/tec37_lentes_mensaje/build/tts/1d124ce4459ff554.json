@@ -1,0 +1,56 @@
+{
+ "text": "Está tan cerca de tu ojo, que lo verías borroso.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Está",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "tan",
+   "start": 0.408708,
+   "end": 0.528291
+  },
+  {
+   "text": "cerca",
+   "start": 0.539125,
+   "end": 0.832583
+  },
+  {
+   "text": "de",
+   "start": 0.854333,
+   "end": 0.930416
+  },
+  {
+   "text": "tu",
+   "start": 1.006541,
+   "end": 1.082624
+  },
+  {
+   "text": "ojo",
+   "start": 1.115208,
+   "end": 1.365208
+  },
+  {
+   "text": "que",
+   "start": 1.636958,
+   "end": 1.702166
+  },
+  {
+   "text": "lo",
+   "start": 1.734791,
+   "end": 1.810874
+  },
+  {
+   "text": "verías",
+   "start": 1.832625,
+   "end": 2.169583
+  },
+  {
+   "text": "borroso",
+   "start": 2.191291,
+   "end": 2.626082
+  }
+ ]
+}

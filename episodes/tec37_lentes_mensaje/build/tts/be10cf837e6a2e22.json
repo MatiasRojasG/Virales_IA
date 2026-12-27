@@ -1,0 +1,36 @@
+{
+ "text": "Escribir sobre el vidrio no sirve.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Escribir",
+   "start": 0.093458,
+   "end": 0.517374
+  },
+  {
+   "text": "sobre",
+   "start": 0.539125,
+   "end": 0.734791
+  },
+  {
+   "text": "el",
+   "start": 0.756541,
+   "end": 0.821749
+  },
+  {
+   "text": "vidrio",
+   "start": 0.843458,
+   "end": 1.126083
+  },
+  {
+   "text": "no",
+   "start": 1.147833,
+   "end": 1.256541
+  },
+  {
+   "text": "sirve",
+   "start": 1.289125,
+   "end": 1.593458
+  }
+ ]
+}

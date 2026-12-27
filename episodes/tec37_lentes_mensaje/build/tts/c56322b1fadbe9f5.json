@@ -1,0 +1,61 @@
+{
+ "text": "Hay lentes que te muestran un mensaje flotando en el aire.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hay",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "lentes",
+   "start": 0.245666,
+   "end": 0.560874
+  },
+  {
+   "text": "que",
+   "start": 0.604333,
+   "end": 0.658666
+  },
+  {
+   "text": "te",
+   "start": 0.713041,
+   "end": 0.767374
+  },
+  {
+   "text": "muestran",
+   "start": 0.8,
+   "end": 1.169583
+  },
+  {
+   "text": "un",
+   "start": 1.180416,
+   "end": 1.278249
+  },
+  {
+   "text": "mensaje",
+   "start": 1.310875,
+   "end": 1.658708
+  },
+  {
+   "text": "flotando",
+   "start": 1.680416,
+   "end": 2.082582
+  },
+  {
+   "text": "en",
+   "start": 2.104333,
+   "end": 2.158666
+  },
+  {
+   "text": "el",
+   "start": 2.180416,
+   "end": 2.267374
+  },
+  {
+   "text": "aire",
+   "start": 2.27825,
+   "end": 2.52825
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[hook] (  0.1s –   7.4s)
+Hay lentes que te muestran un mensaje flotando en el aire. Y la persona que tienes al frente… casi no nota nada. ¿Cómo lo hacen?
+
+[cerca] (  7.4s –  12.4s)
+Escribir sobre el vidrio no sirve. Está tan cerca de tu ojo, que lo verías borroso.
+
+[patilla] ( 12.4s –  18.7s)
+El truco empieza en la patilla. Ahí se esconde un proyector diminuto, que lanza la imagen hacia adentro del vidrio.
+
+[rebota] ( 18.7s –  26.9s)
+¿Y por qué la luz no se escapa? Si choca de frente contra el borde, sale. Pero si llega bien inclinada… rebota, como en un espejo.
+
+[viaja] ( 26.9s –  30.5s)
+Así avanza, rebotando, hasta quedar frente a tu ojo.
+
+[espejos] ( 30.5s –  37.9s)
+Ahí la esperan unos espejos casi transparentes, dentro del vidrio. Cada uno desvía un poco de luz hacia ti… y deja pasar el resto.
+
+[lejos] ( 37.9s –  45.8s)
+Y esos rayos te llegan paralelos, como si vinieran de lejos. Por eso tu ojo los enfoca, y el mensaje parece flotar más allá del lente.
+
+[frente] ( 45.8s –  54.3s)
+¿Y el que está al frente? Los espejos apuntan hacia ti. Hacia afuera, según Meta, se va apenas el 2% de la luz de sus lentes.
+
+[cierre] ( 54.3s –  59.0s)
+El mensaje nunca estuvo en el aire. Venía rebotando… dentro del vidrio.

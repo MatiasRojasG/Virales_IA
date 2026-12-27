@@ -1,0 +1,56 @@
+{
+ "text": "Ahí la esperan unos espejos casi transparentes, dentro del vidrio.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahí",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "la",
+   "start": 0.343458,
+   "end": 0.408666
+  },
+  {
+   "text": "esperan",
+   "start": 0.419583,
+   "end": 0.756541
+  },
+  {
+   "text": "unos",
+   "start": 0.77825,
+   "end": 0.995625
+  },
+  {
+   "text": "espejos",
+   "start": 0.995666,
+   "end": 1.397832
+  },
+  {
+   "text": "casi",
+   "start": 1.441291,
+   "end": 1.647832
+  },
+  {
+   "text": "transparentes",
+   "start": 1.702166,
+   "end": 2.376082
+  },
+  {
+   "text": "dentro",
+   "start": 2.615208,
+   "end": 2.843458
+  },
+  {
+   "text": "del",
+   "start": 2.865208,
+   "end": 2.984791
+  },
+  {
+   "text": "vidrio",
+   "start": 3.006541,
+   "end": 3.332624
+  }
+ ]
+}

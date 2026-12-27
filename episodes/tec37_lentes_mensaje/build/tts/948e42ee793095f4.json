@@ -1,0 +1,36 @@
+{
+ "text": "¿Y el que está al frente?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "el",
+   "start": 0.180416,
+   "end": 0.289124
+  },
+  {
+   "text": "que",
+   "start": 0.343458,
+   "end": 0.408666
+  },
+  {
+   "text": "está",
+   "start": 0.419583,
+   "end": 0.636958
+  },
+  {
+   "text": "al",
+   "start": 0.658708,
+   "end": 0.723916
+  },
+  {
+   "text": "frente",
+   "start": 0.734791,
+   "end": 1.093499
+  }
+ ]
+}

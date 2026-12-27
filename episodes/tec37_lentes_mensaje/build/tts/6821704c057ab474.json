@@ -1,0 +1,41 @@
+{
+ "text": "El mensaje nunca estuvo en el aire.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "El",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "mensaje",
+   "start": 0.223916,
+   "end": 0.582624
+  },
+  {
+   "text": "nunca",
+   "start": 0.604333,
+   "end": 0.854333
+  },
+  {
+   "text": "estuvo",
+   "start": 0.865208,
+   "end": 1.180416
+  },
+  {
+   "text": "en",
+   "start": 1.213041,
+   "end": 1.267374
+  },
+  {
+   "text": "el",
+   "start": 1.27825,
+   "end": 1.376083
+  },
+  {
+   "text": "aire",
+   "start": 1.386958,
+   "end": 1.636958
+  }
+ ]
+}

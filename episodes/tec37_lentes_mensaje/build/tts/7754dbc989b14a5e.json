@@ -1,0 +1,66 @@
+{
+ "text": "Así avanza, de rebote en rebote, hasta quedar frente a tu ojo.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.321708
+  },
+  {
+   "text": "avanza",
+   "start": 0.343458,
+   "end": 0.767374
+  },
+  {
+   "text": "de",
+   "start": 1.02825,
+   "end": 1.082583
+  },
+  {
+   "text": "rebote",
+   "start": 1.115208,
+   "end": 1.430416
+  },
+  {
+   "text": "en",
+   "start": 1.441291,
+   "end": 1.517374
+  },
+  {
+   "text": "rebote",
+   "start": 1.52825,
+   "end": 1.908666
+  },
+  {
+   "text": "hasta",
+   "start": 2.169583,
+   "end": 2.386958
+  },
+  {
+   "text": "quedar",
+   "start": 2.452166,
+   "end": 2.702166
+  },
+  {
+   "text": "frente",
+   "start": 2.723916,
+   "end": 3.006541
+  },
+  {
+   "text": "a",
+   "start": 3.006541,
+   "end": 3.049999
+  },
+  {
+   "text": "tu",
+   "start": 3.115208,
+   "end": 3.191291
+  },
+  {
+   "text": "ojo",
+   "start": 3.234791,
+   "end": 3.473916
+  }
+ ]
+}

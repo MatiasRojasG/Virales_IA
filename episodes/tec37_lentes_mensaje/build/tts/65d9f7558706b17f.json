@@ -1,0 +1,31 @@
+{
+ "text": "Venía rebotando… dentro del vidrio.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Venía",
+   "start": 0.093458,
+   "end": 0.419541
+  },
+  {
+   "text": "rebotando",
+   "start": 0.441291,
+   "end": 0.984749
+  },
+  {
+   "text": "dentro",
+   "start": 1.27825,
+   "end": 1.52825
+  },
+  {
+   "text": "del",
+   "start": 1.55,
+   "end": 1.669583
+  },
+  {
+   "text": "vidrio",
+   "start": 1.691291,
+   "end": 2.028249
+  }
+ ]
+}

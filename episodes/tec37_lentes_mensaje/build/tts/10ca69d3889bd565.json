@@ -1,0 +1,46 @@
+{
+ "text": "¿Y por qué la luz no se escapa?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.169541
+  },
+  {
+   "text": "por",
+   "start": 0.245666,
+   "end": 0.343499
+  },
+  {
+   "text": "qué",
+   "start": 0.408708,
+   "end": 0.473916
+  },
+  {
+   "text": "la",
+   "start": 0.495666,
+   "end": 0.582624
+  },
+  {
+   "text": "luz",
+   "start": 0.604333,
+   "end": 0.799999
+  },
+  {
+   "text": "no",
+   "start": 0.82175,
+   "end": 0.941333
+  },
+  {
+   "text": "se",
+   "start": 0.963041,
+   "end": 1.039124
+  },
+  {
+   "text": "escapa",
+   "start": 1.05,
+   "end": 1.452166
+  }
+ ]
+}

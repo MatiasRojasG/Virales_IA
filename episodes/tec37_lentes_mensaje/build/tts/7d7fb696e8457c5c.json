@@ -1,0 +1,76 @@
+{
+ "text": "Cada uno desvía un poco de luz hacia ti… y deja pasar el resto.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cada",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "uno",
+   "start": 0.332625,
+   "end": 0.495666
+  },
+  {
+   "text": "desvía",
+   "start": 0.517375,
+   "end": 0.810833
+  },
+  {
+   "text": "un",
+   "start": 0.843458,
+   "end": 0.984749
+  },
+  {
+   "text": "poco",
+   "start": 0.995666,
+   "end": 1.191332
+  },
+  {
+   "text": "de",
+   "start": 1.213041,
+   "end": 1.278249
+  },
+  {
+   "text": "luz",
+   "start": 1.3,
+   "end": 1.473916
+  },
+  {
+   "text": "hacia",
+   "start": 1.473916,
+   "end": 1.669582
+  },
+  {
+   "text": "ti",
+   "start": 1.745666,
+   "end": 1.876082
+  },
+  {
+   "text": "y",
+   "start": 2.104333,
+   "end": 2.147791
+  },
+  {
+   "text": "deja",
+   "start": 2.180416,
+   "end": 2.397791
+  },
+  {
+   "text": "pasar",
+   "start": 2.463041,
+   "end": 2.713041
+  },
+  {
+   "text": "el",
+   "start": 2.723916,
+   "end": 2.821749
+  },
+  {
+   "text": "resto",
+   "start": 2.832625,
+   "end": 3.147833
+  }
+ ]
+}

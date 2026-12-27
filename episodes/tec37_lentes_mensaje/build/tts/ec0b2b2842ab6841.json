@@ -1,0 +1,61 @@
+{
+ "text": "Y esos rayos te llegan paralelos, como si vinieran de lejos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.093458,
+   "end": 0.202166
+  },
+  {
+   "text": "esos",
+   "start": 0.202166,
+   "end": 0.452166
+  },
+  {
+   "text": "rayos",
+   "start": 0.463041,
+   "end": 0.767374
+  },
+  {
+   "text": "te",
+   "start": 0.810875,
+   "end": 0.865208
+  },
+  {
+   "text": "llegan",
+   "start": 0.919583,
+   "end": 1.202166
+  },
+  {
+   "text": "paralelos",
+   "start": 1.202166,
+   "end": 1.702166
+  },
+  {
+   "text": "como",
+   "start": 1.952166,
+   "end": 2.115207
+  },
+  {
+   "text": "si",
+   "start": 2.136958,
+   "end": 2.223916
+  },
+  {
+   "text": "vinieran",
+   "start": 2.256541,
+   "end": 2.604374
+  },
+  {
+   "text": "de",
+   "start": 2.647833,
+   "end": 2.702166
+  },
+  {
+   "text": "lejos",
+   "start": 2.723916,
+   "end": 3.147832
+  }
+ ]
+}

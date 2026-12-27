@@ -1,0 +1,31 @@
+{
+ "text": "Los espejos apuntan hacia ti.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Los",
+   "start": 0.093458,
+   "end": 0.245624
+  },
+  {
+   "text": "espejos",
+   "start": 0.245666,
+   "end": 0.647832
+  },
+  {
+   "text": "apuntan",
+   "start": 0.647833,
+   "end": 1.028249
+  },
+  {
+   "text": "hacia",
+   "start": 1.039125,
+   "end": 1.234791
+  },
+  {
+   "text": "ti",
+   "start": 1.3,
+   "end": 1.397833
+  }
+ ]
+}

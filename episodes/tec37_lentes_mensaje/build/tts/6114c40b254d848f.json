@@ -1,0 +1,76 @@
+{
+ "text": "Ahí se esconde un proyector diminuto, que lanza la imagen hacia adentro del vidrio.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Ahí",
+   "start": 0.093458,
+   "end": 0.299999
+  },
+  {
+   "text": "se",
+   "start": 0.343458,
+   "end": 0.430416
+  },
+  {
+   "text": "esconde",
+   "start": 0.430416,
+   "end": 0.778249
+  },
+  {
+   "text": "un",
+   "start": 0.810875,
+   "end": 0.930416
+  },
+  {
+   "text": "proyector",
+   "start": 0.930416,
+   "end": 1.321707
+  },
+  {
+   "text": "diminuto",
+   "start": 1.365208,
+   "end": 1.843458
+  },
+  {
+   "text": "que",
+   "start": 2.115208,
+   "end": 2.180416
+  },
+  {
+   "text": "lanza",
+   "start": 2.202166,
+   "end": 2.484791
+  },
+  {
+   "text": "la",
+   "start": 2.495666,
+   "end": 2.560874
+  },
+  {
+   "text": "imagen",
+   "start": 2.604333,
+   "end": 2.963041
+  },
+  {
+   "text": "hacia",
+   "start": 2.973916,
+   "end": 3.180457
+  },
+  {
+   "text": "adentro",
+   "start": 3.202166,
+   "end": 3.539124
+  },
+  {
+   "text": "del",
+   "start": 3.57175,
+   "end": 3.691333
+  },
+  {
+   "text": "vidrio",
+   "start": 3.713041,
+   "end": 4.039124
+  }
+ ]
+}
