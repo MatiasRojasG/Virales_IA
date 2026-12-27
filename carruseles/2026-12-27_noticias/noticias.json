@@ -1,0 +1,78 @@
+{
+ "fecha": "27 DIC 2026",
+ "hora_publicacion": "2026-12-27 10:00 America/Santiago (13:00 UTC); ventana de noticias desde 2026-12-26 13:00 UTC.",
+ "portada": {
+  "kicker": "NOTICIAS DE TECNOLOGÍA · ÚLTIMAS 24 H",
+  "titulo": ["LO QUE PASÓ", "EN TECNOLOGÍA", "EN 24 HORAS"],
+  "rojo": [2],
+  "imagenes": ["img/fabrica.jpg", "img/bomba.jpg", "img/cerebro.jpg", "img/mar.jpg"],
+  "focos": [[0.5, 0.5], [0.5, 0.5], [0.5, 0.5], [0.5, 0.5]],
+  "zooms": [1.0, 1.0, 1.0, 1.0]
+ },
+ "noticias": [
+  {
+   "cat": "ROBÓTICA",
+   "titulo": "El jefe de Kawasaki duda de los robots humanoides en fábricas",
+   "texto": "Yasuhiko Hashimoto dijo al Financial Times que «casi no tienen sentido» para producir en masa: una máquina hecha para una sola tarea le gana a un robot que intenta hacer de todo.",
+   "importa": "Kawasaki desarrolla un humanoide desde 2015, pensado para desastres. Ojo: también vende robots industriales, así que esta postura le conviene.",
+   "fuente": "Financial Times vía Techmeme · 27 dic 2026",
+   "publicada": "2026-12-27 (Techmeme, 1:15 AM hora del Este)",
+   "img": "img/fabrica.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.techmeme.com/261227/p2"
+  },
+  {
+   "cat": "ESPACIO",
+   "titulo": "Segundo intento: vuelven a salir a reparar la Estación Espacial",
+   "texto": "La NASA programó para hoy otra caminata de Anil Menon y Joshua Kutryk. Buscan sacar la bomba de enfriamiento que falló el 21 de diciembre y, si alcanza el tiempo, instalar el repuesto.",
+   "importa": "En Nochebuena una conexión trabada los frenó. La tripulación está a salvo y el otro sistema de enfriamiento funciona. Si falta algo, habrá una tercera salida.",
+   "fuente": "NASA y Space.com · 26–27 dic 2026",
+   "publicada": "2026-12-27 (blog de la NASA; salida prevista 12:30 UTC)",
+   "img": "img/bomba.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/"
+  },
+  {
+   "cat": "SALUD",
+   "titulo": "Una IA española vuelve más nítidas las resonancias del cerebro",
+   "texto": "Se llama CAHAL y la creó la Universitat Politècnica de València. Mejora imágenes de baja resolución en 1,5 segundos y busca no inventar estructuras que no existen.",
+   "importa": "En pruebas, ayudó a distinguir entre personas sanas y personas con alzhéimer. Es investigación: no reemplaza un diagnóstico médico.",
+   "fuente": "UPV vía El Debate y Kiss FM · 27 dic 2026",
+   "publicada": "2026-12-27 (El Debate, Kiss FM)",
+   "img": "img/cerebro.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.eldebate.com/sociedad/20261227/ia-mejora-resonancias-cerebrales-detectar-alzheimer-gracias-investigadores-espanoles_495586.html"
+  },
+  {
+   "cat": "SATÉLITES",
+   "titulo": "China lanza 12 satélites desde una plataforma en el mar",
+   "texto": "Un cohete Smart Dragon-3 despegó hoy frente a la costa de Haiyang con 12 satélites de Geely, el grupo chino dueño de Volvo Cars.",
+   "importa": "Con ellos se completan los 72 de la primera etapa de su red, que busca conectar objetos, como autos y sensores, por satélite.",
+   "fuente": "Xinhua y People's Daily · 27 dic 2026",
+   "publicada": "2026-12-27 00:51 UTC (despegue)",
+   "img": "img/mar.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://english.news.cn/20261227/3ee54554d61c4a588e8dd7c2ab4169a5/c.html"
+  },
+  {
+   "cat": "CHIPS",
+   "titulo": "SK hynix adelanta la memoria que usará la próxima IA",
+   "texto": "La empresa surcoreana empezó a fabricar en masa su memoria HBM4E: ocho chips apilados que suman 32 GB. Lo tenía previsto para comienzos de 2027.",
+   "importa": "Los chips de IA necesitan recibir datos muy rápido, y esta memoria se los entrega. Según la empresa, es más de 20% más eficiente que la anterior.",
+   "fuente": "SK hynix y The Korea Herald · 27 dic 2026",
+   "publicada": "2026-12-27 (comunicado de SK hynix)",
+   "img": "img/memoria.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://news.skhynix.com/en/mass-production-hbm4e/"
+  },
+  {
+   "cat": "CIBERSEGURIDAD",
+   "titulo": "Rogers avisa que pudieron ver datos de sus clientes en Canadá",
+   "texto": "La operadora detectó el 20 de diciembre un acceso no autorizado a una plataforma interna. Pudieron ver nombres, direcciones, correos, teléfonos y números de cuenta de clientes de internet y TV.",
+   "importa": "Rogers dice que no hay contraseñas ni datos financieros afectados. Pero con esa información es más fácil armar una estafa que parezca real.",
+   "fuente": "CTV News y BNN Bloomberg · 26 dic 2026",
+   "publicada": "2026-12-26 16:48 UTC (Yahoo News Canada)",
+   "img": "img/ficha.jpg", "foco": [0.5, 0.5], "pie": "Ilustración: stheq.ia",
+   "url_fuente": "https://www.bnnbloomberg.ca/business/company-news/2026/12/26/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿Cuál de estas noticias te sorprendió más?",
+  "cta": "Comenta el número. Guarda este post y síguenos: noticias de tecnología día por medio."
+ }
+}
