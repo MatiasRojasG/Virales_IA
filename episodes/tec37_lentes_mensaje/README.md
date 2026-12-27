@@ -34,3 +34,9 @@ Fuentes: iFixit (desarme de los Meta Ray-Ban Display, 2025); Lumus; UploadVR; c�
 Animación original de stheq.ia.
 
 #stheqia #lentesinteligentes #tecnologia #comofunciona #gadgets #datoscuriosos #ciencia #meta
+
+## Publicación (Metricool, stheticIA)
+- Commit del media: `871569045a9d7287136c2802b5120e8a3ceb8ed1`.
+- Instagram Reel: 27-dic-2026 12:00 (America/Santiago), post 488080659.
+- YouTube Short: 27-dic-2026 16:00 (America/Santiago), post 488080760.
+- Aviso: Metricool rechaza las publicaciones por límite de la cuenta desde el 9-dic; si sigue igual, estas quedarán en ERROR.
