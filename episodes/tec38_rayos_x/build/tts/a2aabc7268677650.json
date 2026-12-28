@@ -1,0 +1,56 @@
+{
+ "text": "Si uno es de hueso… pasa uno de cada veinte.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.097166,
+   "end": 0.274041
+  },
+  {
+   "text": "uno",
+   "start": 0.309416,
+   "end": 0.498082
+  },
+  {
+   "text": "es",
+   "start": 0.521708,
+   "end": 0.627833
+  },
+  {
+   "text": "de",
+   "start": 0.651416,
+   "end": 0.710374
+  },
+  {
+   "text": "hueso",
+   "start": 0.74575,
+   "end": 1.064166
+  },
+  {
+   "text": "pasa",
+   "start": 1.394333,
+   "end": 1.630166
+  },
+  {
+   "text": "uno",
+   "start": 1.665583,
+   "end": 1.877833
+  },
+  {
+   "text": "de",
+   "start": 1.901416,
+   "end": 1.972166
+  },
+  {
+   "text": "cada",
+   "start": 2.054708,
+   "end": 2.243374
+  },
+  {
+   "text": "veinte",
+   "start": 2.267,
+   "end": 2.597208
+  }
+ ]
+}

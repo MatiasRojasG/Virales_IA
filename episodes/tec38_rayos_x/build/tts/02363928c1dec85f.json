@@ -1,0 +1,66 @@
+{
+ "text": "Donde llegan muchos rayos, queda oscuro. Donde casi no llegan, queda blanco.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Donde",
+   "start": 0.093458,
+   "end": 0.365208
+  },
+  {
+   "text": "llegan",
+   "start": 0.430416,
+   "end": 0.691291
+  },
+  {
+   "text": "muchos",
+   "start": 0.734791,
+   "end": 1.060874
+  },
+  {
+   "text": "rayos",
+   "start": 1.07175,
+   "end": 1.463041
+  },
+  {
+   "text": "queda",
+   "start": 1.745666,
+   "end": 1.919582
+  },
+  {
+   "text": "oscuro",
+   "start": 1.952166,
+   "end": 2.332582
+  },
+  {
+   "text": "Donde",
+   "start": 3.108708,
+   "end": 3.347833
+  },
+  {
+   "text": "casi",
+   "start": 3.423916,
+   "end": 3.663041
+  },
+  {
+   "text": "no",
+   "start": 3.695666,
+   "end": 3.804374
+  },
+  {
+   "text": "llegan",
+   "start": 3.869583,
+   "end": 4.206541
+  },
+  {
+   "text": "queda",
+   "start": 4.467375,
+   "end": 4.652166
+  },
+  {
+   "text": "blanco",
+   "start": 4.684791,
+   "end": 5.021749
+  }
+ ]
+}

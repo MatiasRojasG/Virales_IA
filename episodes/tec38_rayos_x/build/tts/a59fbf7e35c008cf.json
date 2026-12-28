@@ -1,0 +1,86 @@
+{
+ "text": "Con una linterna no resulta: la luz rebota por todos lados, y el hueso se pierde.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Con",
+   "start": 0.093458,
+   "end": 0.223874
+  },
+  {
+   "text": "una",
+   "start": 0.234791,
+   "end": 0.397832
+  },
+  {
+   "text": "linterna",
+   "start": 0.419583,
+   "end": 0.843499
+  },
+  {
+   "text": "no",
+   "start": 0.876083,
+   "end": 0.984791
+  },
+  {
+   "text": "resulta",
+   "start": 0.995666,
+   "end": 1.419582
+  },
+  {
+   "text": "la",
+   "start": 1.658708,
+   "end": 1.778291
+  },
+  {
+   "text": "luz",
+   "start": 1.8,
+   "end": 1.919583
+  },
+  {
+   "text": "rebota",
+   "start": 1.952166,
+   "end": 2.234791
+  },
+  {
+   "text": "por",
+   "start": 2.310875,
+   "end": 2.397833
+  },
+  {
+   "text": "todos",
+   "start": 2.484791,
+   "end": 2.734791
+  },
+  {
+   "text": "lados",
+   "start": 2.756541,
+   "end": 3.093499
+  },
+  {
+   "text": "y",
+   "start": 3.343458,
+   "end": 3.419541
+  },
+  {
+   "text": "el",
+   "start": 3.419583,
+   "end": 3.517416
+  },
+  {
+   "text": "hueso",
+   "start": 3.55,
+   "end": 3.77825
+  },
+  {
+   "text": "se",
+   "start": 3.8,
+   "end": 3.886958
+  },
+  {
+   "text": "pierde",
+   "start": 3.963041,
+   "end": 4.245666
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Así que no es una foto del hueso… es su sombra.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.332583
+  },
+  {
+   "text": "que",
+   "start": 0.397833,
+   "end": 0.473916
+  },
+  {
+   "text": "no",
+   "start": 0.506541,
+   "end": 0.615249
+  },
+  {
+   "text": "es",
+   "start": 0.636958,
+   "end": 0.734791
+  },
+  {
+   "text": "una",
+   "start": 0.767375,
+   "end": 0.897791
+  },
+  {
+   "text": "foto",
+   "start": 0.919583,
+   "end": 1.169583
+  },
+  {
+   "text": "del",
+   "start": 1.191291,
+   "end": 1.299999
+  },
+  {
+   "text": "hueso",
+   "start": 1.332625,
+   "end": 1.636958
+  },
+  {
+   "text": "es",
+   "start": 1.865208,
+   "end": 1.952166
+  },
+  {
+   "text": "su",
+   "start": 1.952166,
+   "end": 2.071749
+  },
+  {
+   "text": "sombra",
+   "start": 2.115208,
+   "end": 2.419541
+  }
+ ]
+}

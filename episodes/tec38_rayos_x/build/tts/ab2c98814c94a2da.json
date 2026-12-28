@@ -1,0 +1,51 @@
+{
+ "text": "No sabía qué eran. Por eso los llamó… equis.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "No",
+   "start": 0.093458,
+   "end": 0.234749
+  },
+  {
+   "text": "sabía",
+   "start": 0.256541,
+   "end": 0.571749
+  },
+  {
+   "text": "qué",
+   "start": 0.647833,
+   "end": 0.723916
+  },
+  {
+   "text": "eran",
+   "start": 0.82175,
+   "end": 1.028291
+  },
+  {
+   "text": "Por",
+   "start": 1.793458,
+   "end": 1.902166
+  },
+  {
+   "text": "eso",
+   "start": 1.913041,
+   "end": 2.097832
+  },
+  {
+   "text": "los",
+   "start": 2.119583,
+   "end": 2.228291
+  },
+  {
+   "text": "llamó",
+   "start": 2.25,
+   "end": 2.52175
+  },
+  {
+   "text": "equis",
+   "start": 2.739125,
+   "end": 3.130416
+  }
+ ]
+}

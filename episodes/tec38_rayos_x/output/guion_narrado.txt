@@ -1,0 +1,32 @@
+[hook] (  0.1s –   3.4s)
+¿Cómo le sacas una foto a un hueso… sin abrir la mano?
+
+[historia] (  3.4s –  12.2s)
+En 1895, un físico alemán presentó unos rayos que lo lograban. No sabía qué eran. Por eso los llamó… equis.
+
+[linterna] ( 12.2s –  16.9s)
+Con una linterna no resulta: la luz rebota por todos lados, y el hueso se pierde.
+
+[rayo] ( 16.9s –  23.3s)
+Los rayos equis también son luz, pero con miles de veces más energía. Por eso, muchos atraviesan la mano.
+
+[duda] ( 23.3s –  26.1s)
+Pero si la atraviesan… ¿por qué se ve el hueso?
+
+[freno] ( 26.1s –  30.5s)
+Porque el hueso tiene calcio: átomos más pesados, que atrapan más rayos.
+
+[calculo] ( 30.5s –  38.3s)
+Hicimos el cálculo: por dos centímetros de carne, pasa casi la mitad. Si uno es de hueso… pasa uno de cada veinte.
+
+[detector] ( 38.3s –  46.4s)
+Detrás de la mano, espera un detector. Donde llegan muchos rayos, queda oscuro. Donde casi no llegan, queda blanco.
+
+[sombra] ( 46.4s –  49.5s)
+Así que no es una foto del hueso… es su sombra.
+
+[dosis] ( 49.5s –  55.7s)
+¿Y la radiación? En una mano, equivale a menos de tres horas de la que ya recibes del ambiente.
+
+[cierre] ( 55.7s –  59.1s)
+Así se ve un hueso sin abrir la mano: por la luz que no llegó.

@@ -1,0 +1,41 @@
+{
+ "text": "Detrás de la mano, espera un detector.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Detrás",
+   "start": 0.093458,
+   "end": 0.430416
+  },
+  {
+   "text": "de",
+   "start": 0.441291,
+   "end": 0.495624
+  },
+  {
+   "text": "la",
+   "start": 0.517375,
+   "end": 0.593458
+  },
+  {
+   "text": "mano",
+   "start": 0.615208,
+   "end": 0.908666
+  },
+  {
+   "text": "espera",
+   "start": 1.158708,
+   "end": 1.517416
+  },
+  {
+   "text": "un",
+   "start": 1.55,
+   "end": 1.658708
+  },
+  {
+   "text": "detector",
+   "start": 1.691291,
+   "end": 2.147832
+  }
+ ]
+}

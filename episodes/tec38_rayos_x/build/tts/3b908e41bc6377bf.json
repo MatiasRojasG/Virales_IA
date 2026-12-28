@@ -1,0 +1,66 @@
+{
+ "text": "¿Cómo le sacas una foto a un hueso… sin abrir la mano?",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Cómo",
+   "start": 0.093458,
+   "end": 0.278249
+  },
+  {
+   "text": "le",
+   "start": 0.3,
+   "end": 0.365208
+  },
+  {
+   "text": "sacas",
+   "start": 0.386958,
+   "end": 0.702166
+  },
+  {
+   "text": "una",
+   "start": 0.723916,
+   "end": 0.843499
+  },
+  {
+   "text": "foto",
+   "start": 0.865208,
+   "end": 1.126083
+  },
+  {
+   "text": "a",
+   "start": 1.126083,
+   "end": 1.158708
+  },
+  {
+   "text": "un",
+   "start": 1.202166,
+   "end": 1.321749
+  },
+  {
+   "text": "hueso",
+   "start": 1.332625,
+   "end": 1.626083
+  },
+  {
+   "text": "sin",
+   "start": 1.865208,
+   "end": 2.039124
+  },
+  {
+   "text": "abrir",
+   "start": 2.05,
+   "end": 2.32175
+  },
+  {
+   "text": "la",
+   "start": 2.332625,
+   "end": 2.408708
+  },
+  {
+   "text": "mano",
+   "start": 2.430416,
+   "end": 2.691291
+  }
+ ]
+}

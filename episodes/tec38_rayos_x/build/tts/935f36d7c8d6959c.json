@@ -1,0 +1,71 @@
+{
+ "text": "Porque el hueso tiene calcio: átomos más pesados, que atrapan muchos más rayos.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Porque",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "el",
+   "start": 0.32175,
+   "end": 0.397833
+  },
+  {
+   "text": "hueso",
+   "start": 0.430416,
+   "end": 0.615207
+  },
+  {
+   "text": "tiene",
+   "start": 0.680416,
+   "end": 0.854332
+  },
+  {
+   "text": "calcio",
+   "start": 0.919583,
+   "end": 1.256541
+  },
+  {
+   "text": "átomos",
+   "start": 1.517375,
+   "end": 1.876083
+  },
+  {
+   "text": "más",
+   "start": 1.897833,
+   "end": 2.049999
+  },
+  {
+   "text": "pesados",
+   "start": 2.093458,
+   "end": 2.506499
+  },
+  {
+   "text": "que",
+   "start": 2.77825,
+   "end": 2.810875
+  },
+  {
+   "text": "atrapan",
+   "start": 2.810875,
+   "end": 3.223916
+  },
+  {
+   "text": "muchos",
+   "start": 3.256541,
+   "end": 3.571749
+  },
+  {
+   "text": "más",
+   "start": 3.593458,
+   "end": 3.723874
+  },
+  {
+   "text": "rayos",
+   "start": 3.767375,
+   "end": 4.180416
+  }
+ ]
+}

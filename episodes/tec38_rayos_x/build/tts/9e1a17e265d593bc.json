@@ -1,0 +1,66 @@
+{
+ "text": "Hicimos el cálculo: por dos centímetros de carne, pasa casi la mitad.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Hicimos",
+   "start": 0.097166,
+   "end": 0.533499
+  },
+  {
+   "text": "el",
+   "start": 0.5335,
+   "end": 0.627833
+  },
+  {
+   "text": "cálculo",
+   "start": 0.686791,
+   "end": 1.111332
+  },
+  {
+   "text": "por",
+   "start": 1.417916,
+   "end": 1.524041
+  },
+  {
+   "text": "dos",
+   "start": 1.571208,
+   "end": 1.736291
+  },
+  {
+   "text": "centímetros",
+   "start": 1.736333,
+   "end": 2.325958
+  },
+  {
+   "text": "de",
+   "start": 2.33775,
+   "end": 2.396708
+  },
+  {
+   "text": "carne",
+   "start": 2.47925,
+   "end": 2.82125
+  },
+  {
+   "text": "pasa",
+   "start": 3.10425,
+   "end": 3.304708
+  },
+  {
+   "text": "casi",
+   "start": 3.38725,
+   "end": 3.623083
+  },
+  {
+   "text": "la",
+   "start": 3.6585,
+   "end": 3.741041
+  },
+  {
+   "text": "mitad",
+   "start": 3.764625,
+   "end": 4.118416
+  }
+ ]
+}

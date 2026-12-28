@@ -1,0 +1,81 @@
+{
+ "text": "Así se ve un hueso sin abrir la mano: por la luz que no llegó.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Así",
+   "start": 0.093458,
+   "end": 0.310833
+  },
+  {
+   "text": "se",
+   "start": 0.354333,
+   "end": 0.463041
+  },
+  {
+   "text": "ve",
+   "start": 0.484791,
+   "end": 0.582624
+  },
+  {
+   "text": "un",
+   "start": 0.626083,
+   "end": 0.745666
+  },
+  {
+   "text": "hueso",
+   "start": 0.767375,
+   "end": 0.963041
+  },
+  {
+   "text": "sin",
+   "start": 0.995666,
+   "end": 1.115249
+  },
+  {
+   "text": "abrir",
+   "start": 1.126083,
+   "end": 1.386958
+  },
+  {
+   "text": "la",
+   "start": 1.397833,
+   "end": 1.463041
+  },
+  {
+   "text": "mano",
+   "start": 1.484791,
+   "end": 1.756541
+  },
+  {
+   "text": "por",
+   "start": 2.02825,
+   "end": 2.115208
+  },
+  {
+   "text": "la",
+   "start": 2.136958,
+   "end": 2.213041
+  },
+  {
+   "text": "luz",
+   "start": 2.223916,
+   "end": 2.397832
+  },
+  {
+   "text": "que",
+   "start": 2.441291,
+   "end": 2.506499
+  },
+  {
+   "text": "no",
+   "start": 2.52825,
+   "end": 2.647833
+  },
+  {
+   "text": "llegó",
+   "start": 2.691291,
+   "end": 2.919541
+  }
+ ]
+}

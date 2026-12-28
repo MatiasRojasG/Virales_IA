@@ -1,0 +1,106 @@
+{
+ "text": "¿Y la radiación? Una radiografía de mano equivale a menos de tres horas de la que ya recibes del ambiente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "la",
+   "start": 0.203291,
+   "end": 0.321207
+  },
+  {
+   "text": "radiación",
+   "start": 0.344791,
+   "end": 0.910832
+  },
+  {
+   "text": "Una",
+   "start": 1.757083,
+   "end": 1.922166
+  },
+  {
+   "text": "radiografía",
+   "start": 1.94575,
+   "end": 2.535375
+  },
+  {
+   "text": "de",
+   "start": 2.558958,
+   "end": 2.629708
+  },
+  {
+   "text": "mano",
+   "start": 2.665083,
+   "end": 2.889124
+  },
+  {
+   "text": "equivale",
+   "start": 2.900958,
+   "end": 3.301916
+  },
+  {
+   "text": "a",
+   "start": 3.313666,
+   "end": 3.3608319
+  },
+  {
+   "text": "menos",
+   "start": 3.384416,
+   "end": 3.679207
+  },
+  {
+   "text": "de",
+   "start": 3.714625,
+   "end": 3.785375
+  },
+  {
+   "text": "tres",
+   "start": 3.867916,
+   "end": 4.103749
+  },
+  {
+   "text": "horas",
+   "start": 4.115583,
+   "end": 4.327833
+  },
+  {
+   "text": "de",
+   "start": 4.339625,
+   "end": 4.410375
+  },
+  {
+   "text": "la",
+   "start": 4.433958,
+   "end": 4.516499
+  },
+  {
+   "text": "que",
+   "start": 4.58725,
+   "end": 4.658
+  },
+  {
+   "text": "ya",
+   "start": 4.717,
+   "end": 4.846708
+  },
+  {
+   "text": "recibes",
+   "start": 4.8585,
+   "end": 5.283041
+  },
+  {
+   "text": "del",
+   "start": 5.306583,
+   "end": 5.400916
+  },
+  {
+   "text": "ambiente",
+   "start": 5.41275,
+   "end": 5.849083
+  }
+ ]
+}

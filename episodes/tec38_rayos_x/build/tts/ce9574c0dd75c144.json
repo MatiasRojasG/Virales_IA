@@ -1,0 +1,36 @@
+{
+ "text": "Por eso, muchos atraviesan la mano.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Por",
+   "start": 0.093458,
+   "end": 0.213041
+  },
+  {
+   "text": "eso",
+   "start": 0.223916,
+   "end": 0.484791
+  },
+  {
+   "text": "muchos",
+   "start": 0.723916,
+   "end": 1.060874
+  },
+  {
+   "text": "atraviesan",
+   "start": 1.060875,
+   "end": 1.539125
+  },
+  {
+   "text": "la",
+   "start": 1.57175,
+   "end": 1.636958
+  },
+  {
+   "text": "mano",
+   "start": 1.658708,
+   "end": 1.930458
+  }
+ ]
+}

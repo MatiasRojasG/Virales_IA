@@ -1,0 +1,101 @@
+{
+ "text": "¿Y la radiación? En una mano, equivale a menos de tres horas de la que ya recibes del ambiente.",
+ "voice": "es-CL-CatalinaNeural",
+ "words": [
+  {
+   "text": "Y",
+   "start": 0.097166,
+   "end": 0.179707
+  },
+  {
+   "text": "la",
+   "start": 0.203291,
+   "end": 0.321207
+  },
+  {
+   "text": "radiación",
+   "start": 0.344791,
+   "end": 0.910832
+  },
+  {
+   "text": "En",
+   "start": 1.757083,
+   "end": 1.874999
+  },
+  {
+   "text": "una",
+   "start": 1.910375,
+   "end": 2.075458
+  },
+  {
+   "text": "mano",
+   "start": 2.110833,
+   "end": 2.405624
+  },
+  {
+   "text": "equivale",
+   "start": 2.688666,
+   "end": 3.124999
+  },
+  {
+   "text": "a",
+   "start": 3.148583,
+   "end": 3.1721659
+  },
+  {
+   "text": "menos",
+   "start": 3.207541,
+   "end": 3.502332
+  },
+  {
+   "text": "de",
+   "start": 3.525958,
+   "end": 3.596708
+  },
+  {
+   "text": "tres",
+   "start": 3.67925,
+   "end": 3.8915
+  },
+  {
+   "text": "horas",
+   "start": 3.903291,
+   "end": 4.103749
+  },
+  {
+   "text": "de",
+   "start": 4.115583,
+   "end": 4.186333
+  },
+  {
+   "text": "la",
+   "start": 4.209916,
+   "end": 4.280666
+  },
+  {
+   "text": "que",
+   "start": 4.351416,
+   "end": 4.422166
+  },
+  {
+   "text": "ya",
+   "start": 4.481125,
+   "end": 4.610833
+  },
+  {
+   "text": "recibes",
+   "start": 4.622625,
+   "end": 5.047166
+  },
+  {
+   "text": "del",
+   "start": 5.07075,
+   "end": 5.176875
+  },
+  {
+   "text": "ambiente",
+   "start": 5.188666,
+   "end": 5.636791
+  }
+ ]
+}
