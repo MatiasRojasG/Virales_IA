@@ -40,4 +40,4 @@ Animación original de stheq.ia.
 - Commit del media: `3cb8556086b81b5ada42cd0d90fe1f8168c119d2`.
 - Instagram Reel: 28-dic-2026 10:00 (America/Santiago), post 489832129.
 - YouTube Short: 28-dic-2026 16:00 (America/Santiago), post 489832281.
-- Aviso: Metricool rechaza las publicaciones por límite de la cuenta desde el 9-dic; si sigue igual, estas quedarán en ERROR.
+- **No publicado:** el 28-dic el usuario pidió cambiar de formato; ambos posts quedaron como borrador en Metricool.

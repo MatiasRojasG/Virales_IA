@@ -4,6 +4,16 @@
 
 Las instrucciones nuevas complementan estas. Ante contradicciones, prima la instrucción explícita más reciente.
 
+## CAMBIO DE FORMATO (28-dic-2026, pedido del usuario) — manda sobre todo lo demás
+- **Se dejan de publicar los reels explicativos** (motion graphics «¿Cómo funciona…?») **y, por ahora, los carruseles de noticias.** El «Flujo diario automático» y el «Carrusel de noticias» de más abajo quedan **suspendidos**: solo archivo.
+- **Formato nuevo: juegos con IA y publicaciones interactivas, en estilo 8 bits.** El espectador elige, adivina o juega antes de ver el resultado, y responde en comentarios.
+- **Publicación en pausa:** hasta que el usuario apruebe el formato nuevo, la tarea diaria no programa nada en Metricool; produce como máximo un juego y se lo envía para revisión. Cuando apruebe, se cambia esta línea.
+- **Reglas de cada juego** (`episodes/juego<NN>_<tema>/`, plantilla `juego01_carrera_ia`, motor `reelforge/bits.py`):
+  - La IA es real: se entrena o ejecuta en el repo. No se simula ni se arregla el resultado; si se elige una partida por ser entretenida, se dice en el README.
+  - Cuadro 0: el juego ya en pantalla y la pregunta. Antes de los 7 s, el espectador elige (número o color). Cuenta regresiva, partida, resultado y cierre que pide comentar.
+  - 20–35 s. Chiptune y efectos originales, sin voz. Nada de personajes, música ni gráficos de videojuegos existentes.
+  - Lienzo de 270×480 ampliado ×4 sin suavizar; tipografía Press Start 2P (OFL). Textos bajo los y=400 del lienzo no van. Marca arriba. Fondo negro, blanco y rojo, más azul, amarillo y verde solo para distinguir jugadores, siempre con número.
+
 ## Enfoque narrativo
 - No explicar la clase: usar sus conceptos para explicar el mundo real. El PDF es fuente de conocimiento, no guion. Se ignora lo administrativo (fechas, evaluaciones, profesores, instituciones).
 - Una historia y un problema por video. Arco: situación cotidiana → problema → por qué es difícil → intuición → descubrimiento → solución → resultado.
