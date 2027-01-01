@@ -71,4 +71,4 @@ if __name__ == "__main__":
     cover().big().save(out / "portada.png"); cues = [(0, "go", .6), (T_CTA, "sel")] + [(a, "sel", 1.3) for a in AVISA] + [(x, "win" if i == 2 else "coin") for i, x in enumerate(FIN)] + [(x, "go", .5) for x in INI[1:]] + [(T_AP + .3 + .6 * j, "blip") for j in range(4)]
     cues += [(v + cuando(n), "blip", .3) for v in VA for n in range(K0 + 6, K1, 9)]
     B.render(draw, DUR, f, cues, fast=(VA[2], FIN[2])); g = out / "_tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-c:v", "copy", "-af", "volume=-0.7dB", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(g)], check=True); g.replace(f)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-c:v", "copy", "-af", "volume=-0.7dB,aresample=192000,alimiter=limit=0.72:level=false:attack=2:release=40,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(g)], check=True); g.replace(f)
